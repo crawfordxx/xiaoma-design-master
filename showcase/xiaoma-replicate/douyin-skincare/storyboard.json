@@ -1,0 +1,130 @@
+{
+  "schemaVersion": 1,
+  "source": "source.mp4（原片节选，不随仓库分发）",
+  "fps": "30/1",
+  "range": {
+    "start": 0.0,
+    "end": 14.967
+  },
+  "output": {
+    "ratio": "9:16",
+    "width": 720,
+    "height": 1280
+  },
+  "summary": "真人护肤品带货：换主播（栗棕短发、浅蓝衬衫、短裸色指甲）和两处场景（桌面→白色大理石台面+干花香薰；上脸→白色浴室镜前），粉色水乳两瓶产品保持原样，镜头切换、手部动作、倒液涂抹节奏全部照原片。",
+  "keep": [
+    "6 个镜头的切换时机与机位",
+    "手部动作、倒液与涂抹动作",
+    "产品外观（白盖粉瓶、标签位置）",
+    "原片口播音轨"
+  ],
+  "change": [
+    "主播身份、发型、服装、指甲",
+    "桌面场景",
+    "上脸场景"
+  ],
+  "shots": [
+    {
+      "id": "s01",
+      "start": 0.0,
+      "end": 2.3,
+      "route": "generate",
+      "hardCutBefore": false,
+      "observations": "桌面产品镜头：两瓶粉色水乳立在白色台面，背景深色木格栅墙、绿植、暖光台灯。",
+      "direction": "台面换白色大理石，墙换浅灰，配干花与香薰蜡烛；两瓶位置不变。 （整段终版这一镜被改成静物、瓶盖颜色变了，用单镜参考替换重做。）",
+      "subjects": [
+        "host",
+        "product"
+      ],
+      "captions": [],
+      "clip": "04-生成/fix-s01.mp4",
+      "clipOffset": 0.4,
+      "clipEnd": 2.95
+    },
+    {
+      "id": "s02",
+      "start": 2.3,
+      "end": 6.7,
+      "route": "generate",
+      "hardCutBefore": true,
+      "observations": "手臂试色：手持乳液瓶在小臂上挤出乳液并抹开，长美甲、手镯。",
+      "direction": "换成新主播的手（短裸色指甲、无饰品），抹开动作与时长不变。",
+      "subjects": [
+        "host",
+        "product"
+      ],
+      "captions": [],
+      "clip": "04-生成/final.mp4",
+      "clipOffset": 2.208,
+      "clipEnd": 6.542
+    },
+    {
+      "id": "s03",
+      "start": 6.7,
+      "end": 8.967,
+      "route": "generate",
+      "hardCutBefore": true,
+      "observations": "背标特写：手持粉色产品盒展示背面说明文字。",
+      "direction": "手换成新主播；盒子保持原样不重画文字。 （整段终版这一镜被改成静物、瓶盖颜色变了，用单镜参考替换重做。）",
+      "subjects": [
+        "host",
+        "product"
+      ],
+      "captions": [],
+      "clip": "04-生成/fix-s03.mp4",
+      "clipOffset": 0.0,
+      "clipEnd": 2.5
+    },
+    {
+      "id": "s04",
+      "start": 8.967,
+      "end": 10.967,
+      "route": "generate",
+      "hardCutBefore": true,
+      "observations": "真人近景：女生仰头把化妆水倒在额头/掌心，白色蕾丝上衣、发箍，背景暖色灯。",
+      "direction": "人换成新主播（短发、浅蓝衬衫），背景换白色浴室镜前与窗光；倒液动作不变。",
+      "subjects": [
+        "host",
+        "product"
+      ],
+      "captions": [],
+      "clip": "04-生成/final.mp4",
+      "clipOffset": 8.833,
+      "clipEnd": 10.833
+    },
+    {
+      "id": "s05",
+      "start": 10.967,
+      "end": 12.967,
+      "route": "generate",
+      "hardCutBefore": true,
+      "observations": "真人近景：双手轻拍涂抹脸颊，看镜头。",
+      "direction": "同上，拍脸节奏与表情保持。",
+      "subjects": [
+        "host",
+        "product"
+      ],
+      "captions": [],
+      "clip": "04-生成/final.mp4",
+      "clipOffset": 10.833,
+      "clipEnd": 12.792
+    },
+    {
+      "id": "s06",
+      "start": 12.967,
+      "end": 14.967,
+      "route": "generate",
+      "hardCutBefore": true,
+      "observations": "真人近景：继续按压涂抹、微笑收尾。",
+      "direction": "同上。",
+      "subjects": [
+        "host",
+        "product"
+      ],
+      "captions": [],
+      "clip": "04-生成/final.mp4",
+      "clipOffset": 12.792,
+      "clipEnd": 14.708
+    }
+  ]
+}

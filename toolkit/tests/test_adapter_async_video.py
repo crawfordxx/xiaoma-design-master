@@ -125,5 +125,63 @@ class ErrorTests(unittest.TestCase):
         self.assertFalse(r.ok)
 
 
+class ReferenceModeTests(unittest.TestCase):
+    """参考模式：多张参考图 + 参考视频放进 metadata，不再把第一张图当首帧。"""
+
+    def test_reference_images_and_videos_go_to_metadata(self):
+        ft = ScriptedTransport(submit_ok(), [poll("SUCCESS")])
+        ad = make_adapter(ft)
+        r = ad.generate_video(VideoRequest(
+            prompt="将视频1中的舞者替换为图1中的女生", model="vid-ref",
+            refs=["asset://mat_role", "https://cdn.example.com/prop.png"],
+            ref_videos=["asset://mat_src"], ref_mode="reference", duration=10, ratio="9:16"))
+        self.assertTrue(r.ok, msg=r.error)
+        body = ft.calls[0]["body"]
+        self.assertNotIn("image", body)
+        self.assertEqual(body["metadata"]["reference_images"],
+                         ["asset://mat_role", "https://cdn.example.com/prop.png"])
+        self.assertEqual(body["metadata"]["reference_videos"], ["asset://mat_src"])
+        self.assertEqual(body["metadata"]["duration"], 10)
+
+    def test_ref_video_implies_reference_mode(self):
+        ft = ScriptedTransport(submit_ok(), [poll("SUCCESS")])
+        ad = make_adapter(ft)
+        r = ad.generate_video(VideoRequest(prompt="参考视频1的运镜", model="vid-ref",
+                                            ref_videos=["https://cdn.example.com/src.mp4"]))
+        self.assertTrue(r.ok, msg=r.error)
+        self.assertEqual(ft.calls[0]["body"]["metadata"]["reference_videos"],
+                         ["https://cdn.example.com/src.mp4"])
+
+    def test_asset_id_accepted_as_first_frame(self):
+        ft = ScriptedTransport(submit_ok(), [poll("SUCCESS")])
+        ad = make_adapter(ft)
+        r = ad.generate_video(VideoRequest(prompt="动起来", model="vid", refs=["asset://mat_a"]))
+        self.assertTrue(r.ok, msg=r.error)
+        self.assertEqual(ft.calls[0]["body"]["image"], "asset://mat_a")
+
+    def test_first_frame_mode_conflicts_with_ref_video(self):
+        ft = ScriptedTransport(submit_ok(), [])
+        ad = make_adapter(ft)
+        r = ad.generate_video(VideoRequest(prompt="x", model="vid-ref", refs=["https://a/1.png"],
+                                            ref_videos=["https://a/v.mp4"], ref_mode="first-frame"))
+        self.assertFalse(r.ok)
+        self.assertEqual(ft.calls, [])
+
+    def test_reference_mode_requires_material(self):
+        ft = ScriptedTransport(submit_ok(), [])
+        ad = make_adapter(ft)
+        r = ad.generate_video(VideoRequest(prompt="x", model="vid-ref", ref_mode="reference"))
+        self.assertFalse(r.ok)
+        self.assertEqual(ft.calls, [])
+
+    def test_local_ref_video_rejected_with_hint(self):
+        ft = ScriptedTransport(submit_ok(), [])
+        ad = make_adapter(ft)
+        r = ad.generate_video(VideoRequest(prompt="x", model="vid-ref", ref_videos=["/tmp/a.mp4"]))
+        self.assertFalse(r.ok)
+        self.assertIn("公网 URL", r.error)
+        self.assertEqual(ft.calls, [])
+
+
 if __name__ == "__main__":
     unittest.main()

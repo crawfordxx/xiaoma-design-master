@@ -5,44 +5,124 @@
 <h1 align="center">xiaoma-design-master</h1>
 
 <p align="center">
-  <b>小马设计全家桶 —— 16 个 AI 创作技能，一条命令装进你的 Agent。</b><br/>
-  <i>From idea to award-worthy: writing, images, slides, video, 3D, and web UI — one skill suite for your AI agent.</i>
+  <b>小马设计全家桶 —— 17 个 AI 创作技能，一句话装进你的 Agent。</b><br/>
+  <i>Writing, images, slides, video, 3D, web UI — and now one-to-one video remakes. One skill suite for your AI agent.</i>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/skills-16-ff6b35" alt="skills"/>
+  <img src="https://img.shields.io/badge/skills-17-ff6b35" alt="skills"/>
   <img src="https://img.shields.io/badge/works_with-Claude%20Code%20·%20pi%20·%20any%20agent-475569" alt="agents"/>
   <img src="https://img.shields.io/badge/license-MIT-22c55e" alt="license"/>
   <img src="https://img.shields.io/badge/made_by-小马-f59e0b" alt="author"/>
 </p>
 
+<p align="center">
+  <a href="#-新技能xiaoma-replicate-爆款复刻">爆款复刻</a> ·
+  <a href="#-技能总览">技能总览</a> ·
+  <a href="#-安装">安装</a> ·
+  <a href="#-技能案例">技能案例</a> ·
+  <a href="#-创作知识总览">知识总览</a>
+</p>
+
+---
+
+## 🔥 新技能：xiaoma-replicate 爆款复刻
+
+**给一条爆款视频，换掉你想换的（人物、商品、场景、画风），其余全部照原片来**：镜头切换时机、机位、构图、运镜、动作节拍。
+
+它先用本地 FFmpeg 把原片拆成逐镜合同（候选切点 → 逐帧确认真硬切 → 每镜写清看到了什么、要换成什么），等你确认后再生成，最后按原片帧率**整数帧回拼**，机器验收每个硬切 0 帧误差，并自动出左右分屏、逐秒看板和下面这种对比 GIF。
+
+> 每组都是 **左：原片 ｜ 右：复刻**，原片节选 9–15 秒。复刻全部按本技能流程做出：整段替换后跑偏的个别镜头单独重做，再按镜校准回拼，没有手工修帧。
+
+<table>
+  <tr>
+    <td width="33%"><img src="docs/readme-assets/replicate-douyin-skincare.gif" width="100%" alt="douyin-skincare"/></td>
+    <td width="33%"><img src="docs/readme-assets/replicate-dance.gif" width="100%" alt="dance"/></td>
+    <td width="33%"><img src="docs/readme-assets/replicate-street-food.gif" width="100%" alt="street-food"/></td>
+  </tr>
+  <tr>
+    <td align="center"><sub>抖音真人带货 · 换人换场景，产品不换</sub></td>
+    <td align="center"><sub>舞蹈 · 换舞者，动作逐拍</sub></td>
+    <td align="center"><sub>美食探店 · 换菜品换后厨</sub></td>
+  </tr>
+</table>
+
+<p><img src="docs/readme-assets/replicate-tvc-perfume.gif" width="100%" alt="tvc-perfume"/></p>
+<p align="center"><sub>TVC · 换模特与光粒，8 个硬切全部 0 帧</sub></p>
+
+<p><img src="docs/readme-assets/replicate-ai-manju.gif" width="100%" alt="ai-manju"/></p>
+<p align="center"><sub>AI 漫剧 · 写实转日系二次元，走位表情照原片</sub></p>
+
+<p><img src="docs/readme-assets/replicate-outfit-change.gif" width="100%" alt="outfit-change"/></p>
+<p align="center"><sub>变装卡点 · 两套裙子换成马面裙与红礼服，变装落在原片同一帧</sub></p>
+
+<p><img src="docs/readme-assets/replicate-city-promo.gif" width="100%" alt="city-promo"/></p>
+<p align="center"><sub>文旅宣传 · 现代都市换成江南古城，运镜转场保留</sub></p>
+
+<p><img src="docs/readme-assets/replicate-film-action.gif" width="100%" alt="film-action"/></p>
+<p align="center"><sub>电影片段 · 火焰换电光、老巷换赛博朋克（镜头时机未完全对上，见报告）</sub></p>
+
+<p><img src="docs/readme-assets/replicate-talking-review.gif" width="100%" alt="talking-review"/></p>
+<p align="center"><sub>口播测评 · 换主播换商品（口型未对齐原音轨，见报告）</sub></p>
+
+<sub>⚠️ 以上原片取自网络公开视频，仅为 skills 能力测试使用，不作商业用途；如有侵权请联系 ksgt950817@gmail.com 删除。逐镜分镜、验收报告与完整分屏视频见 <a href="showcase/xiaoma-replicate/">showcase/xiaoma-replicate</a>。</sub>
+
+**它怎么做到的**
+
+| 步骤 | 谁来做 | 产出 |
+|---|---|---|
+| 拆原片 | 脚本：场景切点 + 抽帧联系表 + 切点前后逐帧图 | 候选镜头表 |
+| 定分镜 | 模型看图：合并闪光/特效造成的假切点，逐镜写观察与替换方案 | `storyboard.json`（等你确认） |
+| 生成 | 原片当参考视频 + 新主体参考图，整段替换；不支持参考视频时逐镜「先出替换关键帧再出视频」 | 草稿 → 终版 |
+| 回拼验收 | 脚本：按原片帧率整数帧回拼，帧数守恒，硬切 0 帧检查 | 无字底片、分屏、看板、GIF、验收报告 |
+
 ---
 
 ## ✨ 技能总览
 
-| 技能 | 一句话能力 | 类型 | 状态 |
-|---|---|---|---|
-| **xiaoma-studio** | 用代码做爆款级动效视频、HTML 幻灯片、动效官网 | 🎬 视频 | 🏆 成熟 |
-| **xiaoma-opus3d** | three.js 纯代码搭建可嵌入网页的交互式 3D 场景 | 🏙️ 3D | 🏆 成熟 |
-| **xiaoma-ppt** | 把任意文档套进你自己的 PPT 模板，出可编辑 pptx | 📊 PPT | 🏆 成熟 |
-| **xiaoma-director** | 17 片种编导分镜表 + 分镜图 + 单文件 HTML 交付 | 🎬 视频 | 🏆 成熟 |
-| **xiaoma-short-drama** | 8 片种短剧 / 漫剧：全剧单元与付费点 → 剧本 → 分镜 → 出片 → 剪辑 → 三评委自评 | 🎭 视频 | 🌱 v0.4 |
-| **xiaoma-editor** | 逐镜片段拼成片：入出点、三层混音、字幕字卡、成片体检报告 | ✂️ 视频 | 🌱 v0.1 |
-| **xiaoma-designer** | 海报/封面/KV/Logo 设计与评审，为生图模型写高质量提示词 | 🎨 设计 | 🏆 成熟 |
-| **xiaoma-write-article** | 选题评分→框架→写作→去 AI 味→配图的深度长文生产线 | ✍️ 写作 | 🌱 v0.1 |
-| **xiaoma-write-xhs** | 话题或长文 → 3:4 轮播小红书帖，交付发布就绪包 | 📕 写作 | 🌱 v0.1 |
-| **xiaoma-de-ai** | 任意文本四级去 AI 味，附逐级对照报告 | ✨ 写作 | 🌱 v0.1 |
-| **xiaoma-gen-image** | 五要素提示词 + 人物设计逻辑 + 两档生成的生图编排 | 🖼️ 图片 | 🌱 v0.1 |
-| **xiaoma-gen-infographic** | 知识拆解 + 五大布局框架 + 提示词包的信息图生产线 | 📈 图片 | 🌱 v0.1 |
-| **xiaoma-gen-cover** | 三创意方向 + 平台规格锁定的封面生产线 | 🎨 图片 | 🌱 v0.1 |
-| **xiaoma-gen-video** | 导演式提示词 + 草稿试参数 + 确认出片的视频编排 | 🎥 视频 | 🌱 v0.1 |
-| **xiaoma-video-script** | 3 秒钩子 + 口播逐字稿 + 分镜表的短视频脚本 | 📜 视频 | 🌱 v0.1 |
-| **xiaoma-gen-ui** | 指定技术栈 + 10 大设计参考源 + awwwards 级品质自检 | 🖥️ 网页 | 🌱 v0.1 |
+**🎬 视频**
+
+| 技能 | 一句话能力 | 状态 |
+|---|---|---|
+| **xiaoma-replicate** 🆕 | 给一条爆款，换人/换商品/换场景/换画风，镜头切点照原片，硬切 0 帧验收 | 🌱 v0.1 |
+| **xiaoma-studio** | 用代码做爆款级动效视频、HTML 幻灯片、动效官网 | 🏆 成熟 |
+| **xiaoma-director** | 17 片种编导分镜表 + 分镜图 + 单文件 HTML 交付 | 🏆 成熟 |
+| **xiaoma-short-drama** | 8 片种短剧 / 漫剧：全剧单元与付费点 → 剧本 → 分镜 → 出片 → 剪辑 → 三评委自评 | 🌱 v0.4 |
+| **xiaoma-editor** | 逐镜片段拼成片：入出点、三层混音、字幕字卡、成片体检报告 | 🌱 v0.1 |
+| **xiaoma-gen-video** | 导演式提示词 + 草稿试参数 + 确认出片的视频编排 | 🌱 v0.1 |
+| **xiaoma-video-script** | 3 秒钩子 + 口播逐字稿 + 分镜表的短视频脚本 | 🌱 v0.1 |
+
+**🎨 设计与图片**
+
+| 技能 | 一句话能力 | 状态 |
+|---|---|---|
+| **xiaoma-designer** | 海报/封面/KV/Logo 设计与评审，为生图模型写高质量提示词 | 🏆 成熟 |
+| **xiaoma-gen-image** | 五要素提示词 + 人物设计逻辑 + 两档生成的生图编排 | 🌱 v0.1 |
+| **xiaoma-gen-infographic** | 知识拆解 + 五大布局框架 + 提示词包的信息图生产线 | 🌱 v0.1 |
+| **xiaoma-gen-cover** | 三创意方向 + 平台规格锁定的封面生产线 | 🌱 v0.1 |
+
+**✍️ 写作**
+
+| 技能 | 一句话能力 | 状态 |
+|---|---|---|
+| **xiaoma-write-article** | 选题评分→框架→写作→去 AI 味→配图的深度长文生产线 | 🌱 v0.1 |
+| **xiaoma-write-xhs** | 话题或长文 → 3:4 轮播小红书帖，交付发布就绪包 | 🌱 v0.1 |
+| **xiaoma-de-ai** | 任意文本四级去 AI 味，附逐级对照报告 | 🌱 v0.1 |
+
+**🧩 网页 · 3D · PPT**
+
+| 技能 | 一句话能力 | 状态 |
+|---|---|---|
+| **xiaoma-gen-ui** | 指定技术栈 + 10 大设计参考源 + awwwards 级品质自检 | 🌱 v0.1 |
+| **xiaoma-opus3d** | three.js 纯代码搭建可嵌入网页的交互式 3D 场景 | 🏆 成熟 |
+| **xiaoma-ppt** | 把任意文档套进你自己的 PPT 模板，出可编辑 pptx | 🏆 成熟 |
 
 ## 📊 我想做……用哪个？
 
 | 你说 | 它接手 |
 |---|---|
+| "照这条爆款做一条同款 / 换成我的产品" | xiaoma-replicate |
+| "把这段视频换个人、换个场景、换个画风" | xiaoma-replicate |
 | "我要做个宣传片/动效视频（代码渲染）" | xiaoma-studio |
 | "把这段视频拆成分镜 / 帮我出分镜表" | xiaoma-director |
 | "做个 AI 短剧 / 漫剧，写剧本和分镜" | xiaoma-short-drama |

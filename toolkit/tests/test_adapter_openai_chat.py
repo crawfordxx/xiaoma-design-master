@@ -62,6 +62,16 @@ class OkCases(unittest.TestCase):
         self.assertTrue(call["url"].endswith("/v1/chat/completions"))
         self.assertEqual(call["headers"]["Authorization"], "Bearer sk-test")
 
+    def test_reference_video_rejected_without_call(self):
+        """chat 协议传不了参考视频：必须明确失败，不能静默丢掉参考再出片计费。"""
+        ft = FakeTransport(content="https://cdn.example.com/a.mp4")
+        ad = make_adapter(ft)
+        r = ad.generate_video(VideoRequest(prompt="x", model="video-model",
+                                            ref_videos=["https://cdn.example.com/src.mp4"]))
+        self.assertFalse(r.ok)
+        self.assertIn("参考", r.error)
+        self.assertEqual(ft.calls, [])
+
     def test_generate_image_extracts_url(self):
         ft = FakeTransport(content="![img](https://cdn.example.com/b.png)")
         ad = make_adapter(ft)

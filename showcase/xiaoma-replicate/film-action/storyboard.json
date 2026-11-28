@@ -1,0 +1,213 @@
+{
+  "schemaVersion": 1,
+  "source": "source.mp4（原片节选，不随仓库分发）",
+  "fps": "25/1",
+  "range": {
+    "start": 0.0,
+    "end": 10.16
+  },
+  "output": {
+    "ratio": "16:9",
+    "width": 1280,
+    "height": 720
+  },
+  "summary": "保留原片 12 个硬切、13 段镜头的切换时机、机位、构图、手部动作与特效节奏（42 个候选切点中 30 个是火光闪烁/手入画/甩镜造成的假切点，已合并，另补 0.52s 一个漏检硬切）；火焰全部换成蓝白色电光/闪电；老砖墙巷子换成赛博朋克霓虹小巷（湿地面、霓虹反光）；主角换成原创的黑色机能风外套青年，反派换成原创的银发机械义肢中年人；原片水印不复刻；整段 11 秒一次生成，按原片时间对齐回拼。",
+  "keep": [
+    "镜头顺序与硬切点",
+    "景别、构图、运镜",
+    "动作节点与特效节奏"
+  ],
+  "change": [
+    "人物身份与服装（原创主角/反派）",
+    "火焰特效→蓝白电光",
+    "场景→赛博朋克霓虹小巷",
+    "去除平台水印"
+  ],
+  "shots": [
+    {
+      "id": "s01",
+      "start": 0.0,
+      "end": 0.52,
+      "route": "generate",
+      "hardCutBefore": false,
+      "observations": "远景仰拍老砖墙，墙面中上部嵌一个圆形小装置；0.16s 起装置内亮起红光。夜景，暗绿色调，右上角有平台水印。",
+      "direction": "换成赛博朋克霓虹小巷的潮湿墙面（金属板+旧砖混合，墙脚霓虹反光），墙上圆形装置换成圆形能量节点，0.16s 亮起红光；机位、景别不变。",
+      "subjects": [],
+      "captions": [],
+      "clip": "04-生成/final-2.mp4",
+      "clipOffset": 0.0
+    },
+    {
+      "id": "s02",
+      "start": 0.52,
+      "end": 1.48,
+      "route": "generate",
+      "hardCutBefore": true,
+      "observations": "硬切到该圆形装置正面特写，黑底中只见四颗红色发光圆点；0.80s 起一圈白色旋风状能量从下方卷起绕装置旋转（0.80/0.92/1.08 等候选点都是这团闪光造成，同一机位），1.4s 前后红点熄灭、只剩旋涡。",
+      "direction": "同机位特写；白色旋风换成蓝白色电弧旋涡环绕能量节点、带火花迸溅；红光点节奏不变。",
+      "subjects": [],
+      "captions": [],
+      "clip": "04-生成/final-2.mp4",
+      "clipOffset": 0.52
+    },
+    {
+      "id": "s03",
+      "start": 1.48,
+      "end": 1.96,
+      "route": "generate",
+      "hardCutBefore": true,
+      "observations": "硬切：夜色蓝天下砖墙整面向镜头炸开，砖块飞向镜头；墙上一盏壁灯亮着。",
+      "direction": "霓虹小巷墙面被一道电光冲击炸开，金属碎片和砖块飞向镜头，壁灯换成霓虹灯牌（无文字），夜空偏青蓝。",
+      "subjects": [],
+      "captions": [],
+      "clip": "04-生成/final-2.mp4",
+      "clipOffset": 1.48
+    },
+    {
+      "id": "s04",
+      "start": 1.96,
+      "end": 2.24,
+      "route": "generate",
+      "hardCutBefore": true,
+      "observations": "硬切：低机位，碎砖纷飞中一名男子站在墙边，右臂前伸，背后壁灯。",
+      "direction": "换成主角 char-hero（黑色机能风外套青年），低机位、碎片纷飞、右臂前伸姿势不变。",
+      "subjects": [
+        "char-hero"
+      ],
+      "captions": [],
+      "clip": "04-生成/final-2.mp4",
+      "clipOffset": 1.96
+    },
+    {
+      "id": "s05",
+      "start": 2.24,
+      "end": 3.6,
+      "route": "generate",
+      "hardCutBefore": true,
+      "observations": "硬切：手部大特写，暗背景带蓝色虚化光斑；一只手握住一根红柄短棒，另一只手从上方握上来并拧动。",
+      "direction": "换成主角戴黑色机能手套的双手，握住一根发红光的金属短柄并拧动，柄端迸出细小蓝色电火花；背景蓝色霓虹虚化光斑。",
+      "subjects": [
+        "char-hero"
+      ],
+      "captions": [],
+      "clip": "04-生成/final-2.mp4",
+      "clipOffset": 2.24
+    },
+    {
+      "id": "s06",
+      "start": 3.6,
+      "end": 4.32,
+      "route": "generate",
+      "hardCutBefore": true,
+      "observations": "硬切：砖墙近景，墙洞喷出一团火焰；3.76s 双手从画面下方扫入（3.76/3.80/3.92 候选是手入画和火光变化，同机位），双掌在墙前合拢，4.28s 爆出一团火光。",
+      "direction": "墙洞喷出的火焰换成蓝白色电光喷射；双手扫入、双掌合拢、4.28s 爆闪的时机不变，爆闪换成电光爆闪。",
+      "subjects": [
+        "char-hero"
+      ],
+      "captions": [],
+      "clip": "04-生成/final-2.mp4",
+      "clipOffset": 3.6
+    },
+    {
+      "id": "s07",
+      "start": 4.32,
+      "end": 4.76,
+      "route": "generate",
+      "hardCutBefore": true,
+      "observations": "硬切：中景侧拍，夜色蓝背景，穿卡其衬衫的男子侧身站在墙前，双掌按在墙上，掌心燃起火焰。",
+      "direction": "换成主角 char-hero 侧身中景，双掌按在霓虹小巷湿墙上，掌心窜出蓝白电光；构图与动作不变。",
+      "subjects": [
+        "char-hero"
+      ],
+      "captions": [],
+      "clip": "04-生成/final-2.mp4",
+      "clipOffset": 4.32
+    },
+    {
+      "id": "s08",
+      "start": 4.76,
+      "end": 5.84,
+      "route": "generate",
+      "hardCutBefore": true,
+      "observations": "硬切：斜角墙面特写，砖缝呈对角线；手掌沿墙面推过，身后留下一长条火焰，火焰越烧越旺铺满左半画面。",
+      "direction": "手掌推过的轨迹留下蓝白电光/闪电纹沿墙缝蔓延，越来越亮；斜角构图、手掌推进方向和节奏不变。",
+      "subjects": [
+        "char-hero"
+      ],
+      "captions": [],
+      "clip": "04-生成/final-2.mp4",
+      "clipOffset": 4.76
+    },
+    {
+      "id": "s09",
+      "start": 5.84,
+      "end": 7.2,
+      "route": "generate",
+      "hardCutBefore": true,
+      "observations": "硬切：正对墙面的俯视/仰视角度，双臂从上方伸入，两手沿墙面画出火线，火线向两侧延伸成大图形，6.6s 后一只手从右侧再伸入按压墙面（6.76/7.08 候选为火光变化，同机位）。",
+      "direction": "火线换成蓝白电光线，在湿润的霓虹墙面上延伸；双臂进入方向、按压节点不变。",
+      "subjects": [
+        "char-hero"
+      ],
+      "captions": [],
+      "clip": "04-生成/final-2.mp4",
+      "clipOffset": 5.84
+    },
+    {
+      "id": "s10",
+      "start": 7.2,
+      "end": 7.76,
+      "route": "generate",
+      "hardCutBefore": true,
+      "observations": "硬切：火焰与砖面大特写，镜头贴近墙面，左下有手在移动，火焰翻腾（7.24/7.32/7.56/7.64 候选为火焰闪烁）。",
+      "direction": "换成电弧翻腾的大特写，手部为黑手套；节奏不变。",
+      "subjects": [
+        "char-hero"
+      ],
+      "captions": [],
+      "clip": "04-生成/final-2.mp4",
+      "clipOffset": 7.2
+    },
+    {
+      "id": "s11",
+      "start": 7.76,
+      "end": 8.64,
+      "route": "generate",
+      "hardCutBefore": false,
+      "observations": "接 s10 同一镜：7.76s 起镜头突然加速甩动、贴着墙面跟随一条火线移动，砖面斜向模糊（逐帧细查 7.72→7.76 火线连续，判为甩镜起动而非硬切；8.08 候选为甩镜中的运动）。",
+      "direction": "跟随一条蓝白闪电沿墙缝游走的快速甩镜，运动模糊方向一致。",
+      "subjects": [],
+      "captions": [],
+      "clip": "04-生成/final-2.mp4",
+      "clipOffset": 7.76
+    },
+    {
+      "id": "s12",
+      "start": 8.64,
+      "end": 9.2,
+      "route": "generate",
+      "hardCutBefore": true,
+      "observations": "硬切：正面远景整面墙，火焰在墙面烧出一个巨大的人形/掌印状发光图案，两侧黑暗。",
+      "direction": "整面墙被蓝白电光勾勒出一个巨大的发光掌印图案，墙面湿润反光，两侧霓虹暗光；构图不变。",
+      "subjects": [],
+      "captions": [],
+      "clip": "04-生成/final-2.mp4",
+      "clipOffset": 8.64
+    },
+    {
+      "id": "s13",
+      "start": 9.2,
+      "end": 10.16,
+      "route": "generate",
+      "hardCutBefore": true,
+      "observations": "硬切：反派胸像特写，长发中年男子身穿褐色长袍，背景为室内格窗与门框；先抬头惊视，9.4s 起挥动手中长布/软鞭横扫过画面。",
+      "direction": "换成反派 char-villain（银发、机械义肢的中年人），背景换成霓虹小巷门口；抬头惊视→9.4s 用机械义肢挥动发光长鞭横扫画面的节奏不变。",
+      "subjects": [
+        "char-villain"
+      ],
+      "captions": [],
+      "clip": "04-生成/final-2.mp4",
+      "clipOffset": 9.2
+    }
+  ]
+}

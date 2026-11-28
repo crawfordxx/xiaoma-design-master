@@ -3,7 +3,8 @@
 
 用法:
     gen image --prompt "..." [--ref 图] [--ratio 3:4] [--tier draft|final] [--model M] [--out 路径] [--dry-run]
-    gen video --prompt "..." [--ref 图] [--duration 10] [--ratio 9:16] [--tier] [--model] [--out] [--dry-run]
+    gen video --prompt "..." [--ref 图] [--ref-video 视频] [--ref-mode first-frame|reference]
+              [--duration 10] [--ratio 9:16] [--tier] [--model] [--out] [--dry-run]
     gen llm   --prompt "..." [--system "..."] [--model M] [--json]
     gen models [--cap image|video|llm]
     gen balance
@@ -99,6 +100,10 @@ def dry_run_line(cap: str, req) -> str:
     if getattr(req, "duration", None):
         parts.append(f"duration={req.duration}")
     parts.append(f"refs={len(req.refs)}")
+    if getattr(req, "ref_videos", None):
+        parts.append(f"ref_videos={len(req.ref_videos)}")
+    if getattr(req, "ref_mode", None):
+        parts.append(f"mode={req.ref_mode}")
     parts.append(f"prompt={req.prompt[:80]}")
     return " ".join(parts)
 
@@ -121,7 +126,8 @@ def cmd_image(args) -> int:
 
 def cmd_video(args) -> int:
     reg = load_or_die(args.config)
-    req = VideoRequest(prompt=args.prompt, refs=args.ref or [], duration=args.duration,
+    req = VideoRequest(prompt=args.prompt, refs=args.ref or [], ref_videos=args.ref_video or [],
+                       ref_mode=args.ref_mode, duration=args.duration,
                        ratio=args.ratio, tier=args.tier, model=args.model,
                        out=args.out, dry_run=args.dry_run)
     res = reg.resolve("video", req.tier if not req.model else None, req.model)
@@ -216,6 +222,9 @@ def build_parser() -> argparse.ArgumentParser:
     v = sub.add_parser("video", parents=[common], help="生成视频")
     add_gen(v)
     v.add_argument("--duration", type=int)
+    v.add_argument("--ref-video", action="append", help="参考视频（公网 URL 或素材 ID，可多次）")
+    v.add_argument("--ref-mode", choices=["first-frame", "reference"],
+                   help="first-frame=--ref 作首帧；reference=--ref 作参考图（给了 --ref-video 时默认）")
 
     l = sub.add_parser("llm", parents=[common], help="批量文本任务")
     l.add_argument("--prompt", required=True)

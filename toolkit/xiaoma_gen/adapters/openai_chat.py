@@ -92,6 +92,9 @@ class OpenaiChatAdapter(Adapter):
         return self._call(req.model, prompt, req.refs)
 
     def generate_video(self, req: VideoRequest) -> GenResult:
+        if getattr(req, "ref_videos", None) or getattr(req, "ref_mode", None) == "reference":
+            # chat 协议只能附图片：静默丢掉参考视频会生成一条不相干的片子还照样计费
+            return GenResult(ok=False, error="openai-chat 协议不支持参考视频 / 参考模式，请改用 async-video 协议的视频模型")
         prompt = _augment_prompt(req.prompt, req.ratio, req.duration)
         return self._call(req.model, prompt, req.refs)
 

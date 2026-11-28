@@ -73,6 +73,14 @@ class DryRunTests(unittest.TestCase):
         self.assertEqual(r.returncode, 0, msg=r.stdout + r.stderr)
         self.assertIn("vid-model-fast", r.stdout)  # 默认 draft 档
 
+    def test_video_dry_run_counts_ref_videos(self):
+        r = run_gen(["video", "--prompt", "参考视频1的运镜", "--ref", "asset://mat_a",
+                     "--ref-video", "https://cdn.example.com/src.mp4", "--ref-mode", "reference",
+                     "--dry-run", "--config", str(self.cfg)])
+        self.assertEqual(r.returncode, 0, msg=r.stdout + r.stderr)
+        self.assertIn("ref_videos=1", r.stdout)
+        self.assertIn("mode=reference", r.stdout)
+
     def test_dry_run_counts_refs(self):
         r = run_gen(["image", "--prompt", "参考图", "--ref", "a.jpg", "--ref", "b.jpg",
                      "--dry-run", "--config", str(self.cfg)])

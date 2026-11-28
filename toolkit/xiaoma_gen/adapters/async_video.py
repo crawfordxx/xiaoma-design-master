@@ -1,6 +1,9 @@
 """异步任务视频适配器（async-video 协议：异步任务提交 + 轮询）。
 
-提交: POST <base>/v1/video/generations  {model, prompt, image?, metadata:{duration, ratio, generate_audio, watermark}}
+提交: POST <base>/v1/video/generations  {model, prompt, image?, metadata:{duration, ratio, generate_audio, watermark,
+      reference_images?, reference_videos?}}
+模式: 首帧（顶层 image）与参考（metadata.reference_*）互斥；给了参考视频或 ref_mode=reference 走参考模式。
+素材: 公网 URL 或平台素材 ID（asset://…，含人脸的素材通常要先在平台过审拿 ID）。
 轮询: GET  <base>/v1/video/generations/{task_id} → data.status: NOT_START/SUBMITTED/QUEUED/IN_PROGRESS → SUCCESS/FAILURE
 注意: 失败时 data.data.content.video_url 里装的是错误文案——只能信状态，不能信 URL。
 """
@@ -14,6 +17,7 @@ from .base import Adapter, resolve_key
 
 _SUBMIT_TIMEOUT = 60
 _POLL_TOTAL = 600  # 视频生成几分钟属正常
+_REMOTE = ("http://", "https://", "asset://")
 
 
 class AsyncVideoAdapter(Adapter):
@@ -38,16 +42,25 @@ class AsyncVideoAdapter(Adapter):
         return {"_raw": text, "_status": status}
 
     def generate_video(self, req: VideoRequest) -> GenResult:
+        if req.ref_videos and req.ref_mode == "first-frame":
+            return GenResult(ok=False, error="首帧模式不能带参考视频：去掉 --ref-video，或改用 --ref-mode reference")
+        if req.ref_mode == "reference" and not (req.refs or req.ref_videos):
+            return GenResult(ok=False, error="参考模式至少要给一张 --ref 参考图或一段 --ref-video 参考视频")
         body: dict = {"model": req.model, "prompt": req.prompt}
-        # 参考图：只收公网 URL（该网关 base64 会 asset_ref_invalid）
-        if req.refs:
-            for ref in req.refs:
-                if not ref.startswith(("http://", "https://")):
-                    return GenResult(
-                        ok=False,
-                        error="该视频接口的参考图只收公网 URL（本地图请先上传取 URL）")
-            body["image"] = req.refs[0]  # 首帧图
+        # 素材只收公网 URL 或素材 ID（该网关 base64 会 asset_ref_invalid）
+        for ref in [*req.refs, *req.ref_videos]:
+            if not ref.startswith(_REMOTE):
+                return GenResult(
+                    ok=False,
+                    error="该视频接口的参考素材只收公网 URL 或素材 ID（asset://…），本地文件请先上传取 URL")
         meta: dict = {"generate_audio": True, "watermark": False}
+        if req.ref_videos or req.ref_mode == "reference":
+            if req.refs:
+                meta["reference_images"] = list(req.refs)
+            if req.ref_videos:
+                meta["reference_videos"] = list(req.ref_videos)
+        elif req.refs:
+            body["image"] = req.refs[0]  # 首帧图
         if req.duration:
             meta["duration"] = req.duration
         if req.ratio:

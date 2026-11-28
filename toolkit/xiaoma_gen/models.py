@@ -18,7 +18,9 @@ class ImageRequest:
 @dataclass
 class VideoRequest:
     prompt: str
-    refs: list[str] = field(default_factory=list)
+    refs: list[str] = field(default_factory=list)   # first-frame 模式：首帧图；reference 模式：参考图
+    ref_videos: list[str] = field(default_factory=list)  # 参考视频（动作/运镜参考）
+    ref_mode: str | None = None                     # first-frame | reference；给了参考视频默认 reference
     duration: int | None = None                     # 秒
     ratio: str | None = None
     tier: str = "draft"

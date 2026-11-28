@@ -1,0 +1,174 @@
+{
+  "schemaVersion": 1,
+  "source": "source.mp4（原片节选，不随仓库分发）",
+  "fps": "30/1",
+  "range": {
+    "start": 0.0,
+    "end": 9.5
+  },
+  "output": {
+    "ratio": "16:9",
+    "width": 1280,
+    "height": 720
+  },
+  "summary": "保留原片 9 个镜头的顺序、硬切点、景别、机位、运镜与沙漠黄昏/金色光粒氛围；女主整体替换为新 AI 女模特（东方面孔、黑色利落短发、正红色丝绸长裙，白底全身图已送审），原片人物身份与黑色服装不保留；光粒改为更暖的玫瑰金；全部镜头整段 10 秒一次生成（参考视频=原片已过审素材），按原片时间轴整数帧回拼；原片角落水印不复刻、不加字。",
+  "keep": [
+    "镜头顺序与硬切点",
+    "景别、构图、运镜",
+    "动作节点与表情",
+    "台词与说话人",
+    "字幕节点"
+  ],
+  "change": [
+    "女主身份/发型/服装 → 新 AI 女模特（东方面孔、黑色利落短发、正红丝绸长裙）",
+    "金色光粒 → 玫瑰金光粒",
+    "原片角落水印去掉"
+  ],
+  "shots": [
+    {
+      "id": "s01",
+      "start": 0.0,
+      "end": 0.967,
+      "route": "generate",
+      "hardCutBefore": false,
+      "observations": "女主脸部特写，侧向画右上方仰视天空，短发、红唇，暮色蓝灰天空背景，左侧有虚化的沙丘轮廓；镜头缓慢推近。",
+      "direction": "换成新模特的仰视脸部特写，同一侧向角度与画面位置，黄昏冷暖混合光，背景沙丘虚化。",
+      "subjects": [
+        "新模特"
+      ],
+      "captions": [],
+      "clip": "04-生成/final.mp4",
+      "clipOffset": 0.0,
+      "clipEnd": 1.0
+    },
+    {
+      "id": "s02",
+      "start": 0.967,
+      "end": 2.367,
+      "route": "generate",
+      "hardCutBefore": true,
+      "observations": "背面中景逆光：女主背对镜头、右手举起一枚发光小球（香水瓶）对着天空，身后太阳形成光晕，黑色无袖上衣，地平线很低。",
+      "direction": "新模特背影举起发光的透明小瓶对着落日，逆光轮廓，正红丝绸长裙肩带与短发轮廓清楚；构图、举手动作不变。",
+      "subjects": [
+        "新模特"
+      ],
+      "captions": [],
+      "clip": "04-生成/final.mp4",
+      "clipOffset": 1.0,
+      "clipEnd": 2.417
+    },
+    {
+      "id": "s03",
+      "start": 2.367,
+      "end": 3.767,
+      "route": "generate",
+      "hardCutBefore": true,
+      "observations": "透过圆形镜面/镜片看到的虚焦剪影：人物抬手，画面大面积白色逆光，边缘是圆形镜框与暗色沙地。",
+      "direction": "圆形镜面里的新模特虚焦剪影抬手，强逆光白晕，红裙在剪影中隐约可见。",
+      "subjects": [
+        "新模特"
+      ],
+      "captions": [],
+      "clip": "04-生成/final.mp4",
+      "clipOffset": 2.417,
+      "clipEnd": 3.833
+    },
+    {
+      "id": "s04",
+      "start": 3.767,
+      "end": 4.867,
+      "route": "generate",
+      "hardCutBefore": true,
+      "observations": "眼部大特写，侧脸，睫毛与虹膜清晰，脸颊前有暖色光斑/烟雾掠过，色调暖橙与冷蓝。",
+      "direction": "新模特东方眼型的眼部大特写，同样机位与光斑掠过，玫瑰金暖色光斑。",
+      "subjects": [
+        "新模特"
+      ],
+      "captions": [],
+      "clip": "04-生成/final.mp4",
+      "clipOffset": 3.833,
+      "clipEnd": 4.875
+    },
+    {
+      "id": "s05",
+      "start": 4.867,
+      "end": 6.633,
+      "route": "generate",
+      "hardCutBefore": true,
+      "observations": "仰拍：人物斜向漂浮在巨大弧形圆环前，身体与画面成对角线，裙摆飘动，满屏金色光粒与大光斑，机位缓慢旋转（4.933、5.733 为光斑闪烁造成的假切点，已合并）。",
+      "direction": "新模特穿正红丝绸长裙斜向悬浮在巨大圆环前，同样仰拍角度与旋转运镜，光粒改为玫瑰金。",
+      "subjects": [
+        "新模特"
+      ],
+      "captions": [],
+      "clip": "04-生成/final.mp4",
+      "clipOffset": 4.875,
+      "clipEnd": 6.5
+    },
+    {
+      "id": "s06",
+      "start": 6.633,
+      "end": 7.6,
+      "route": "generate",
+      "hardCutBefore": true,
+      "observations": "倒置构图中景：人物头朝下（画面翻转），面部朝向镜头，上方是带光粒的圆环，下方是云层天空。",
+      "direction": "新模特倒置中景，红裙、短发，圆环与玫瑰金光粒，翻转构图不变。",
+      "subjects": [
+        "新模特"
+      ],
+      "captions": [],
+      "clip": "04-生成/final.mp4",
+      "clipOffset": 6.5,
+      "clipEnd": 7.458
+    },
+    {
+      "id": "s07",
+      "start": 7.6,
+      "end": 8.6,
+      "route": "generate",
+      "hardCutBefore": true,
+      "observations": "远一些的仰拍：人物在云层天空前漂浮，长裙向下飘，周围细碎光粒，背景大团白云。",
+      "direction": "新模特红裙在云前悬浮，裙摆飘落方向与位置不变，玫瑰金细光粒。",
+      "subjects": [
+        "新模特"
+      ],
+      "captions": [],
+      "clip": "04-生成/final.mp4",
+      "clipOffset": 7.458,
+      "clipEnd": 8.292
+    },
+    {
+      "id": "s08",
+      "start": 8.6,
+      "end": 9.467,
+      "route": "generate",
+      "hardCutBefore": true,
+      "observations": "倒置/侧转构图：人物横躺漂浮在竖直的圆环柱前，长裙向左上飘，脸在画面右侧，光粒漂移。",
+      "direction": "新模特同样姿态横向悬浮，红色长裙向画左上飘，圆环竖直在中间。",
+      "subjects": [
+        "新模特"
+      ],
+      "captions": [],
+      "clip": "04-生成/final.mp4",
+      "clipOffset": 8.292,
+      "clipEnd": 9.208
+    },
+    {
+      "id": "s09",
+      "start": 9.467,
+      "end": 9.5,
+      "route": "generate",
+      "hardCutBefore": true,
+      "observations": "真硬切，只有 1 帧：沙漠远景，人物站在画面右侧沙地上，满天金色光粒。",
+      "direction": "新模特远景站在沙漠右侧，玫瑰金光粒；单帧镜头随整段生成，不单独生成。",
+      "subjects": [
+        "新模特"
+      ],
+      "captions": [],
+      "clip": "04-生成/final.mp4",
+      "clipOffset": 9.208,
+      "clipEnd": 9.2413
+    }
+  ],
+  "maxRetime": 0.2
+}
