@@ -22,6 +22,9 @@ EDITOR = SKILLS / "xiaoma-editor" / "references"
 DESIGNER = SKILLS / "xiaoma-designer" / "references"
 OPUS3D = SKILLS / "xiaoma-opus3d" / "references"
 PPT = SKILLS / "xiaoma-ppt" / "references"
+GEN_UI = SKILLS / "xiaoma-gen-ui" / "references"
+SCRIPT = SKILLS / "xiaoma-video-script" / "references"
+COVER = SKILLS / "xiaoma-gen-cover" / "references"
 
 DIRECTOR_GENRES = [
     ("tvc", "TVC 广告"), ("brand-film", "品牌形象宣传片"), ("product-promo", "产品宣传片"),
@@ -77,7 +80,7 @@ GROUPS = [
     ("代码动效视频(30 条高赞样本)", [
         ("s-research", "研究底稿:30 条样本表", STUDIO / "research.md", True),
         ("s-aesthetics", "审美规则", STUDIO / "aesthetics.md", False),
-        ("s-mgstyles", "经典动效风格卡(15 种)", STUDIO / "mg-styles.md", False),
+        ("s-mgstyles", "经典动效风格卡(17 种)", STUDIO / "mg-styles.md", False),
         ("s-artdir", "配图与视频的审美逻辑", STUDIO / "art-direction.md", False),
         ("s-motion", "动效语法", STUDIO / "motion.md", False),
         ("s-storyboard", "分镜与节奏", STUDIO / "storyboard.md", False),
@@ -86,7 +89,22 @@ GROUPS = [
         ("s-aiassets", "搭配生成模型出素材", STUDIO / "ai-assets.md", False),
         ("s-prompts", "可直接抄的提示词", STUDIO / "prompts.md", False),
         ("s-slides", "HTML 幻灯片", STUDIO / "slides.md", False),
+        ("s-textures", "材质配方:纸张/黏土/毛毡/半调滤镜", STUDIO / "textures.md", False),
         ("s-web", "网页:官网、落地页、展厅大屏", STUDIO / "web.md", False),
+    ]),
+    ("口播 B-roll 镜头库", [
+        ("s-broll", "逐句配镜头:工作流、句型→镜头、时长对齐", STUDIO / "broll.md", False),
+        ("s-broll-rules", "版式与工程规则:安全区、字号、成片层、写新镜头", STUDIO / "broll-rules.md", False),
+        ("s-broll-styles", "16 套视觉风格令牌与选法", STUDIO / "broll-styles.md", False),
+        ("s-broll-shots", "镜头词典:505 种按句型查", STUDIO / "broll-shots.md", False),
+    ]),
+    ("网站 · 封面 · 脚本", [
+        ("u-motion", "网页动效系统:令牌、配方、禁令", GEN_UI / "motion-system.md", False),
+        ("u-pages", "页面库:按站点类型排信息架构", GEN_UI / "page-library.md", False),
+        ("u-check", "网站交付前检查清单", GEN_UI / "quality-checklist.md", False),
+        ("u-cover-styles", "封面视觉系统 12 式", COVER / "styles.md", False),
+        ("u-cover-og", "分享图规则与校验", COVER / "og-rules.md", False),
+        ("u-beatgrid", "故事型短视频:拍网格与分镜 schema", SCRIPT / "beat-grid.md", False),
     ]),
     ("剪辑与成片", [
         ("e-cut", "剪辑节奏:入出点、内部切镜、闪帧", EDITOR / "cut-rhythm.md", False),
@@ -117,12 +135,15 @@ GROUPS = [
         ("v-strategy", "海报/KV 策略层", DESIGNER / "strategy.md", False),
         ("v-rules", "规范层:五元素决策表", DESIGNER / "design-rules.md", False),
         ("v-style", "表现层:风格词典", DESIGNER / "style-dictionary.md", False),
+        ("v-stylelib", "表现层:现代视觉风格库(24 式)", DESIGNER / "style-library.md", False),
         ("v-rubric", "设计评审:三层评分", DESIGNER / "review-rubric.md", False),
         ("v-ui", "UI 设计参考", SHARED / "ui-design.md", False),
         ("v-3d-camera", "3D 镜头语法", OPUS3D / "camera-grammar.md", False),
         ("v-3d-pitfalls", "3D 场景踩坑记录", OPUS3D / "pitfalls.md", False),
         ("v-ppt-aes", "PPT 审美标准", PPT / "aesthetics.md", False),
         ("v-ppt-match", "PPT 内容怎么匹配模板", PPT / "matching.md", False),
+        ("v-ppt-writing", "PPT 一页一个重点:挑字、砍字、讲稿", PPT / "writing.md", False),
+        ("v-ppt-read", "PPT 可读性门槛与检查边界", PPT / "readability.md", False),
     ]),
 ]
 
