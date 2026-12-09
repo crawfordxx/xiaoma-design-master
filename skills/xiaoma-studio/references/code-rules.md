@@ -79,7 +79,7 @@ node render.mjs deck.html --slides out/slides --pdf out/deck.pdf                
 - **对比度**：把文字设成透明后截图，取文字框内背景像素的平均亮度，和文字颜色比较。大字要求 ≥ 3:1，小字要求 ≥ 2:1。典型问题是「亮底页忘了改字色」。
 - **重叠**：两个可见文字块相交面积超过较小者的 25%。同一个块级元素里的行内文字（大数字和单位、上下两行标签）不算。
 
-默认抽 40 个时刻（`--samples` 可调），帧间状态这类问题抽得太少会漏。装饰性的元信息（放在 `.hud`、`.meta` 或带 `data-decor` 属性的元素里）允许很淡，不参与检查。canvas 里画的字只有用 `MS.textBox()` 登记过的才查重叠（像素上分不出字和底，所以不查对比度）；综艺花字这类多层描边字几乎只能画在 canvas 上，一定要登记。
+默认抽 40 个时刻（`--samples` 可调），帧间状态这类问题抽得太少会漏。确定性检查的两个细节：① 渲染器和 lint 都用 `--disable-gpu-compositing` 启动 Chrome——GPU 合成器会给带 `backdrop-filter` / 阴影的层做光栅缓存，乱序 seek 时同一时刻出两种亚像素结果，是误报；② 像素差阈值是 96（RGB 三通道绝对差之和），软阴影的亚像素抖动在 96 以下，元素错位和文字边缘移动都在 96 以上。对比度检查能读 `color(srgb r g b / a)`（`color-mix()` 的结果会返回这种写法），`oklch()` 算不了亮度会跳过。不要给会被缩放的层加 `will-change: transform`（坑 18）。装饰性的元信息（放在 `.hud`、`.meta` 或带 `data-decor` 属性的元素里）允许很淡，不参与检查。canvas 里画的字只有用 `MS.textBox()` 登记过的才查重叠（像素上分不出字和底，所以不查对比度）；综艺花字这类多层描边字几乎只能画在 canvas 上，一定要登记。
 
 ## 坑（都是真实踩过的）
 
@@ -99,6 +99,7 @@ node render.mjs deck.html --slides out/slides --pdf out/deck.pdf                
 14. **横屏素材裁竖屏**：要铺满 1080×1920，缩放至少是 `max(1080 / 素材宽, 1920 / 素材高)`，再加上推拉和手持晃动的最大位移余量（竖拍素材同理）。在这个缩放下画面上下能挪动的范围只有 `(缩放 × 素材高 − 1920) / 2`，机位移动和猛推都要算在这个范围里，否则会露黑边。素材放大超过约 1.3 倍毛发和边缘就会发软，先找分辨率够的素材。**不要用光流补帧做慢动作**：嘴、舌头、玻璃这类细节会融化变形，评委会直接判成「AI 痕迹」；要慢放就用定格加推近，或者挑素材里本来就慢的段落。
 15. **Three.js 后期**：GTAO / SSAO 会把半透明物体（光锥、烟、玻璃）当实体算遮蔽，渲染出来是黑块，要把它们放到不参与 AO 的图层。`--scale 2` 对写死尺寸的 WebGL canvas 只是放大，不是真 4K：`renderer.setPixelRatio(devicePixelRatio)`，canvas 按 CSS 尺寸 × DPR 建。用系统 Chrome 渲染（默认就是），WebGL 才走 GPU。
 16. **后台渲染**：整片渲染要几分钟。在 agent 里用工具自带的后台运行（如 Bash 的 `run_in_background`），不要用 shell 的 `&` 挂后台，后者会在几十帧处被杀掉。几个渲染并行时（多个 agent 共用临时目录），日志文件名要带项目名，等待时按自己进程的 PID 等，不要 `pgrep render.mjs`，否则会等到别人的渲染。
+18. **合成器光栅缓存造成的"假帧间状态"**：给会被缩放 / 位移的层加 `will-change: transform`，或者用 GSAP 的 `force3D`（默认在动画中加 `translate3d`），都会把层提升成合成层；推镜缩放时合成器按某个比例光栅化一次再缩放贴图，乱序 seek 到同一时刻可能拿到不同光栅，lint 报 0.2–4% 像素差。做法：B-roll 的 builder 关掉 `force3D`、不给推镜层加 `will-change`，渲染和 lint 都用软件合成；顺序出片不受影响，但拼图（乱序截图）和 lint 会。
 17. **`MS.show` 和样式表**：以前 `show(el, true)` 只是清掉行内 display，样式表里写了 `.lbl{display:none}` 的元素会一直不出来。现在会自动退到 `data-display` 的值或 `block`；需要 `flex` / `grid` 时在元素上写 `data-display="flex"`。
 
 ## 性能

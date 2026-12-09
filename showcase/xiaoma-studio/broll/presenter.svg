@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1b2a3a"/>
+      <stop offset="1" stop-color="#0e141b"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.35" r="0.6">
+      <stop offset="0" stop-color="#38bdf8" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="108" height="108" patternUnits="userSpaceOnUse">
+      <path d="M108 0H0V108" fill="none" stroke="#ffffff" stroke-opacity="0.06" stroke-width="2"/>
+    </pattern>
+  </defs>
+  <rect width="1080" height="1920" fill="url(#bg)"/>
+  <rect width="1080" height="1920" fill="url(#grid)"/>
+  <rect width="1080" height="1920" fill="url(#glow)"/>
+  <!-- 椅背光 -->
+  <ellipse cx="540" cy="760" rx="380" ry="460" fill="#0a0e12" opacity="0.6"/>
+  <!-- 肩与身体 -->
+  <path d="M150 1920 C150 1480 300 1280 540 1280 C780 1280 930 1480 930 1920 Z" fill="#f4efe6"/>
+  <path d="M330 1920 C330 1600 380 1400 540 1400 C700 1400 750 1600 750 1920 Z" fill="#ff6b35"/>
+  <!-- 脖子 -->
+  <rect x="455" y="1130" width="170" height="220" rx="60" fill="#d9a27c"/>
+  <!-- 头 -->
+  <ellipse cx="540" cy="880" rx="250" ry="300" fill="#e8b48e"/>
+  <!-- 头发 -->
+  <path d="M290 820 C280 560 420 470 540 470 C660 470 800 560 790 820 C790 700 700 640 540 640 C380 640 290 700 290 820 Z" fill="#1b1b1f"/>
+  <!-- 耳朵 -->
+  <ellipse cx="292" cy="900" rx="36" ry="56" fill="#d9a27c"/>
+  <ellipse cx="788" cy="900" rx="36" ry="56" fill="#d9a27c"/>
+  <!-- 眼镜 -->
+  <rect x="350" y="840" width="170" height="120" rx="40" fill="none" stroke="#1b1b1f" stroke-width="14"/>
+  <rect x="560" y="840" width="170" height="120" rx="40" fill="none" stroke="#1b1b1f" stroke-width="14"/>
+  <path d="M520 890 H560" stroke="#1b1b1f" stroke-width="14"/>
+  <!-- 眼睛 -->
+  <circle cx="440" cy="900" r="18" fill="#1b1b1f"/>
+  <circle cx="640" cy="900" r="18" fill="#1b1b1f"/>
+  <!-- 眉毛 -->
+  <path d="M380 800 C410 780 470 780 500 795" fill="none" stroke="#1b1b1f" stroke-width="16" stroke-linecap="round"/>
+  <path d="M580 795 C610 780 670 780 700 800" fill="none" stroke="#1b1b1f" stroke-width="16" stroke-linecap="round"/>
+  <!-- 鼻子 -->
+  <path d="M540 930 C530 980 520 1000 540 1010" fill="none" stroke="#c98f6a" stroke-width="12" stroke-linecap="round"/>
+  <!-- 嘴（说话中） -->
+  <ellipse cx="540" cy="1090" rx="60" ry="34" fill="#7a2e2e"/>
+  <ellipse cx="540" cy="1104" rx="40" ry="12" fill="#e8b48e"/>
+  <!-- 麦克风 -->
+  <rect x="820" y="1500" width="40" height="300" rx="20" fill="#2b2f36" transform="rotate(-18 840 1650)"/>
+  <circle cx="790" cy="1460" r="80" fill="#3a3f48"/>
+  <circle cx="790" cy="1460" r="80" fill="none" stroke="#9ca3af" stroke-width="8"/>
+  <!-- 标签 -->
+  <rect x="60" y="1760" width="420" height="90" rx="45" fill="#ffffff" fill-opacity="0.08" stroke="#ffffff" stroke-opacity="0.18"/>
+  <text x="270" y="1819" text-anchor="middle" font-family="PingFang SC, Noto Sans SC, Helvetica, Arial" font-size="44" fill="#cbd5e1">口播素材位 · 示意图</text>
+</svg>

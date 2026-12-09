@@ -61,3 +61,31 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
+
+## B-roll 镜头库随包的字体、运行时与图标
+
+- **Inter Variable**（`skills/xiaoma-studio/broll/assets/fonts/inter-variable-*.woff2`）：Copyright © The Inter Project Authors，SIL Open Font License 1.1，许可全文见同目录 `inter-OFL.txt`
+- **IBM Plex Mono**（`ibm-plex-mono-*.ttf`）：Copyright © IBM Corp.，SIL Open Font License 1.1，见 `ibmplexmono-OFL.txt`
+- **得意黑 Smiley Sans**（`smiley-sans.woff2`）：Copyright © 2022–2023 atelierAnchor，SIL Open Font License 1.1，见 `smiley-sans-OFL.txt`
+- **Noto Sans SC**：仓库不分发字体文件，仅保留许可文本 `noto-sans-sc-OFL.txt`（运行时使用系统自带的中文字体）
+- **GSAP 3.14.2**（`skills/xiaoma-studio/broll/assets/gsap.min.js`）：Copyright 2025 GreenSock，按 https://gsap.com/standard-license 免费使用（允许随项目分发，文件头部的许可声明保留）
+- **Lucide 图标路径**（`broll/shots/_lm-kit.mjs` 的 `LM_ICONS`）：Copyright © Lucide Contributors，ISC License
+
+```
+ISC License
+
+Copyright (c) for portions of Lucide are held by Cole Bemis 2013-2022 as part of Feather (MIT).
+All other copyright (c) for Lucide are held by Lucide Contributors 2022.
+
+Permission to use, copy, modify, and/or distribute this software for any
+purpose with or without fee is hereby granted, provided that the above
+copyright notice and this permission notice appear in all copies.
+
+THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES
+WITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF
+MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR
+ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES
+WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN
+ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF
+OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
+```

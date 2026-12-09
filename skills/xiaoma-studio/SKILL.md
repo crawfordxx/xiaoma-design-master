@@ -1,6 +1,6 @@
 ---
 name: xiaoma-studio
-description: 用代码做「Opus 5.5 爆款级」动效视频、HTML 幻灯片和有动效的官网 / 落地页 / 展厅大屏页：知识科普、品牌/产品发布片、motion reel、歌词 MV、数据叙事、纪录片风短片、可演讲也可导出视频/PDF 的 HTML slides、带交互演示的产品官网。视频规则来自抖音/X/YouTube 30 条高赞 Opus 5.5 视频的逐帧拆解，网页规则来自一个真实上线官网的多轮走查反馈；附 15 张经典动效风格卡（等轴、扁平、像素、HUD、综艺花字等）、独立评委评审、确定性渲染引擎（HTML→MP4）、代码合成配乐音效、网页骨架、多宽度截图体检、字体与 logo 工具，以及配图配视频的审美规则。当用户要做动画视频、动效、宣传片、MV、解说视频、片头、showreel、PPT/幻灯片/演示文稿、把文章或数据做成视频、做官网/落地页/产品展示页/展会大屏页、给页面或视频配图配视频时使用。任何能写代码的模型或 agent 都能用。
+description: 用代码做「Opus 5.5 爆款级」动效视频、HTML 幻灯片和有动效的官网 / 落地页 / 展厅大屏页，以及给真人口播逐句配 B-roll 动效镜头：知识科普、品牌/产品发布片、motion reel、歌词 MV、数据叙事、纪录片风短片、可演讲也可导出视频/PDF 的 HTML slides、带交互演示的产品官网。视频规则来自抖音/X/YouTube 30 条高赞 Opus 5.5 视频的逐帧拆解，网页规则来自一个真实上线官网的多轮走查反馈；附 17 张经典动效风格卡（等轴、扁平、像素、HUD、综艺花字、纸片剪贴、毛绒几何等）、独立评委评审、确定性渲染引擎（HTML→MP4）、代码合成配乐音效、网页骨架、多宽度截图体检、字体与 logo 工具，以及配图配视频的审美规则。B-roll 镜头库按句型组织（介绍人 / 列举 / 对比 / 数字 / 图表 / 排名 / 步骤 / 概念 / 流程 / 时间线 / 结论 / 章节 / 产品界面 / 证据），38 个参数化镜头模板 + 505 种镜头词典 + 16 套视觉风格 × 4 种画幅，内容用 JSON 填、时长跟台词走。当用户要做动画视频、动效、宣传片、MV、解说视频、片头、showreel、PPT/幻灯片/演示文稿、把文章或数据做成视频、做官网/落地页/产品展示页/展会大屏页、给页面或视频配图配视频、给口播视频配 B-roll / 字卡 / 信息图叠加层、逐句配镜头时使用。任何能写代码的模型或 agent 都能用。
 ---
 
 # xiaoma-studio
@@ -10,13 +10,16 @@ description: 用代码做「Opus 5.5 爆款级」动效视频、HTML 幻灯片�
 这份 skill 把 30 条高赞 Opus 5.5 视频（抖音 12 / X 10 / YouTube 8，最高 60 万赞、64 万播放）归纳成可执行的工作流、审美规则和一套渲染引擎。照着做，任何模型都能产出同一标准的视频和幻灯片。
 
 做**网页**（官网、落地页、展厅大屏）走另一条线：网页是实时的，不是 `f(t)`，直接跳到下面的「网页」一节。
+给**真人口播逐句配 B-roll**（讲解类视频的动效叠加层、榜单、图表、步骤条、章节卡）走第三条线：镜头从库里选、内容用 JSON 填，直接跳到「口播 B-roll」一节。
 
 ## 环境
 
 ```bash
 cd <skill>/engine && npm install          # 只装 playwright-core；浏览器复用本机 Chrome / Playwright 缓存
-# 另需：ffmpeg、python3 + numpy（scipy 可选，加速音频合成）
+# 另需：ffmpeg（含 ffprobe）、python3 + numpy（scipy 可选，加速音频合成）
 ```
+
+B-roll 镜头库（`<skill>/broll`）用的是同一个引擎，字体和 GSAP 已随技能打包，不用额外安装；中文正文用系统字体（macOS 苹方，其他系统装一套 Noto Sans CJK）。
 
 找不到浏览器时：`npx playwright install chromium-headless-shell`，或设 `CHROME_PATH`。
 
@@ -62,6 +65,24 @@ cd <skill>/engine && npm install          # 只装 playwright-core；浏览器�
    ```
    全绿后逐张看截图，按 `web.md` 第 7 节的 6 项打分，每项 ≥ 8 才交付。
 
+## 口播 B-roll（逐句配镜头）
+
+一句话：**每一句台词都配一个让观众"看见"它的镜头；镜头按句型选，内容用 JSON 填，时长跟着句子走。** 规则全在 `references/broll.md`，版式与写新镜头在 `references/broll-rules.md`。
+
+```bash
+node <skill>/broll/scripts/create.mjs --plan script.srt --out <项目>/plan.json          # 逐句配镜头 → plan.md / plan.json
+node <skill>/broll/scripts/create.mjs --list [--beat number]                              # 镜头库（38 个现成模板）
+node <skill>/broll/scripts/create.mjs --schema <镜头id>                                   # 这个镜头要填哪些字段
+node <skill>/broll/scripts/create.mjs --shot <镜头id> --out <项目>/01 --data <项目>/01.json \
+     --duration 6.3 --media presenter.mp4 --style cobalt-course --sheet <项目>/01/sheet.jpg   # 先看拼图
+node <skill>/broll/scripts/create.mjs --shot <镜头id> --out <项目>/01 --data <项目>/01.json \
+     --duration 6.3 --media presenter.mp4 --render --lint                                 # 再出片 + 自检
+```
+
+- 片段无声、30 fps、默认 1080p（`--resolution 4k`），16 套风格一条视频只用一套（`references/broll-styles.md`），底部字幕带永远留空
+- 没有现成镜头时到 505 种镜头词典里找方向（`references/broll-shots.md`），按 `broll-rules.md` 第 7 节 10 分钟写一个新模板
+- 口播是主体：有口播素材优先带口播窗的叠加镜头，全屏卡片一期不超过三分之一，相邻两句不重复镜头
+
 ## 七条硬规矩（来自 30 条样本的共性）
 
 1. **不剪，变。** 25 条成片里 11 条一次硬切都没有。镜头靠形变、泛洪、遮罩升起、推镜穿越、匹配剪辑衔接。硬切只用在卡点 MV 和对比类内容，而且必须落在拍点上。
@@ -90,8 +111,9 @@ cd <skill>/engine && npm install          # 只装 playwright-core；浏览器�
 | 要做的事 | 读 |
 |---|---|
 | 选风格、配色、字体、版式、手机可读字号 | `references/aesthetics.md` |
-| 用户点名某种动效风格；15 张风格卡和写新风格卡的模板 | `references/mg-styles.md` |
-| 按风格卡直接开工的完整提示词（15 份，可整段发给模型或子 agent） | `references/mg-prompts/` |
+| 用户点名某种动效风格；17 张风格卡和写新风格卡的模板 | `references/mg-styles.md` |
+| 按风格卡直接开工的完整提示词（17 份，可整段发给模型或子 agent） | `references/mg-prompts/` |
+| 纸片 / 牛皮纸 / 黏土 / 毛毡 / 半调网点 / 剪刀白边的 SVG 滤镜链、阴影分层、纸面覆盖层、`--t` 局部循环 | `references/textures.md` |
 | 独立评委：评审提示词、7 维刻度、修改提示词、过线规则 | `references/jury.md` |
 | 写分镜、排节奏、选叙事结构（纪录片 / 闯关 / showreel / 发布片 / MV / 角色科普） | `references/storyboard.md` |
 | 转场、形变、文字动画、数据可视化动画、角色动画原则 | `references/motion.md` |
@@ -101,6 +123,10 @@ cd <skill>/engine && npm install          # 只装 playwright-core；浏览器�
 | 要什么样的配图、人物、视频素材、3D，怎么写 prompt，放进页面怎么处理 | `references/art-direction.md` |
 | 官网、落地页、展厅大屏：结构、主题、动效分层、演示台、品牌规矩、反馈过的坑、验收 | `references/web.md` |
 | HTML 幻灯片 | `references/slides.md` |
+| 口播 B-roll：工作流、句型 → 镜头、时长对齐、交付清单 | `references/broll.md` |
+| 安全区、字号、时长、成片层、品牌色覆盖、写新镜头模板的合约与组件速查 | `references/broll-rules.md` |
+| 16 套视觉风格的令牌、按题材选、系列一致性 | `references/broll-styles.md` |
+| 505 种镜头词典（按句型查，中文）；机器可读版 `broll-shots.json` | `references/broll-shots.md` |
 | 直接可抄的 prompt（给用户，或给子 agent） | `references/prompts.md` |
 | 30 条样本明细、数据与出处 | `references/research.md` |
 
@@ -136,3 +162,5 @@ cd <skill>/engine && npm install          # 只装 playwright-core；浏览器�
 - [ ] 每页都有通往真正使用的入口（下载 / 登录 / 预约），成功态都有下一步
 - [ ] 演示的所有条件组合用脚本跑过，演示数据标了「演示示意」
 - [ ] 素材登记齐全（用途、prompt、参考图、文件名）
+
+B-roll 的交付清单（替换上面的视频项）在 `references/broll.md` 末尾：plan.md 过目、示例文案清零、每条看过拼图或 lint 全绿、片段时长 = 台词时长、整条一套风格。

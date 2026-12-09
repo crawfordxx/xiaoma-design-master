@@ -33,7 +33,7 @@ function ffmpeg(args, { stdin = false } = {}) {
 }
 
 async function open(scale) {
-  const browser = await chromium.launch({ executablePath: findChrome(opt('chrome')), args: ['--allow-file-access-from-files', '--autoplay-policy=no-user-gesture-required', '--hide-scrollbars'] });
+  const browser = await chromium.launch({ executablePath: findChrome(opt('chrome')), args: ['--allow-file-access-from-files', '--autoplay-policy=no-user-gesture-required', '--hide-scrollbars', '--disable-gpu-compositing'] });   // 软件合成：和 lint 一致，避免光栅缓存造成的亚像素差
   const page = await browser.newPage({ viewport: { width: 640, height: 360 }, deviceScaleFactor: scale });
   page.on('pageerror', (e) => console.error('[页面错误]', e.message));
   page.on('console', (m) => m.type() === 'error' && console.error('[console]', m.text()));
@@ -162,7 +162,7 @@ async function renderDeck() {
   const html = `<!doctype html><style>@page{size:${meta.width}px ${meta.height}px;margin:0}body{margin:0}img{display:block;width:${meta.width}px;height:${meta.height}px;page-break-after:always}</style>` + files.map((f) => `<img src="${pathToFileURL(f).href}">`).join('');
   const page0 = join(dir, '_deck.html');
   writeFileSync(page0, html);
-  const browser = await chromium.launch({ executablePath: findChrome(opt('chrome')), args: ['--allow-file-access-from-files'] });
+  const browser = await chromium.launch({ executablePath: findChrome(opt('chrome')), args: ['--allow-file-access-from-files', '--disable-gpu-compositing'] });
   const page = await browser.newPage();
   await page.goto(pathToFileURL(page0).href, { waitUntil: 'load' });
   mkdirSync(dirname(resolve(pdf)), { recursive: true });

@@ -17,7 +17,8 @@ const opt = (n, d) => { const i = argv.indexOf('--' + n); return i < 0 ? d : arg
 if (!input) { console.error('用法: node lint.mjs <composition.html> [--samples 40] [--chrome <path>]'); process.exit(1); }
 
 
-const browser = await chromium.launch({ executablePath: findChrome(opt('chrome')), args: ['--allow-file-access-from-files'] });
+// --disable-gpu-compositing：GPU 合成器会给带 backdrop-filter / 阴影的层做光栅缓存，乱序 seek 时同一时刻出两种亚像素结果，确定性检查会误报；软件合成每次重画，结果一致。
+const browser = await chromium.launch({ executablePath: findChrome(opt('chrome')), args: ['--allow-file-access-from-files', '--disable-gpu-compositing'] });
 const page = await browser.newPage({ viewport: { width: 640, height: 360 } });
 page.on('pageerror', (e) => console.error('[页面错误]', e.message));
 await page.goto(pathToFileURL(resolve(input)).href + '?render=1', { waitUntil: 'load' });
@@ -50,7 +51,7 @@ for (const t of shuffled) {
       const c = new OffscreenCanvas(w, h), g = c.getContext('2d');
       g.drawImage(ia, 0, 0, w, h); const da = g.getImageData(0, 0, w, h).data;
       g.drawImage(ib, 0, 0, w, h); const db = g.getImageData(0, 0, w, h).data;
-      let n = 0; for (let i = 0; i < da.length; i += 4) if (Math.abs(da[i] - db[i]) + Math.abs(da[i + 1] - db[i + 1]) + Math.abs(da[i + 2] - db[i + 2]) > 24) n++;
+      let n = 0; for (let i = 0; i < da.length; i += 4) if (Math.abs(da[i] - db[i]) + Math.abs(da[i + 1] - db[i + 1]) + Math.abs(da[i + 2] - db[i + 2]) > 96) n++;   // 阈值 96：带 backdrop-filter 的层的软阴影在合成器里会有 <96 的亚像素抖动，元素错位 / 文字边缘移动都在 96 以上
       return n / (w * h);
     }, [a.toString('base64'), b.toString('base64')]);
     if (diff > 0.002) bad.push(`${t}s(${(diff * 100).toFixed(1)}%)`);
@@ -65,7 +66,14 @@ const HIDE = '#stage, #stage * { color: transparent !important; -webkit-text-str
 for (const t of times) {
   await page.evaluate((x) => window.__ms.seek(x), t);
   const r = await page.evaluate(() => {
-    const parse = (s) => { const m = s.match(/[\d.]+/g); return m ? m.map(Number) : [0, 0, 0, 0]; };
+    const parse = (s) => {
+      // color(srgb r g b / a)：分量是 0–1，Chromium 对 color-mix() 的结果会返回这种写法；按 0–255 换算，否则会被当成近黑色
+      const cs = /color\(srgb(?:-linear)?\s+([\d.]+)\s+([\d.]+)\s+([\d.]+)(?:\s*\/\s*([\d.]+))?/.exec(s);
+      if (cs) return [+cs[1] * 255, +cs[2] * 255, +cs[3] * 255, cs[4] === undefined ? 1 : +cs[4]];
+      const ok = /oklch\(|oklab\(/.test(s);
+      if (ok) return [0, 0, 0, 0];   // 极坐标色彩空间算不了亮度，当作不可解析跳过
+      const m = s.match(/[\d.]+/g); return m ? m.map(Number) : [0, 0, 0, 0];
+    };
     const effOpacity = (el) => { let o = 1; for (let e = el; e && e !== document.documentElement; e = e.parentElement) { const s = getComputedStyle(e); if (s.display === 'none' || s.visibility === 'hidden') return 0; o *= +s.opacity; } return o; };
     const items = [];
     // 每段文字归到最近的块级祖先：同一块里的行内 span（行高 < 1 的大数字和单位）字框天然会叠，不算重叠

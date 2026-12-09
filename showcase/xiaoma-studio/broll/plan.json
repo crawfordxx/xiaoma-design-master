@@ -1,0 +1,387 @@
+{
+  "summary": {
+    "lines": 10,
+    "totalSeconds": 64.4,
+    "ready": 10,
+    "toBuild": 0
+  },
+  "plan": [
+    {
+      "index": 1,
+      "start": 0,
+      "end": 6.25,
+      "duration": 6.25,
+      "text": "大家好，我是小马，今天用五分钟讲清楚口播视频怎么配 B-roll。",
+      "beats": [
+        "presenter"
+      ],
+      "shots": [
+        {
+          "id": "lower-third-glass-trio",
+          "zh": "三联玻璃名条",
+          "status": "ready",
+          "duration": 6.2,
+          "presenter": true,
+          "role": "primary"
+        },
+        {
+          "id": "lower-third-nameplate",
+          "zh": "斜切名牌条",
+          "status": "ready",
+          "duration": 6.2,
+          "presenter": true,
+          "role": "alternate"
+        },
+        {
+          "id": "overlay-dock-dual-bars",
+          "zh": "双栏数据坞条",
+          "status": "ready",
+          "duration": 6.2,
+          "presenter": true,
+          "role": "alternate"
+        }
+      ],
+      "build": "node broll/scripts/create.mjs --shot lower-third-glass-trio --out broll/01-lower-third-glass-trio --data broll/01.json --duration 6.25 --media presenter.mp4"
+    },
+    {
+      "index": 2,
+      "start": 6.45,
+      "end": 12.46,
+      "duration": 6.01,
+      "text": "先说结论：B-roll 不是装饰，是让观众每句话都\"看见\"一个东西。",
+      "beats": [
+        "takeaway",
+        "quote"
+      ],
+      "shots": [
+        {
+          "id": "diagram-pipeline-package",
+          "zh": "管线打包成品",
+          "status": "ready",
+          "duration": 7.4,
+          "presenter": false,
+          "role": "primary"
+        },
+        {
+          "id": "type-behind-subject",
+          "zh": "人后大标题",
+          "status": "ready",
+          "duration": 6.8,
+          "presenter": false,
+          "role": "alternate"
+        },
+        {
+          "id": "type-copy-correction",
+          "zh": "文案改写卡",
+          "status": "ready",
+          "duration": 6.8,
+          "presenter": false,
+          "role": "alternate"
+        }
+      ],
+      "build": "node broll/scripts/create.mjs --shot diagram-pipeline-package --out broll/02-diagram-pipeline-package --data broll/02.json --duration 6.01 --media presenter.mp4"
+    },
+    {
+      "index": 3,
+      "start": 12.66,
+      "end": 17.66,
+      "duration": 5,
+      "text": "第一步，把逐字稿按句切开，每句判断它是什么句型。",
+      "beats": [
+        "steps"
+      ],
+      "shots": [
+        {
+          "id": "steps-numbered-pill",
+          "zh": "编号步骤条",
+          "status": "ready",
+          "duration": 6.4,
+          "presenter": true,
+          "role": "primary"
+        },
+        {
+          "id": "diagram-anchored-callouts",
+          "zh": "步骤引线标注",
+          "status": "ready",
+          "duration": 6.8,
+          "presenter": false,
+          "role": "alternate"
+        },
+        {
+          "id": "diagram-cycle-build",
+          "zh": "闭环循环搭建",
+          "status": "ready",
+          "duration": 7.15,
+          "presenter": false,
+          "role": "alternate"
+        }
+      ],
+      "build": "node broll/scripts/create.mjs --shot steps-numbered-pill --out broll/03-steps-numbered-pill --data broll/03.json --duration 5 --media presenter.mp4"
+    },
+    {
+      "index": 4,
+      "start": 17.86,
+      "end": 24.91,
+      "duration": 7.05,
+      "text": "第二步，给每种句型准备两三个固定镜头，比如数字用 KPI 条，对比用矩阵。",
+      "beats": [
+        "steps",
+        "contrast"
+      ],
+      "shots": [
+        {
+          "id": "steps-numbered-pill",
+          "zh": "编号步骤条",
+          "status": "ready",
+          "duration": 6.4,
+          "presenter": true,
+          "role": "primary"
+        },
+        {
+          "id": "diagram-anchored-callouts",
+          "zh": "步骤引线标注",
+          "status": "ready",
+          "duration": 6.8,
+          "presenter": false,
+          "role": "alternate"
+        },
+        {
+          "id": "diagram-cycle-build",
+          "zh": "闭环循环搭建",
+          "status": "ready",
+          "duration": 7.15,
+          "presenter": false,
+          "role": "alternate"
+        }
+      ],
+      "build": "node broll/scripts/create.mjs --shot steps-numbered-pill --out broll/04-steps-numbered-pill --data broll/04.json --duration 7.05 --media presenter.mp4"
+    },
+    {
+      "index": 5,
+      "start": 25.11,
+      "end": 32.31,
+      "duration": 7.2,
+      "text": "第三步，对齐时长：句子短就把镜头加速到 1.6 倍，句子长就停在结束帧。",
+      "beats": [
+        "steps",
+        "number"
+      ],
+      "shots": [
+        {
+          "id": "steps-numbered-pill",
+          "zh": "编号步骤条",
+          "status": "ready",
+          "duration": 6.4,
+          "presenter": true,
+          "role": "primary"
+        },
+        {
+          "id": "diagram-anchored-callouts",
+          "zh": "步骤引线标注",
+          "status": "ready",
+          "duration": 6.8,
+          "presenter": false,
+          "role": "alternate"
+        },
+        {
+          "id": "diagram-cycle-build",
+          "zh": "闭环循环搭建",
+          "status": "ready",
+          "duration": 7.15,
+          "presenter": false,
+          "role": "alternate"
+        }
+      ],
+      "build": "node broll/scripts/create.mjs --shot steps-numbered-pill --out broll/05-steps-numbered-pill --data broll/05.json --duration 7.2 --media presenter.mp4"
+    },
+    {
+      "index": 6,
+      "start": 32.51,
+      "end": 38.81,
+      "duration": 6.3,
+      "text": "2023 年我们测了 149 条视频，人工精编的页面流量高了 3.4 倍。",
+      "beats": [
+        "timeline",
+        "number"
+      ],
+      "shots": [
+        {
+          "id": "diagram-milestone-detail",
+          "zh": "里程碑节点详解",
+          "status": "ready",
+          "duration": 6.6,
+          "presenter": false,
+          "role": "primary"
+        },
+        {
+          "id": "diagram-sequence-lanes",
+          "zh": "泳道时序图",
+          "status": "ready",
+          "duration": 7.3,
+          "presenter": false,
+          "role": "alternate"
+        },
+        {
+          "id": "diagram-timeline-nodes",
+          "zh": "时间轴逐点亮",
+          "status": "ready",
+          "duration": 6.6,
+          "presenter": false,
+          "role": "alternate"
+        }
+      ],
+      "build": "node broll/scripts/create.mjs --shot diagram-milestone-detail --out broll/06-diagram-milestone-detail --data broll/06.json --duration 6.3 --media presenter.mp4"
+    },
+    {
+      "index": 7,
+      "start": 39.01,
+      "end": 47.51,
+      "duration": 8.5,
+      "text": "和纯 AI 生成的页面相比，精编页面的自然流量占比是 27.4%，而 AI 页面只有 8.1%。",
+      "beats": [
+        "contrast",
+        "chart"
+      ],
+      "shots": [
+        {
+          "id": "overlay-dock-dual-bars",
+          "zh": "双栏数据坞条",
+          "status": "ready",
+          "duration": 6.2,
+          "presenter": true,
+          "role": "primary"
+        },
+        {
+          "id": "compare-calc-roi",
+          "zh": "算式到回报",
+          "status": "ready",
+          "duration": 9,
+          "presenter": false,
+          "role": "alternate"
+        },
+        {
+          "id": "compare-feature-matrix",
+          "zh": "功能对比矩阵",
+          "status": "ready",
+          "duration": 8,
+          "presenter": false,
+          "role": "alternate"
+        }
+      ],
+      "build": "node broll/scripts/create.mjs --shot overlay-dock-dual-bars --out broll/07-overlay-dock-dual-bars --data broll/07.json --duration 8.5 --media presenter.mp4"
+    },
+    {
+      "index": 8,
+      "start": 47.71,
+      "end": 55.57,
+      "duration": 7.86,
+      "text": "为什么会这样？因为搜索引擎奖励的是\"有人看过\"的页面，而不是\"机器生成\"的页面。",
+      "beats": [
+        "contrast",
+        "quote"
+      ],
+      "shots": [
+        {
+          "id": "overlay-dock-dual-bars",
+          "zh": "双栏数据坞条",
+          "status": "ready",
+          "duration": 6.2,
+          "presenter": true,
+          "role": "primary"
+        },
+        {
+          "id": "compare-calc-roi",
+          "zh": "算式到回报",
+          "status": "ready",
+          "duration": 9,
+          "presenter": false,
+          "role": "alternate"
+        },
+        {
+          "id": "compare-feature-matrix",
+          "zh": "功能对比矩阵",
+          "status": "ready",
+          "duration": 8,
+          "presenter": false,
+          "role": "alternate"
+        }
+      ],
+      "build": "node broll/scripts/create.mjs --shot overlay-dock-dual-bars --out broll/08-overlay-dock-dual-bars --data broll/08.json --duration 7.86 --media presenter.mp4"
+    },
+    {
+      "index": 9,
+      "start": 55.77,
+      "end": 62.91,
+      "duration": 7.14,
+      "text": "打开后台，点击数据面板，你会看到四个指标：更新数、完播率、互动率、转粉率。",
+      "beats": [
+        "product-ui",
+        "list"
+      ],
+      "shots": [
+        {
+          "id": "ui-phone-coverflow-fan",
+          "zh": "五机扇形展开",
+          "status": "ready",
+          "duration": 6.8,
+          "presenter": false,
+          "role": "primary"
+        },
+        {
+          "id": "lower-third-glass-trio",
+          "zh": "三联玻璃名条",
+          "status": "ready",
+          "duration": 6.2,
+          "presenter": true,
+          "role": "alternate"
+        },
+        {
+          "id": "ranking-top-five",
+          "zh": "五强榜单卡",
+          "status": "ready",
+          "duration": 6.8,
+          "presenter": true,
+          "role": "alternate"
+        }
+      ],
+      "build": "node broll/scripts/create.mjs --shot ui-phone-coverflow-fan --out broll/09-ui-phone-coverflow-fan --data broll/09.json --duration 7.14 --media presenter.mp4"
+    },
+    {
+      "index": 10,
+      "start": 63.11,
+      "end": 66.21,
+      "duration": 3.1,
+      "text": "最后记住一句话：快不等于清楚。",
+      "beats": [
+        "takeaway"
+      ],
+      "shots": [
+        {
+          "id": "diagram-pipeline-package",
+          "zh": "管线打包成品",
+          "status": "ready",
+          "duration": 7.4,
+          "presenter": false,
+          "role": "primary"
+        },
+        {
+          "id": "type-behind-subject",
+          "zh": "人后大标题",
+          "status": "ready",
+          "duration": 6.8,
+          "presenter": false,
+          "role": "alternate"
+        },
+        {
+          "id": "type-copy-correction",
+          "zh": "文案改写卡",
+          "status": "ready",
+          "duration": 6.8,
+          "presenter": false,
+          "role": "alternate"
+        }
+      ],
+      "build": "node broll/scripts/create.mjs --shot diagram-pipeline-package --out broll/10-diagram-pipeline-package --data broll/10.json --duration 3.1 --media presenter.mp4"
+    }
+  ]
+}
