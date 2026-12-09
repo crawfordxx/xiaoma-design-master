@@ -1,0 +1,5555 @@
+{
+"shots": [
+{
+"id": "shot-001",
+"zh": "涨跌热力方块",
+"cat": "口播叠加",
+"beats": [
+"chart",
+"contrast"
+],
+"presenter": true,
+"note": "红绿方块按权重涨缩并跳出涨跌数，领头者被圈出，旁有人像窗。"
+},
+{
+"id": "shot-002",
+"zh": "盈亏对开条",
+"cat": "图表数据",
+"beats": [
+"contrast",
+"chart"
+],
+"presenter": null,
+"note": "条形从零线向左右伸展，对比顺差与逆差，适合贸易或现金流。"
+},
+{
+"id": "shot-003",
+"zh": "关键词色块",
+"cat": "动态文字",
+"beats": [
+"takeaway",
+"concept"
+],
+"presenter": true,
+"note": "话音落下瞬间，粗体关键词啪地落到实色块上，位于口播人像旁。"
+},
+{
+"id": "shot-004",
+"zh": "罗马数字章节点亮",
+"cat": "转场章节",
+"beats": [
+"chapter",
+"transition"
+],
+"presenter": null,
+"note": "罗马数字与标题行在图标块旁逐行点亮，开启新章节。"
+},
+{
+"id": "shot-005",
+"zh": "三步流程接手机",
+"cat": "产品UI",
+"beats": [
+"steps",
+"product-ui"
+],
+"presenter": null,
+"note": "三个流程节点依次点亮，结果交接到手机屏幕上显示。"
+},
+{
+"id": "shot-006",
+"zh": "仪表盘标题压印",
+"cat": "发布片场景",
+"beats": [
+"product-ui",
+"takeaway"
+],
+"presenter": null,
+"note": "应用仪表盘先落定再压暗，巨型标题带图标盖印在最上层。"
+},
+{
+"id": "shot-007",
+"zh": "漏斗吸收图",
+"cat": "图解步骤证据",
+"beats": [
+"process",
+"concept"
+],
+"presenter": null,
+"note": "散落的片段逐个掉进漏斗，最后收束成一个结果。"
+},
+{
+"id": "shot-008",
+"zh": "月度爬升柱",
+"cat": "口播叠加",
+"beats": [
+"chart",
+"timeline"
+],
+"presenter": true,
+"note": "深色卡片上月度柱逐根爬升，峰顶打标签，旁有圆形人像窗。"
+},
+{
+"id": "shot-009",
+"zh": "高亮榜首条形榜",
+"cat": "图表数据",
+"beats": [
+"ranking",
+"chart"
+],
+"presenter": null,
+"note": "按名次排的条形图，领先者用强调色点亮，并带一条及格线。"
+},
+{
+"id": "shot-010",
+"zh": "荧光笔划金句",
+"cat": "动态文字",
+"beats": [
+"quote",
+"takeaway"
+],
+"presenter": true,
+"note": "口播人像旁升起引语卡，半透明荧光笔扫过关键短语。"
+},
+{
+"id": "shot-011",
+"zh": "灯牌悬念提问",
+"cat": "转场章节",
+"beats": [
+"chapter",
+"concept"
+],
+"presenter": null,
+"note": "灯泡字牌框住一个大问题并高亮关键词，用悬念开启章节。"
+},
+{
+"id": "shot-012",
+"zh": "手机涂鸦贴纸",
+"cat": "产品UI",
+"beats": [
+"product-ui",
+"number"
+],
+"presenter": null,
+"note": "手机应用屏填满每日目标圆环，两侧拍上手绘涂鸦贴纸。"
+},
+{
+"id": "shot-013",
+"zh": "斜地立体大字",
+"cat": "发布片场景",
+"beats": [
+"takeaway"
+],
+"presenter": null,
+"note": "巨型立体字平躺在倾斜的三维地面上，旁边嵌产品实拍窗口。"
+},
+{
+"id": "shot-014",
+"zh": "对半斜切三联",
+"cat": "图解步骤证据",
+"beats": [
+"concept",
+"process"
+],
+"presenter": null,
+"note": "两块斜切卡片从中心轴展开，展示一件事如何对半分给两边。"
+},
+{
+"id": "shot-015",
+"zh": "碎片散开露人像",
+"cat": "口播叠加",
+"beats": [
+"presenter",
+"transition"
+],
+"presenter": true,
+"note": "全屏片段碎成散落镜头，滑向两侧露出中间的口播人像。"
+},
+{
+"id": "shot-016",
+"zh": "百分比构成条",
+"cat": "图表数据",
+"beats": [
+"chart",
+"number"
+],
+"presenter": null,
+"note": "各分段依次填满一条百分之百的横条，占比数字同步跳动。"
+},
+{
+"id": "shot-017",
+"zh": "波点术语卡",
+"cat": "动态文字",
+"beats": [
+"concept",
+"takeaway"
+],
+"presenter": null,
+"note": "波点边框内巨型术语字，下方配大白话释义，用来解释行话。"
+},
+{
+"id": "shot-018",
+"zh": "浏览器章节碎块",
+"cat": "转场章节",
+"beats": [
+"chapter",
+"transition"
+],
+"presenter": true,
+"note": "章节标题在浏览器窗内变清晰，再碎成方块露出后面的口播人像。"
+},
+{
+"id": "shot-019",
+"zh": "斜墙素材筛选",
+"cat": "产品UI",
+"beats": [
+"product-ui",
+"number"
+],
+"presenter": null,
+"note": "倾斜的素材墙随提示词输入自动筛选，命中的片段浮起并计数。"
+},
+{
+"id": "shot-020",
+"zh": "笔记本倍速标",
+"cat": "发布片场景",
+"beats": [
+"number",
+"product-ui"
+],
+"presenter": null,
+"note": "笔记本播放画面，斜置的金属倍数标一路跳升，用于性能宣传。"
+},
+{
+"id": "shot-021",
+"zh": "四格优先落牌",
+"cat": "图解步骤证据",
+"beats": [
+"list",
+"ranking"
+],
+"presenter": null,
+"note": "四张图片卡填满二乘二网格，带强调徽章的优先项最后落位。"
+},
+{
+"id": "shot-022",
+"zh": "头像峰值线",
+"cat": "口播叠加",
+"beats": [
+"chart",
+"number"
+],
+"presenter": null,
+"note": "价格线一路画出，头像图钉沿线爬到峰顶，涨幅数字同步跳升。"
+},
+{
+"id": "shot-023",
+"zh": "满轨占比条",
+"cat": "图表数据",
+"beats": [
+"chart",
+"ranking"
+],
+"presenter": null,
+"note": "最多五行轨道按占比填满，百分比同步跳动，领先者保持点亮。"
+},
+{
+"id": "shot-024",
+"zh": "主角数字跳动",
+"cat": "动态文字",
+"beats": [
+"number",
+"takeaway"
+],
+"presenter": null,
+"note": "一道光带扫出主数字，缓动跳升，背后升起一条细曲线。"
+},
+{
+"id": "shot-025",
+"zh": "纪实日期字幕条",
+"cat": "转场章节",
+"beats": [
+"chapter",
+"timeline"
+],
+"presenter": false,
+"note": "全屏纪实画面左下角，依次叠出日期、地点和两行短说明。"
+},
+{
+"id": "shot-026",
+"zh": "日志实况双屏",
+"cat": "产品UI",
+"beats": [
+"process",
+"product-ui"
+],
+"presenter": null,
+"note": "左侧步骤日志逐条打勾，右侧同步长出应用界面，最后停在单击。"
+},
+{
+"id": "shot-027",
+"zh": "取景框搜索",
+"cat": "发布片场景",
+"beats": [
+"product-ui"
+],
+"presenter": false,
+"note": "四角取景框锁定逐字打出的搜索词，结果随即落到全屏实拍上。"
+},
+{
+"id": "shot-028",
+"zh": "信任徽标墙",
+"cat": "图解步骤证据",
+"beats": [
+"evidence",
+"number"
+],
+"presenter": null,
+"note": "标题数字一路跳升，下方品牌字标网格静静落位作社会证明。"
+},
+{
+"id": "shot-029",
+"zh": "人后话题云",
+"cat": "口播叠加",
+"beats": [
+"concept",
+"presenter"
+],
+"presenter": true,
+"note": "大号主题标题藏在口播人像身后，相关词围绕头部聚拢。"
+},
+{
+"id": "shot-030",
+"zh": "双向倾向尺",
+"cat": "图表数据",
+"beats": [
+"contrast",
+"number"
+],
+"presenter": null,
+"note": "两把刻度尺各自滑到读数，再用括号把两个读数连到一串选项。"
+},
+{
+"id": "shot-031",
+"zh": "跟读逐词字幕",
+"cat": "动态文字",
+"beats": [
+"presenter"
+],
+"presenter": null,
+"note": "句子按口播节奏逐词出现，关键词上色，位置在画面左下。"
+},
+{
+"id": "shot-032",
+"zh": "章节网格平移",
+"cat": "转场章节",
+"beats": [
+"chapter",
+"transition"
+],
+"presenter": null,
+"note": "镜头滑过一墙章节方块，停在下一章上，标题随之显影。"
+},
+{
+"id": "shot-033",
+"zh": "彩色周历",
+"cat": "产品UI",
+"beats": [
+"timeline",
+"list"
+],
+"presenter": null,
+"note": "分类色签逐个落下，把一周日历填上同色时间块。"
+},
+{
+"id": "shot-034",
+"zh": "终端体素吉祥物",
+"cat": "发布片场景",
+"beats": [
+"product-ui"
+],
+"presenter": null,
+"note": "终端敲入命令，光标变成体素吉祥物上线，适合智能体发布。"
+},
+{
+"id": "shot-035",
+"zh": "叠放好评墙",
+"cat": "图解步骤证据",
+"beats": [
+"quote",
+"evidence"
+],
+"presenter": null,
+"note": "四条带头像的短评叠成一墙，主打那条抬起并亮出五星。"
+},
+{
+"id": "shot-036",
+"zh": "档案抠像视差",
+"cat": "口播叠加",
+"beats": [
+"timeline",
+"presenter"
+],
+"presenter": true,
+"note": "讲者的灰度抠像从档案墙浮起，旁边立着巨大的年份，讲来历。"
+},
+{
+"id": "shot-037",
+"zh": "便签改计分条",
+"cat": "图表数据",
+"beats": [
+"contrast",
+"chart"
+],
+"presenter": null,
+"note": "加分减分行各成条形，一张便签改掉一个词后，条形随之挪动。"
+},
+{
+"id": "shot-038",
+"zh": "气泡停顿提问",
+"cat": "动态文字",
+"beats": [
+"concept"
+],
+"presenter": null,
+"note": "思考脸旁的对话气泡慢慢拼出一个大问题，留一拍停顿再揭晓答案。"
+},
+{
+"id": "shot-039",
+"zh": "多边形擦除转场",
+"cat": "转场章节",
+"beats": [
+"transition",
+"contrast"
+],
+"presenter": false,
+"note": "两片斜角平面把前幕扫成大字标题卡，再打开进入后一幕。"
+},
+{
+"id": "shot-040",
+"zh": "手机对焦框",
+"cat": "产品UI",
+"beats": [
+"product-ui",
+"steps"
+],
+"presenter": null,
+"note": "手机特写压暗，对焦框咔地扣住底部三个快捷按钮。"
+},
+{
+"id": "shot-041",
+"zh": "斜条拼标志",
+"cat": "发布片场景",
+"beats": [
+"transition",
+"takeaway"
+],
+"presenter": null,
+"note": "四根斜条飞入，锁定成居中的品牌图形与字标。"
+},
+{
+"id": "shot-042",
+"zh": "闭环循环搭建",
+"cat": "图解步骤证据",
+"beats": [
+"process",
+"steps"
+],
+"presenter": null,
+"note": "各步骤沿圆环逐段接上，闭环合拢时落下一枚对勾。"
+},
+{
+"id": "shot-043",
+"zh": "手机人像配仪表格",
+"cat": "口播叠加",
+"beats": [
+"number",
+"chart"
+],
+"presenter": true,
+"note": "口播人像嵌在手机里，旁边四张仪表卡逐一填满并跳数。"
+},
+{
+"id": "shot-044",
+"zh": "双机计时竞速",
+"cat": "图表数据",
+"beats": [
+"contrast",
+"number"
+],
+"presenter": null,
+"note": "两部手机同做一件事，计时器实时对跑，比谁更快。"
+},
+{
+"id": "shot-045",
+"zh": "图标逐个弹",
+"cat": "动态文字",
+"beats": [
+"list",
+"steps"
+],
+"presenter": true,
+"note": "一排带标签的线描图标块在口播人像旁逐个弹出。"
+},
+{
+"id": "shot-046",
+"zh": "描边跑光章",
+"cat": "转场章节",
+"beats": [
+"chapter",
+"transition"
+],
+"presenter": null,
+"note": "带边框的章节标题，一道亮光沿边框绕行一周。"
+},
+{
+"id": "shot-047",
+"zh": "五机扇形展开",
+"cat": "产品UI",
+"beats": [
+"product-ui",
+"list"
+],
+"presenter": null,
+"note": "五部手机从主屏扇形展开，各自打勾完成自己的任务。"
+},
+{
+"id": "shot-048",
+"zh": "斜板四色预设",
+"cat": "发布片场景",
+"beats": [
+"product-ui",
+"contrast"
+],
+"presenter": null,
+"note": "同一片段在倾斜面板上显示四种调色预设，点一下选定一种。"
+},
+{
+"id": "shot-049",
+"zh": "决策分工板",
+"cat": "图解步骤证据",
+"beats": [
+"steps",
+"process"
+],
+"presenter": null,
+"note": "左边一条决策，右边各负责人逐一勾掉后续任务。"
+},
+{
+"id": "shot-050",
+"zh": "纸质清单划线",
+"cat": "口播叠加",
+"beats": [
+"list",
+"ranking"
+],
+"presenter": true,
+"note": "口播人像旁一张米色纸上的编号清单，马克笔划过关键一行。"
+},
+{
+"id": "shot-051",
+"zh": "三段精度进化",
+"cat": "图表数据",
+"beats": [
+"process",
+"steps"
+],
+"presenter": null,
+"note": "线框、网格、成品从左到右依次显影，展示从粗到细。"
+},
+{
+"id": "shot-052",
+"zh": "数字贴片报点",
+"cat": "动态文字",
+"beats": [
+"list",
+"number"
+],
+"presenter": true,
+"note": "白色数字贴片绕着口播人像的头部逐个弹出，预告要讲几点。"
+},
+{
+"id": "shot-053",
+"zh": "方块遮盖转场",
+"cat": "转场章节",
+"beats": [
+"transition",
+"takeaway"
+],
+"presenter": true,
+"note": "方块盖住口播人像显示一句短话，随后散开复原，用于段落之间。"
+},
+{
+"id": "shot-054",
+"zh": "路径条打字",
+"cat": "产品UI",
+"beats": [
+"steps",
+"product-ui"
+],
+"presenter": null,
+"note": "粗体条逐字打出菜单路径，上方应用窗里对应步骤依次点亮。"
+},
+{
+"id": "shot-055",
+"zh": "角标画框",
+"cat": "发布片场景",
+"beats": [
+"product-ui"
+],
+"presenter": null,
+"note": "一段片段装进画展式画框，四角贴上品牌与规格小标。"
+},
+{
+"id": "shot-056",
+"zh": "表格行扫描",
+"cat": "图解步骤证据",
+"beats": [
+"evidence",
+"list"
+],
+"presenter": null,
+"note": "高亮条自上而下扫过一张短表格，锁定最要紧的那一行。"
+},
+{
+"id": "shot-057",
+"zh": "提示框打字发送",
+"cat": "口播叠加",
+"beats": [
+"process",
+"product-ui"
+],
+"presenter": true,
+"note": "提示框逐字打出请求，光标点发送，角上挂着摄像头小圆窗。"
+},
+{
+"id": "shot-058",
+"zh": "四联指标条",
+"cat": "图表数据",
+"beats": [
+"number",
+"chart"
+],
+"presenter": null,
+"note": "四个大数字并排跳升，随后一根堆叠条展示背后的构成。"
+},
+{
+"id": "shot-059",
+"zh": "旁侧照片卡",
+"cat": "动态文字",
+"beats": [
+"presenter"
+],
+"presenter": true,
+"note": "带边框的照片卡配斜体图注，淡入口播人像头部旁侧。"
+},
+{
+"id": "shot-060",
+"zh": "年份胶囊标尺",
+"cat": "转场章节",
+"beats": [
+"timeline",
+"chapter"
+],
+"presenter": false,
+"note": "黑色胶囊里的年份数字跳升，叠在全屏画面和时代刻度尺上。"
+},
+{
+"id": "shot-061",
+"zh": "标签连界面区",
+"cat": "产品UI",
+"beats": [
+"product-ui",
+"steps"
+],
+"presenter": null,
+"note": "两条粗体标签拉线连到应用界面的对应区域，说明设置在哪。"
+},
+{
+"id": "shot-062",
+"zh": "复古网页档案框",
+"cat": "发布片场景",
+"beats": [
+"product-ui",
+"timeline"
+],
+"presenter": null,
+"note": "倾斜的复古网页嵌在档案取景角标里，被一块大字母砖盖印。"
+},
+{
+"id": "shot-063",
+"zh": "爆炸拆解图",
+"cat": "图解步骤证据",
+"beats": [
+"concept",
+"list"
+],
+"presenter": null,
+"note": "设备摆在切割垫上滑开成各零件，每件挂一条规格标签。"
+},
+{
+"id": "shot-064",
+"zh": "文档白话横幅",
+"cat": "口播叠加",
+"beats": [
+"concept",
+"evidence"
+],
+"presenter": true,
+"note": "技术文档压暗，荧光横幅写上大白话解释，口播人在旁讲解。"
+},
+{
+"id": "shot-065",
+"zh": "摘录数字弹出",
+"cat": "图表数据",
+"beats": [
+"number",
+"evidence"
+],
+"presenter": null,
+"note": "报告里一行先被高亮，其中的关键数字炸出成一张立体贴纸。"
+},
+{
+"id": "shot-066",
+"zh": "人像收成气泡",
+"cat": "动态文字",
+"beats": [
+"presenter",
+"product-ui"
+],
+"presenter": true,
+"note": "口播人像缩成边角的圆角气泡，屏幕卡片铺满整个画面。"
+},
+{
+"id": "shot-067",
+"zh": "字符拼大词",
+"cat": "转场章节",
+"beats": [
+"transition",
+"takeaway"
+],
+"presenter": null,
+"note": "一个巨大的词由乱码字符拼合而成并锁定位，用于转折或点题。"
+},
+{
+"id": "shot-068",
+"zh": "快进到完成",
+"cat": "产品UI",
+"beats": [
+"process",
+"product-ui"
+],
+"presenter": null,
+"note": "应用快进跑完工作，进度条冲到百分之百，绿勾落下。"
+},
+{
+"id": "shot-069",
+"zh": "品牌卡宣言",
+"cat": "发布片场景",
+"beats": [
+"quote",
+"takeaway"
+],
+"presenter": null,
+"note": "倾斜的品牌卡内嵌产品画面，旁边短宣言逐词浮现。"
+},
+{
+"id": "shot-070",
+"zh": "芯片规格便当格",
+"cat": "图解步骤证据",
+"beats": [
+"number",
+"concept"
+],
+"presenter": null,
+"note": "芯片在中央格发光，四周四个规格数字同步跳升。"
+},
+{
+"id": "shot-071",
+"zh": "公文白话弹卡",
+"cat": "口播叠加",
+"beats": [
+"evidence",
+"concept"
+],
+"presenter": null,
+"note": "红条标出公文里的关键一行，随后弹出深色卡片用白话解释。"
+},
+{
+"id": "shot-072",
+"zh": "街机分数对话框",
+"cat": "图表数据",
+"beats": [
+"number",
+"takeaway"
+],
+"presenter": null,
+"note": "街机式分数跳动，再由游戏对话框逐字打出一句话。"
+},
+{
+"id": "shot-073",
+"zh": "RGB错位故障",
+"cat": "动态文字",
+"beats": [
+"transition",
+"chapter"
+],
+"presenter": false,
+"note": "三帧式红绿蓝错位故障，硬切进入一张标题卡。"
+},
+{
+"id": "shot-074",
+"zh": "墨晕开篇",
+"cat": "转场章节",
+"beats": [
+"chapter",
+"transition"
+],
+"presenter": null,
+"note": "一滴墨晕成柔和的水彩云团，托出一句短语作章节开场。"
+},
+{
+"id": "shot-075",
+"zh": "界面聚光",
+"cat": "产品UI",
+"beats": [
+"product-ui",
+"steps"
+],
+"presenter": null,
+"note": "应用界面压暗，一束聚光收拢到某一面板上。"
+},
+{
+"id": "shot-076",
+"zh": "点击行动按钮",
+"cat": "发布片场景",
+"beats": [
+"product-ui",
+"takeaway"
+],
+"presenter": null,
+"note": "巨型光标滑到大按钮上点下去，画面折收成标志、名称和标语。"
+},
+{
+"id": "shot-077",
+"zh": "散卡归三堆",
+"cat": "图解步骤证据",
+"beats": [
+"list",
+"process"
+],
+"presenter": null,
+"note": "散落的文件卡飞进三个带标签的堆，各堆数量跳动。"
+},
+{
+"id": "shot-078",
+"zh": "因果链汇结果",
+"cat": "口播叠加",
+"beats": [
+"process",
+"concept"
+],
+"presenter": true,
+"note": "口播人像旁四步因果链蜿蜒汇成一个结果，下方带短长期坐标轴。"
+},
+{
+"id": "shot-079",
+"zh": "九宫选一",
+"cat": "图表数据",
+"beats": [
+"ranking",
+"list"
+],
+"presenter": null,
+"note": "九个候选落进三乘三网格，选框扫过，胜出者浮起。"
+},
+{
+"id": "shot-080",
+"zh": "快进符号",
+"cat": "动态文字",
+"beats": [
+"transition",
+"timeline"
+],
+"presenter": null,
+"note": "黑色双三角快进符一闪，带色散毛边和抖动，标记时间跳跃。"
+},
+{
+"id": "shot-081",
+"zh": "网点光环标题",
+"cat": "转场章节",
+"beats": [
+"chapter",
+"transition"
+],
+"presenter": null,
+"note": "半调网点组成的圆环绕着居中标题顺时针亮起。"
+},
+{
+"id": "shot-082",
+"zh": "文档块引线批注",
+"cat": "产品UI",
+"beats": [
+"evidence",
+"steps"
+],
+"presenter": null,
+"note": "深色文档里框出一个代码块，引线连到横幅批注并标上提示序号。"
+},
+{
+"id": "shot-083",
+"zh": "贴卡支付",
+"cat": "发布片场景",
+"beats": [
+"product-ui",
+"process"
+],
+"presenter": null,
+"note": "行业卡片滚过高亮选框后甩走，一张卡贴上手机付款，品牌语和按钮落位。"
+},
+{
+"id": "shot-084",
+"zh": "反复盖章计数",
+"cat": "图解步骤证据",
+"beats": [
+"number",
+"process"
+],
+"presenter": null,
+"note": "同一个失败动作反复盖章，计数一路上涨，直到修正方案落下。"
+},
+{
+"id": "shot-085",
+"zh": "水墨人像开章",
+"cat": "口播叠加",
+"beats": [
+"chapter",
+"presenter"
+],
+"presenter": true,
+"note": "大标题压在手绘天际线上，口播人像嵌在黑白拱形窗里开章。"
+},
+{
+"id": "shot-086",
+"zh": "卡片概率圈选",
+"cat": "图表数据",
+"beats": [
+"ranking",
+"chart"
+],
+"presenter": null,
+"note": "索引卡上按名次排的选项带概率条，红铅笔圈出胜者。"
+},
+{
+"id": "shot-087",
+"zh": "标题砸黑屏",
+"cat": "动态文字",
+"beats": [
+"takeaway",
+"transition"
+],
+"presenter": true,
+"note": "发光标题带动态模糊滑过口播人像，砸进黑屏后复制并居中。"
+},
+{
+"id": "shot-088",
+"zh": "像素幕布标语",
+"cat": "转场章节",
+"beats": [
+"takeaway",
+"transition"
+],
+"presenter": null,
+"note": "两翼发光像素向上升起围住一句标语，用作收尾。"
+},
+{
+"id": "shot-089",
+"zh": "命令栏实时输入",
+"cat": "产品UI",
+"beats": [
+"product-ui",
+"process"
+],
+"presenter": null,
+"note": "查询实时打进命令栏，一个快捷指令把它转给助手处理。"
+},
+{
+"id": "shot-090",
+"zh": "画廊拉远",
+"cat": "发布片场景",
+"beats": [
+"product-ui",
+"list"
+],
+"presenter": null,
+"note": "从一张全屏照片拉远，十五张照片飞入拼成画廊板，最后衬在行动卡后变柔。"
+},
+{
+"id": "shot-091",
+"zh": "红框圈论点",
+"cat": "图解步骤证据",
+"beats": [
+"evidence",
+"takeaway"
+],
+"presenter": null,
+"note": "文章摘录里论点那行先高亮，再被手绘红框圈住。"
+},
+{
+"id": "shot-092",
+"zh": "五强榜单卡",
+"cat": "口播叠加",
+"beats": [
+"ranking",
+"list"
+],
+"presenter": true,
+"note": "口播人像旁的前五榜单，带标志和数值条，第一名被高亮。"
+},
+{
+"id": "shot-093",
+"zh": "堆叠柱份额迁移",
+"cat": "图表数据",
+"beats": [
+"chart",
+"timeline"
+],
+"presenter": null,
+"note": "百分比堆叠柱展示几组份额随时间如何此消彼长。"
+},
+{
+"id": "shot-094",
+"zh": "折展标签",
+"cat": "动态文字",
+"beats": [
+"takeaway",
+"transition"
+],
+"presenter": null,
+"note": "一条细线在画面底部中央展开成斜切白色标签，橙色一闪。"
+},
+{
+"id": "shot-095",
+"zh": "章节逐字显影",
+"cat": "转场章节",
+"beats": [
+"chapter",
+"transition"
+],
+"presenter": null,
+"note": "章节小标先弹出，标题再逐字显影，背后衬着淡章号。"
+},
+{
+"id": "shot-096",
+"zh": "文件夹逐层下钻",
+"cat": "产品UI",
+"beats": [
+"steps",
+"product-ui"
+],
+"presenter": null,
+"note": "光标连点三层文件夹，停在一个文件上，交代东西放在哪。"
+},
+{
+"id": "shot-097",
+"zh": "模型环绕标志",
+"cat": "发布片场景",
+"beats": [
+"takeaway",
+"product-ui"
+],
+"presenter": null,
+"note": "两段主张逐词搭起，六枚模型芯片绕行后被吸入星形标志，再与标语落位。"
+},
+{
+"id": "shot-098",
+"zh": "文件夹逐签展开",
+"cat": "图解步骤证据",
+"beats": [
+"steps",
+"list"
+],
+"presenter": null,
+"note": "合拢的文件夹堆逐个标签拉开，一签一问，最后停在结果页。"
+},
+{
+"id": "shot-099",
+"zh": "金引号牌分屏",
+"cat": "口播叠加",
+"beats": [
+"quote",
+"presenter"
+],
+"presenter": true,
+"note": "一侧口播人像，另一侧是带金色引号的装框引语牌。"
+},
+{
+"id": "shot-100",
+"zh": "四大数字墙",
+"cat": "图表数据",
+"beats": [
+"number",
+"takeaway"
+],
+"presenter": null,
+"note": "一面浓烈色墙上四个大号头条数字同步跳升。"
+},
+{
+"id": "shot-101",
+"zh": "对错判定章",
+"cat": "动态文字",
+"beats": [
+"contrast",
+"takeaway"
+],
+"presenter": null,
+"note": "一行被红叉否掉，另一行盖绿勾通过，各自踩点弹出。"
+},
+{
+"id": "shot-102",
+"zh": "章节标签堆叠",
+"cat": "转场章节",
+"beats": [
+"chapter",
+"transition"
+],
+"presenter": null,
+"note": "章节胶囊、大标题和短副标在画面中央依次叠起。"
+},
+{
+"id": "shot-103",
+"zh": "提示点亮文件夹",
+"cat": "产品UI",
+"beats": [
+"product-ui",
+"process"
+],
+"presenter": null,
+"note": "左侧一段提示词，点一下后文件窗里它新建的文件夹亮起。"
+},
+{
+"id": "shot-104",
+"zh": "智能体收尾",
+"cat": "发布片场景",
+"beats": [
+"takeaway",
+"process"
+],
+"presenter": null,
+"note": "智能体完成隔夜发布任务，两行大字逐词滑入，吉祥物并入字标。"
+},
+{
+"id": "shot-105",
+"zh": "扇形牌手",
+"cat": "图解步骤证据",
+"beats": [
+"list",
+"ranking"
+],
+"presenter": null,
+"note": "工具卡像手牌一样扇形发出，主打那张抽出并点亮。"
+},
+{
+"id": "shot-106",
+"zh": "步骤序号胶囊",
+"cat": "口播叠加",
+"beats": [
+"steps",
+"list"
+],
+"presenter": true,
+"note": "编号步骤胶囊落在口播人像左下角，讲完一步跳下一步。"
+},
+{
+"id": "shot-107",
+"zh": "双牌反超",
+"cat": "图表数据",
+"beats": [
+"contrast",
+"number"
+],
+"presenter": null,
+"note": "两块数值牌在标题下跳数，后来者反超并与第一名换位。"
+},
+{
+"id": "shot-108",
+"zh": "彩色标签映射",
+"cat": "动态文字",
+"beats": [
+"concept",
+"list"
+],
+"presenter": null,
+"note": "彩色标签逐个落下，提示词里对应短语亮起同一种颜色。"
+},
+{
+"id": "shot-109",
+"zh": "无限缩放穿越",
+"cat": "转场章节",
+"beats": [
+"transition",
+"product-ui"
+],
+"presenter": null,
+"note": "镜头钻进四层嵌套的画面，再从应用图标拉出到干净的结尾卡。"
+},
+{
+"id": "shot-110",
+"zh": "提示词生成表格",
+"cat": "产品UI",
+"beats": [
+"product-ui",
+"process"
+],
+"presenter": null,
+"note": "打出的提示词让表格逐行填满，最后高亮合计数。"
+},
+{
+"id": "shot-111",
+"zh": "代码块拼标志",
+"cat": "发布片场景",
+"beats": [
+"transition",
+"product-ui"
+],
+"presenter": null,
+"note": "漂浮的代码词条飞进像素网格，锐化成光滑标志，名称与标语随后落位。"
+},
+{
+"id": "shot-112",
+"zh": "聊天链对清单",
+"cat": "图解步骤证据",
+"beats": [
+"steps",
+"process"
+],
+"presenter": null,
+"note": "短消息逐条串起，旁边的待办清单同步勾掉每条要求。"
+},
+{
+"id": "shot-113",
+"zh": "点阵板人像卡",
+"cat": "口播叠加",
+"beats": [
+"product-ui",
+"presenter"
+],
+"presenter": true,
+"note": "点阵画板上的应用窗从菜单选了一项，口播人像在旁讲解。"
+},
+{
+"id": "shot-114",
+"zh": "斜表数字浮卡",
+"cat": "图表数据",
+"beats": [
+"number",
+"chart"
+],
+"presenter": null,
+"note": "倾斜的财务表高亮一行，一张浮卡跳出它的数字。"
+},
+{
+"id": "shot-115",
+"zh": "发光提示词结论",
+"cat": "动态文字",
+"beats": [
+"takeaway",
+"process"
+],
+"presenter": null,
+"note": "发光提示框打出请求，随后一张粗体卡片落下给出结论。"
+},
+{
+"id": "shot-116",
+"zh": "声呐脉冲",
+"cat": "转场章节",
+"beats": [
+"transition",
+"takeaway"
+],
+"presenter": null,
+"note": "光球发出声呐环后收成一点，光缝擦入品牌名和标语，再搭起行动语。"
+},
+{
+"id": "shot-117",
+"zh": "手机圈点按钮",
+"cat": "产品UI",
+"beats": [
+"steps",
+"product-ui"
+],
+"presenter": null,
+"note": "手机特写里手绘圆圈圈出要点的那颗按钮，连着大号步骤标题。"
+},
+{
+"id": "shot-118",
+"zh": "活字标",
+"cat": "发布片场景",
+"beats": [
+"takeaway",
+"product-ui"
+],
+"presenter": null,
+"note": "硬件设备升上反光地面，背后巨大单词的字母里流动着材质，两次扫光后标语落位。"
+},
+{
+"id": "shot-119",
+"zh": "双语对照高亮",
+"cat": "图解步骤证据",
+"beats": [
+"evidence",
+"concept"
+],
+"presenter": null,
+"note": "报道原文和白话版上下对照，对应短语同一时刻亮起。"
+},
+{
+"id": "shot-120",
+"zh": "点芯片弹提示",
+"cat": "口播叠加",
+"beats": [
+"concept",
+"product-ui"
+],
+"presenter": true,
+"note": "光标点中输入框里的一个功能芯片，弹出深色提示解释，口播人在旁。"
+},
+{
+"id": "shot-121",
+"zh": "柱线组合图",
+"cat": "图表数据",
+"beats": [
+"chart",
+"timeline"
+],
+"presenter": null,
+"note": "销售柱升起并标数值，上方画出增长线并标出峰值。"
+},
+{
+"id": "shot-122",
+"zh": "选中文字小贴士",
+"cat": "动态文字",
+"beats": [
+"concept",
+"steps"
+],
+"presenter": null,
+"note": "提示词里一段被选中，引线垂下连到一条简短说明。"
+},
+{
+"id": "shot-123",
+"zh": "照片环绕",
+"cat": "转场章节",
+"beats": [
+"transition",
+"chapter"
+],
+"presenter": null,
+"note": "字标出现在两叠翻动照片之间，穿入绕标题旋转的照片环，最后落到语音面板。"
+},
+{
+"id": "shot-124",
+"zh": "提示扫改画面",
+"cat": "产品UI",
+"beats": [
+"product-ui",
+"process"
+],
+"presenter": null,
+"note": "打出的请求扫过画面完成实时修图，两枚调节滑块同步滑到位。"
+},
+{
+"id": "shot-125",
+"zh": "视频选声音",
+"cat": "发布片场景",
+"beats": [
+"product-ui",
+"transition"
+],
+"presenter": null,
+"note": "视频卡升起，点开语言胶囊选出声音并打开播放器，最后收成字标。"
+},
+{
+"id": "shot-126",
+"zh": "论文高亮摘要",
+"cat": "图解步骤证据",
+"beats": [
+"evidence",
+"takeaway"
+],
+"presenter": null,
+"note": "荧光笔标出论文里的一行，旁边落下它的白话结论。"
+},
+{
+"id": "shot-127",
+"zh": "提问云配主持",
+"cat": "口播叠加",
+"beats": [
+"list",
+"ranking"
+],
+"presenter": true,
+"note": "常见问题在圆形人像窗旁堆成一团，被问最多的一条亮起并显示次数。"
+},
+{
+"id": "shot-128",
+"zh": "双表同步高亮",
+"cat": "图表数据",
+"beats": [
+"contrast",
+"timeline"
+],
+"presenter": null,
+"note": "两张上下叠放的表共用一条高亮带，同时滑到相同年份。"
+},
+{
+"id": "shot-129",
+"zh": "纯文逐句高亮",
+"cat": "动态文字",
+"beats": [
+"list",
+"takeaway"
+],
+"presenter": null,
+"note": "一份纯文本文件，关键短语一条条被高亮，适合讲规则或要点。"
+},
+{
+"id": "shot-130",
+"zh": "火箭升空",
+"cat": "转场章节",
+"beats": [
+"transition",
+"takeaway"
+],
+"presenter": null,
+"note": "旋涡星系收成一颗白星，光环掠过镜头，火箭从发光地平线升空留下弧形尾迹。"
+},
+{
+"id": "shot-131",
+"zh": "筛选收窄表格",
+"cat": "产品UI",
+"beats": [
+"product-ui",
+"steps"
+],
+"presenter": null,
+"note": "光标点一下筛选，结果数下降，留下的行保持点亮。"
+},
+{
+"id": "shot-132",
+"zh": "选图画布",
+"cat": "发布片场景",
+"beats": [
+"product-ui",
+"list"
+],
+"presenter": null,
+"note": "三个来源停靠进选图器，各勾两张，六张图飞出到情绪板画布。"
+},
+{
+"id": "shot-133",
+"zh": "名牌叠出实体墙",
+"cat": "图解步骤证据",
+"beats": [
+"concept",
+"list"
+],
+"presenter": null,
+"note": "模糊的人名墙前，关键实体以粗体名牌层层叠出。"
+},
+{
+"id": "shot-134",
+"zh": "状态流配环图",
+"cat": "口播叠加",
+"beats": [
+"number",
+"chart"
+],
+"presenter": true,
+"note": "状态列表旁圆环填到一个占比，配圆形人像窗，突出一个数字。"
+},
+{
+"id": "shot-135",
+"zh": "环图扇块弹出",
+"cat": "图表数据",
+"beats": [
+"chart",
+"number"
+],
+"presenter": null,
+"note": "圆环随总数跳升扫完一圈，一块扇形推出，对应行点亮。"
+},
+{
+"id": "shot-136",
+"zh": "线框引文弹出",
+"cat": "动态文字",
+"beats": [
+"quote",
+"takeaway"
+],
+"presenter": null,
+"note": "手绘网页里一行文案弹出成大引语，用来点评网站话术。"
+},
+{
+"id": "shot-137",
+"zh": "屏幕隧道",
+"cat": "转场章节",
+"beats": [
+"transition",
+"product-ui"
+],
+"presenter": null,
+"note": "镜头穿过发光屏幕隧道到达字标，线路连到多台设备，最后打开成播放器。"
+},
+{
+"id": "shot-138",
+"zh": "接下来缩略条",
+"cat": "产品UI",
+"beats": [
+"product-ui",
+"list"
+],
+"presenter": null,
+"note": "播放中的视频旁，「接下来」缩略图从边缘依次堆入。"
+},
+{
+"id": "shot-139",
+"zh": "订单提醒堆叠",
+"cat": "发布片场景",
+"beats": [
+"number",
+"takeaway"
+],
+"presenter": null,
+"note": "手机锁屏上订单提醒越堆越高，销售总额一路上涨，最后收成带按钮的结尾卡。"
+},
+{
+"id": "shot-140",
+"zh": "霓虹依赖连线",
+"cat": "图解步骤证据",
+"beats": [
+"concept",
+"process"
+],
+"presenter": null,
+"note": "发光导线连起三层卡片，点亮大家共同依赖的那一层。"
+},
+{
+"id": "shot-141",
+"zh": "短信转线索卡",
+"cat": "口播叠加",
+"beats": [
+"process",
+"evidence"
+],
+"presenter": true,
+"note": "短信里关键词亮起并落成线索卡字段，旁边带人像窗。"
+},
+{
+"id": "shot-142",
+"zh": "渠道堆叠增长",
+"cat": "图表数据",
+"beats": [
+"chart",
+"timeline"
+],
+"presenter": null,
+"note": "三个渠道的面积自左向右堆起，钉住一个事件，带动增长的渠道保持点亮。"
+},
+{
+"id": "shot-143",
+"zh": "来信消息串",
+"cat": "动态文字",
+"beats": [
+"quote",
+"process"
+],
+"presenter": null,
+"note": "输入中的省略号过后，同一个人的消息一条条弹出。"
+},
+{
+"id": "shot-144",
+"zh": "情绪板硬切",
+"cat": "转场章节",
+"beats": [
+"transition",
+"list"
+],
+"presenter": null,
+"note": "三块照片情绪板硬切互切，卡片各自漂移，最后所有参考图吸附成一块整齐的板。"
+},
+{
+"id": "shot-145",
+"zh": "助手选标题",
+"cat": "产品UI",
+"beats": [
+"list",
+"product-ui"
+],
+"presenter": null,
+"note": "助手给出三个标题，点选一个，落到笔记标题栏。"
+},
+{
+"id": "shot-146",
+"zh": "模型切换交接",
+"cat": "发布片场景",
+"beats": [
+"product-ui",
+"transition"
+],
+"presenter": null,
+"note": "模型卡依次切换多种模型，与产品的连线每次重新接好，阶梯波清屏后标志从像素里显影。"
+},
+{
+"id": "shot-147",
+"zh": "帖子拍结论贴",
+"cat": "图解步骤证据",
+"beats": [
+"quote",
+"takeaway"
+],
+"presenter": null,
+"note": "一条带高亮词的社媒帖子，随后一张斜贴纸啪地拍上结论。"
+},
+{
+"id": "shot-148",
+"zh": "毛玻璃三卡条",
+"cat": "口播叠加",
+"beats": [
+"list",
+"steps"
+],
+"presenter": true,
+"note": "三张毛玻璃卡在口播人像下方升起，图标各自描线画出。"
+},
+{
+"id": "shot-149",
+"zh": "景深表格聚光",
+"cat": "图表数据",
+"beats": [
+"number",
+"evidence"
+],
+"presenter": null,
+"note": "倾斜表格推近，其余行虚化，一格被聚光框照亮。"
+},
+{
+"id": "shot-150",
+"zh": "论点配立体橱窗",
+"cat": "动态文字",
+"beats": [
+"takeaway",
+"number"
+],
+"presenter": null,
+"note": "一侧双色粗体论点，另一侧带促销标签的倾斜产品画面墙。"
+},
+{
+"id": "shot-151",
+"zh": "子品牌混剪",
+"cat": "转场章节",
+"beats": [
+"transition",
+"list"
+],
+"presenter": null,
+"note": "照片板从一块弹成三块，硬切换底图，字标后缀弹出，胶囊卡升到收尾标题旁。"
+},
+{
+"id": "shot-152",
+"zh": "执行轨迹填表",
+"cat": "产品UI",
+"beats": [
+"process",
+"product-ui"
+],
+"presenter": null,
+"note": "一侧智能体逐步打勾，另一侧表格一行行填满。"
+},
+{
+"id": "shot-153",
+"zh": "吉祥物开窗",
+"cat": "发布片场景",
+"beats": [
+"product-ui",
+"takeaway"
+],
+"presenter": null,
+"note": "吉祥物在深色网格上自己画出来，身后圆角窗打开到风景画面，品牌名与标语落位。"
+},
+{
+"id": "shot-154",
+"zh": "如果那么卡",
+"cat": "图解步骤证据",
+"beats": [
+"concept",
+"steps"
+],
+"presenter": null,
+"note": "条件、触发和后果三层叠在一张卡里，讲清条款或规则。"
+},
+{
+"id": "shot-155",
+"zh": "口播网格坞双条",
+"cat": "口播叠加",
+"beats": [
+"contrast",
+"number"
+],
+"presenter": true,
+"note": "网格坞从口播人像下方滑起，两根条对比一对数字。"
+},
+{
+"id": "shot-156",
+"zh": "华夫格占比填充",
+"cat": "图表数据",
+"beats": [
+"chart",
+"number"
+],
+"presenter": null,
+"note": "两百格华夫格逐段填色，各占比数字同步跳升。"
+},
+{
+"id": "shot-157",
+"zh": "荧光拆提示词",
+"cat": "动态文字",
+"beats": [
+"steps",
+"concept"
+],
+"presenter": null,
+"note": "提示词逐行大字出现，荧光笔在每行标出关键短语。"
+},
+{
+"id": "shot-158",
+"zh": "硬切混剪",
+"cat": "转场章节",
+"beats": [
+"transition",
+"concept"
+],
+"presenter": null,
+"note": "问题逐词升到画框混剪上方，硬切十五个镜头并实时计数，结尾落在带识别框的雕像上。"
+},
+{
+"id": "shot-159",
+"zh": "口碑证据墙",
+"cat": "产品UI",
+"beats": [
+"evidence",
+"quote"
+],
+"presenter": null,
+"note": "真实社媒帖子录成画面，排成两行漂移的立体墙，同顶一个标题。"
+},
+{
+"id": "shot-160",
+"zh": "选框标语搭建",
+"cat": "发布片场景",
+"beats": [
+"takeaway",
+"product-ui"
+],
+"presenter": null,
+"note": "标语在设计选框里逐词搭起，手柄向外吸附，照片条立体展开，再切到提示卡。"
+},
+{
+"id": "shot-161",
+"zh": "生态矩阵点亮",
+"cat": "图解步骤证据",
+"beats": [
+"concept",
+"ranking"
+],
+"presenter": null,
+"note": "行业分层作行、玩家作列，吃下每一层的那家公司亮起。"
+},
+{
+"id": "shot-162",
+"zh": "侧条降幅表",
+"cat": "口播叠加",
+"beats": [
+"contrast",
+"number"
+],
+"presenter": true,
+"note": "讲者占满侧边竖条，红色条和负数标出哪些指标掉了。"
+},
+{
+"id": "shot-163",
+"zh": "地球玫瑰图",
+"cat": "图表数据",
+"beats": [
+"chart",
+"ranking"
+],
+"presenter": null,
+"note": "小地球周围按地区占比绽开花瓣，领先者合计份额跳升。"
+},
+{
+"id": "shot-164",
+"zh": "取景器锁定",
+"cat": "动态文字",
+"beats": [
+"presenter",
+"concept"
+],
+"presenter": null,
+"note": "画面套上相机取景器，十字框搜寻后锁定主体。"
+},
+{
+"id": "shot-165",
+"zh": "照片拼字母",
+"cat": "转场章节",
+"beats": [
+"transition",
+"list"
+],
+"presenter": null,
+"note": "八张照片排成网格后逐个收成照片字母，再钻过字母进入全屏画面落到标题卡。"
+},
+{
+"id": "shot-166",
+"zh": "墨尘碎裂",
+"cat": "产品UI",
+"beats": [
+"evidence",
+"takeaway"
+],
+"presenter": null,
+"note": "扫描标出房源里的个人信息，整张卡片碎成墨尘，高亮的结论句打出。"
+},
+{
+"id": "shot-167",
+"zh": "手势拼字",
+"cat": "发布片场景",
+"beats": [
+"takeaway",
+"transition"
+],
+"presenter": null,
+"note": "手部片段两侧弹出文字，光圈打开后四个字母逐拍落下，收成标语和开始按钮。"
+},
+{
+"id": "shot-168",
+"zh": "一因三果箭",
+"cat": "图解步骤证据",
+"beats": [
+"concept",
+"process"
+],
+"presenter": null,
+"note": "一股力量向下射出三支箭，各命中一个目标：一个原因，三个结果。"
+},
+{
+"id": "shot-169",
+"zh": "人后巨字步骤",
+"cat": "口播叠加",
+"beats": [
+"takeaway",
+"steps"
+],
+"presenter": true,
+"note": "巨型文字从讲者抠像身后升起，两块步骤贴片落位。"
+},
+{
+"id": "shot-170",
+"zh": "双线相关性",
+"cat": "图表数据",
+"beats": [
+"chart",
+"timeline"
+],
+"presenter": null,
+"note": "两条线同步画出，相关系数跳升，两处批注标出转折点。"
+},
+{
+"id": "shot-171",
+"zh": "定位气泡标注",
+"cat": "动态文字",
+"beats": [
+"concept",
+"takeaway"
+],
+"presenter": null,
+"note": "图钉落在画面细节处，气泡从钉上长出做讲解。"
+},
+{
+"id": "shot-172",
+"zh": "方块碎裂揭示",
+"cat": "转场章节",
+"beats": [
+"transition",
+"product-ui"
+],
+"presenter": false,
+"note": "方块碎开露出字标，声波汇入一张会议纪要卡。"
+},
+{
+"id": "shot-173",
+"zh": "痛点卡片合围",
+"cat": "产品UI",
+"beats": [
+"product-ui",
+"list"
+],
+"presenter": false,
+"note": "提问逐字打出，痛点卡四面合拢后切出答案与承诺。"
+},
+{
+"id": "shot-174",
+"zh": "乱序归一落版",
+"cat": "发布片场景",
+"beats": [
+"transition",
+"concept"
+],
+"presenter": false,
+"note": "整齐网格塌成一堆，雾气散开后露出品牌落版。"
+},
+{
+"id": "shot-175",
+"zh": "十二档解锁梯",
+"cat": "图解步骤证据",
+"beats": [
+"steps",
+"process"
+],
+"presenter": false,
+"note": "总额拆成十二档锁住，两条里程碑阶梯都爬满才开。"
+},
+{
+"id": "shot-176",
+"zh": "竖条衰减曲线",
+"cat": "口播叠加",
+"beats": [
+"presenter",
+"chart"
+],
+"presenter": true,
+"note": "口播人像立在窄条旁，绿转红曲线随时间一路下滑。"
+},
+{
+"id": "shot-177",
+"zh": "实虚线分叉",
+"cat": "图表数据",
+"beats": [
+"chart",
+"contrast"
+],
+"presenter": false,
+"note": "实线急升甩开平静的虚线基线，括号量出越拉越大的差。"
+},
+{
+"id": "shot-178",
+"zh": "纸片术语释义",
+"cat": "动态文字",
+"beats": [
+"concept",
+"quote"
+],
+"presenter": false,
+"note": "巨大术语占满纸卡，虚线框画出白话解释并高亮关键词。"
+},
+{
+"id": "shot-179",
+"zh": "打字标题开屏",
+"cat": "转场章节",
+"beats": [
+"transition",
+"product-ui"
+],
+"presenter": false,
+"note": "打字标题从中间裂开，缩略图弹出长成视频帖并获赞。"
+},
+{
+"id": "shot-180",
+"zh": "菜单滑入行情",
+"cat": "产品UI",
+"beats": [
+"product-ui",
+"chart"
+],
+"presenter": false,
+"note": "菜单卡绘入填满，光标选定后铺成行情应用并画出走势。"
+},
+{
+"id": "shot-181",
+"zh": "画廊穿行漫游",
+"cat": "发布片场景",
+"beats": [
+"process",
+"transition"
+],
+"presenter": false,
+"note": "照片墙涌入，镜头钻进一张沿虚线逐站平移再拉远收尾。"
+},
+{
+"id": "shot-182",
+"zh": "地图落点圈地",
+"cat": "图解步骤证据",
+"beats": [
+"concept",
+"evidence"
+],
+"presenter": false,
+"note": "图钉落在地图上，区域铺满颜色，旁边打开一张实拍卡。"
+},
+{
+"id": "shot-183",
+"zh": "发光胶囊对垒",
+"cat": "口播叠加",
+"beats": [
+"quote",
+"contrast"
+],
+"presenter": true,
+"note": "两句引语在口播旁的发光胶囊里对打，含糊的划掉。"
+},
+{
+"id": "shot-184",
+"zh": "核心业务红亮",
+"cat": "图表数据",
+"beats": [
+"chart",
+"ranking"
+],
+"presenter": false,
+"note": "副业渐灰，核心业务亮红，占比数字一路往上数。"
+},
+{
+"id": "shot-185",
+"zh": "人群提问气泡",
+"cat": "动态文字",
+"beats": [
+"quote",
+"concept"
+],
+"presenter": false,
+"note": "剪影人群里一人起身，气泡抛出观众最想问的问题。"
+},
+{
+"id": "shot-186",
+"zh": "螺旋到星系",
+"cat": "转场章节",
+"beats": [
+"transition",
+"process"
+],
+"presenter": false,
+"note": "光带拧成双螺旋再卷成点阵，花开籽飞汇成星系。"
+},
+{
+"id": "shot-187",
+"zh": "镜头挑选器",
+"cat": "产品UI",
+"beats": [
+"product-ui",
+"list"
+],
+"presenter": false,
+"note": "输入需求生成结果，一排镜头滑过，选中的放大播放。"
+},
+{
+"id": "shot-188",
+"zh": "卡片收束收件箱",
+"cat": "发布片场景",
+"beats": [
+"product-ui",
+"transition"
+],
+"presenter": false,
+"note": "十二张卡片墙亮起，塌成四点后变成同一收件箱的未读标。"
+},
+{
+"id": "shot-189",
+"zh": "评分行聚焦",
+"cat": "图解步骤证据",
+"beats": [
+"ranking",
+"evidence"
+],
+"presenter": false,
+"note": "三项评分条填满，关键项被框住其余变暗，结论落地。"
+},
+{
+"id": "shot-190",
+"zh": "户型图定位机位",
+"cat": "口播叠加",
+"beats": [
+"presenter",
+"process"
+],
+"presenter": true,
+"note": "路线在户型图上画到讲者标记，旁边接实时机位画面。"
+},
+{
+"id": "shot-191",
+"zh": "巨塔压轴对比",
+"cat": "图表数据",
+"beats": [
+"chart",
+"number"
+],
+"presenter": false,
+"note": "小柱先长，随后巨塔和总量猛窜，拉开体量差距。"
+},
+{
+"id": "shot-192",
+"zh": "规则配文档证据",
+"cat": "动态文字",
+"beats": [
+"evidence",
+"quote"
+],
+"presenter": false,
+"note": "上方编号规则，下方文档原句佐证，关键词高亮。"
+},
+{
+"id": "shot-193",
+"zh": "草图生成实景",
+"cat": "转场章节",
+"beats": [
+"transition",
+"process"
+],
+"presenter": false,
+"note": "铅笔稿吊舱转起来，扫描线上色，长出风景后吊舱飞起。"
+},
+{
+"id": "shot-194",
+"zh": "持仓卡下单",
+"cat": "产品UI",
+"beats": [
+"product-ui",
+"steps"
+],
+"presenter": false,
+"note": "手机亮起推进持仓卡，点平仓铺满颜色弹出下单面板。"
+},
+{
+"id": "shot-195",
+"zh": "总开关联动",
+"cat": "发布片场景",
+"beats": [
+"product-ui",
+"transition"
+],
+"presenter": false,
+"note": "光标扳动总开关，下面一排开关依次亮起后让位给标题。"
+},
+{
+"id": "shot-196",
+"zh": "三级解锁板",
+"cat": "图解步骤证据",
+"beats": [
+"steps",
+"process"
+],
+"presenter": false,
+"note": "三张等级卡，当前关卡步骤逐个打勾后下一级解锁。"
+},
+{
+"id": "shot-197",
+"zh": "双窗访谈台",
+"cat": "口播叠加",
+"beats": [
+"presenter",
+"quote"
+],
+"presenter": true,
+"note": "主持人与嘉宾各占一个圆角窗，嘉宾名牌擦入画面。"
+},
+{
+"id": "shot-198",
+"zh": "双柱降价箭头",
+"cat": "图表数据",
+"beats": [
+"chart",
+"contrast"
+],
+"presenter": false,
+"note": "标价与实付双柱同升，实付柱下落，红箭头标出每刀。"
+},
+{
+"id": "shot-199",
+"zh": "虚化背景填空卡",
+"cat": "动态文字",
+"beats": [
+"list",
+"concept"
+],
+"presenter": false,
+"note": "填空模板卡浮在虚化画面上，逐格打出内容。"
+},
+{
+"id": "shot-200",
+"zh": "权益双行卡",
+"cat": "转场章节",
+"beats": [
+"transition",
+"list"
+],
+"presenter": false,
+"note": "权益句逐词升起，面板擦入第二行后收成带两枚结果标的卡。"
+},
+{
+"id": "shot-201",
+"zh": "客户空间开通",
+"cat": "产品UI",
+"beats": [
+"product-ui",
+"steps"
+],
+"presenter": false,
+"note": "问题逐词落下，仪表盘升起，弹窗里建好空间指标跳动。"
+},
+{
+"id": "shot-202",
+"zh": "标版连排成卡",
+"cat": "发布片场景",
+"beats": [
+"product-ui",
+"list"
+],
+"presenter": false,
+"note": "标题压在框窗上，风景硬切四组标版，最后连成一排卡。"
+},
+{
+"id": "shot-203",
+"zh": "三卡叠证",
+"cat": "图解步骤证据",
+"beats": [
+"evidence",
+"number"
+],
+"presenter": false,
+"note": "三张清单卡叠起当证据，每张的关键数字依次点亮。"
+},
+{
+"id": "shot-204",
+"zh": "斜切名牌条",
+"cat": "口播叠加",
+"beats": [
+"presenter"
+],
+"presenter": true,
+"note": "双色斜切名牌切入讲者画面，带出姓名与身份。"
+},
+{
+"id": "shot-205",
+"zh": "巨幅回撤曲线",
+"cat": "图表数据",
+"beats": [
+"chart",
+"number"
+],
+"presenter": false,
+"note": "两条价格线从高点坠落，旁边巨大回撤数字往上跳。"
+},
+{
+"id": "shot-206",
+"zh": "打字标题扇形卡",
+"cat": "动态文字",
+"beats": [
+"list",
+"product-ui"
+],
+"presenter": false,
+"note": "名称逐字打出，下面四张图标卡扇形展开。"
+},
+{
+"id": "shot-207",
+"zh": "追着更新跑",
+"cat": "转场章节",
+"beats": [
+"transition",
+"list"
+],
+"presenter": false,
+"note": "大词逐个砸入硬切背景，工具栏在字下搭起，三条状态回复落地。"
+},
+{
+"id": "shot-208",
+"zh": "达人名单外联",
+"cat": "产品UI",
+"beats": [
+"ranking",
+"steps"
+],
+"presenter": false,
+"note": "智能体排好达人榜，用户批准后每行从已发走到已回。"
+},
+{
+"id": "shot-209",
+"zh": "线稿机器人",
+"cat": "发布片场景",
+"beats": [
+"transition",
+"product-ui"
+],
+"presenter": false,
+"note": "线稿机器人自己画出来，镜头穿脸而过，浏览器只剩它的标签。"
+},
+{
+"id": "shot-210",
+"zh": "阶梯编号守则",
+"cat": "图解步骤证据",
+"beats": [
+"steps",
+"list"
+],
+"presenter": false,
+"note": "三条编号横幅像台阶逐级探出，最后一条填上强调色。"
+},
+{
+"id": "shot-211",
+"zh": "人像卡特质印章",
+"cat": "口播叠加",
+"beats": [
+"presenter",
+"list"
+],
+"presenter": true,
+"note": "人物卡在口播旁，四个优势依次盖章，最后盖下结论。"
+},
+{
+"id": "shot-212",
+"zh": "单位换算倍数",
+"cat": "图表数据",
+"beats": [
+"number",
+"concept"
+],
+"presenter": false,
+"note": "单位换算配熟悉参照定尺，图标数出大了多少倍。"
+},
+{
+"id": "shot-213",
+"zh": "行话解码卡",
+"cat": "动态文字",
+"beats": [
+"quote",
+"takeaway"
+],
+"presenter": false,
+"note": "上半是原话引语，下半是白话释义，下划线划过并标出年份。"
+},
+{
+"id": "shot-214",
+"zh": "方块马赛克",
+"cat": "转场章节",
+"beats": [
+"transition",
+"number"
+],
+"presenter": false,
+"note": "宣言逐词成句，方块裂变铺满，镜头推拉后收成大数字加进度条。"
+},
+{
+"id": "shot-215",
+"zh": "自动核心点亮",
+"cat": "产品UI",
+"beats": [
+"product-ui",
+"process"
+],
+"presenter": false,
+"note": "光点流入中心亮核，标题环绕，开关拨亮、修复项逐条打勾。"
+},
+{
+"id": "shot-216",
+"zh": "光球情绪卡",
+"cat": "发布片场景",
+"beats": [
+"product-ui",
+"process"
+],
+"presenter": false,
+"note": "光球绕标题漂游，排成一列展开成情绪卡，选中者升起成播放器。"
+},
+{
+"id": "shot-217",
+"zh": "彩标档位叠卡",
+"cat": "图解步骤证据",
+"beats": [
+"list",
+"ranking"
+],
+"presenter": false,
+"note": "三张带彩色标签的卡片叠放，推荐档位前浮并打勾。"
+},
+{
+"id": "shot-218",
+"zh": "乱档痛点贴纸",
+"cat": "口播叠加",
+"beats": [
+"presenter",
+"list"
+],
+"presenter": true,
+"note": "口播人像旁配角色牌，右侧杂乱文件列表、乱撞的光标和痛点贴纸。"
+},
+{
+"id": "shot-219",
+"zh": "阵营旗牌对立",
+"cat": "图表数据",
+"beats": [
+"contrast",
+"ranking"
+],
+"presenter": false,
+"note": "笔刷标题压在国旗牌上，各国盖章立场，分成两派阵营。"
+},
+{
+"id": "shot-220",
+"zh": "缺口聚光修补",
+"cat": "动态文字",
+"beats": [
+"concept",
+"steps"
+],
+"presenter": false,
+"note": "聚光灯扫过方案找到缺口，修补步骤跟上，最后落印章。"
+},
+{
+"id": "shot-221",
+"zh": "巨标拉回聚焦",
+"cat": "转场章节",
+"beats": [
+"transition",
+"takeaway"
+],
+"presenter": false,
+"note": "开场句打字铺满，百叶窗打开，超大模糊标志拉回聚焦后左移配名。"
+},
+{
+"id": "shot-222",
+"zh": "白球弹打键盘",
+"cat": "产品UI",
+"beats": [
+"product-ui",
+"process"
+],
+"presenter": false,
+"note": "白球在大键盘上弹跳敲出回复，回车发送，落进开关拨开部署。"
+},
+{
+"id": "shot-223",
+"zh": "取景框锁定",
+"cat": "发布片场景",
+"beats": [
+"concept",
+"process"
+],
+"presenter": false,
+"note": "深色网格板转向观众，三分线与取景框锁住主体，随后铺满全屏。"
+},
+{
+"id": "shot-224",
+"zh": "评论弹问高亮",
+"cat": "图解步骤证据",
+"beats": [
+"quote",
+"evidence"
+],
+"presenter": false,
+"note": "评论列表整体压暗，一条提问向前弹出，关键词高亮。"
+},
+{
+"id": "shot-225",
+"zh": "四号选项卡",
+"cat": "口播叠加",
+"beats": [
+"presenter",
+"list"
+],
+"presenter": true,
+"note": "口播人像旁落下四张编号选项卡，最后选中其中一张。"
+},
+{
+"id": "shot-226",
+"zh": "表格胜格填色",
+"cat": "图表数据",
+"beats": [
+"chart",
+"number"
+],
+"presenter": false,
+"note": "简短参数表落定，胜出的那一格被颜色灌满、数字滚动上升。"
+},
+{
+"id": "shot-227",
+"zh": "环形数字推近",
+"cat": "动态文字",
+"beats": [
+"number",
+"evidence"
+],
+"presenter": false,
+"note": "截图上的百分比圆环消散，镜头推进框出数字背后的证据。"
+},
+{
+"id": "shot-228",
+"zh": "像素擦除开场",
+"cat": "转场章节",
+"beats": [
+"transition",
+"takeaway"
+],
+"presenter": false,
+"note": "虚化照片上一行字扫入，阶梯像素擦开露出浅网格，括号短语逐词长成。"
+},
+{
+"id": "shot-229",
+"zh": "点长成设计稿",
+"cat": "产品UI",
+"beats": [
+"product-ui",
+"process"
+],
+"presenter": false,
+"note": "小点沿打字线走，涨成圆盘，变线框、圆环和刻度盘，最后折回标志。"
+},
+{
+"id": "shot-230",
+"zh": "二进制网格",
+"cat": "发布片场景",
+"beats": [
+"transition",
+"takeaway"
+],
+"presenter": false,
+"note": "两行标题扫入，字母吸进网格翻成二进制，衰减到只剩主词在光环中爆开。"
+},
+{
+"id": "shot-231",
+"zh": "标题剪报瀑布",
+"cat": "图解步骤证据",
+"beats": [
+"quote",
+"contrast"
+],
+"presenter": false,
+"note": "三张标题剪报错落落下，荧光笔逐条划亮各自的说法。"
+},
+{
+"id": "shot-232",
+"zh": "双人手机对话",
+"cat": "口播叠加",
+"beats": [
+"presenter",
+"contrast"
+],
+"presenter": null,
+"note": "手机两侧分别是客户卡与主持卡，各自消息到达时亮起。"
+},
+{
+"id": "shot-233",
+"zh": "砖墙谬论击破",
+"cat": "图表数据",
+"beats": [
+"contrast",
+"number"
+],
+"presenter": false,
+"note": "砖墙前一句话被划掉，随后只有关键的几块砖亮起。"
+},
+{
+"id": "shot-234",
+"zh": "截图区域标注",
+"cat": "动态文字",
+"beats": [
+"evidence",
+"takeaway"
+],
+"presenter": false,
+"note": "截图四周压暗只留一块区域，镜头推进，引线牵出大字注释。"
+},
+{
+"id": "shot-235",
+"zh": "瑞士海报章节",
+"cat": "转场章节",
+"beats": [
+"chapter",
+"list"
+],
+"presenter": false,
+"note": "瑞士风字体海报合拢，甩到巨大章节数字，字母翻成环形要点与勾选卡。"
+},
+{
+"id": "shot-236",
+"zh": "联系人故事线",
+"cat": "产品UI",
+"beats": [
+"product-ui",
+"process"
+],
+"presenter": false,
+"note": "通讯录面板升起，预约来电提醒落下，镜头潜入某联系人展开步骤，漏斗计数。"
+},
+{
+"id": "shot-237",
+"zh": "灰墙过调色镜",
+"cat": "发布片场景",
+"beats": [
+"process",
+"takeaway"
+],
+"presenter": false,
+"note": "灰照片墙横移经过固定镜筒，逐张显出调色，在主图刹住再铺满全墙。"
+},
+{
+"id": "shot-238",
+"zh": "双层结构点亮",
+"cat": "图解步骤证据",
+"beats": [
+"concept",
+"process"
+],
+"presenter": false,
+"note": "暗色底层模型之上，亮色产品层点亮，讲清技术栈的上下分层。"
+},
+{
+"id": "shot-239",
+"zh": "竖窗三场景卡",
+"cat": "口播叠加",
+"beats": [
+"presenter",
+"list"
+],
+"presenter": true,
+"note": "竖长口播人像窗旁是编号标题与三张场景卡，答案标签依次弹出。"
+},
+{
+"id": "shot-240",
+"zh": "双答对决",
+"cat": "图表数据",
+"beats": [
+"contrast",
+"ranking"
+],
+"presenter": false,
+"note": "同一问题的两个答案左右并排，清楚的那个逐条打勾胜出。"
+},
+{
+"id": "shot-241",
+"zh": "快捷键聚光",
+"cat": "动态文字",
+"beats": [
+"product-ui",
+"steps"
+],
+"presenter": false,
+"note": "键帽按下，聚光灯落到它作用的控件上，随后成品替换整个界面。"
+},
+{
+"id": "shot-242",
+"zh": "光谱棱镜转场",
+"cat": "转场章节",
+"beats": [
+"transition",
+"concept"
+],
+"presenter": false,
+"note": "夜城灯光闪成星，光圈开到放电神经元，白光过棱镜散成色带。"
+},
+{
+"id": "shot-243",
+"zh": "拖框生图",
+"cat": "产品UI",
+"beats": [
+"product-ui",
+"process"
+],
+"presenter": false,
+"note": "图像工具斜入画面，光标拖出选框，每框配短描述，像素块在框内拼成图。"
+},
+{
+"id": "shot-244",
+"zh": "焦点环扫广告位",
+"cat": "发布片场景",
+"beats": [
+"product-ui",
+"process"
+],
+"presenter": false,
+"note": "影音首页落定，焦点环停在精选架，上滑进带实拍的广告排，逐格移向预订码。"
+},
+{
+"id": "shot-245",
+"zh": "双列评论墙",
+"cat": "图解步骤证据",
+"beats": [
+"list",
+"number"
+],
+"presenter": false,
+"note": "短评错位堆成两列，上方评论总数不断往上跳。"
+},
+{
+"id": "shot-246",
+"zh": "邮件划重点",
+"cat": "口播叠加",
+"beats": [
+"presenter",
+"quote"
+],
+"presenter": true,
+"note": "放大的邮件上荧光笔扫过关键行，口播人像在角落窗里解说。"
+},
+{
+"id": "shot-247",
+"zh": "滑块算价条",
+"cat": "图表数据",
+"beats": [
+"number",
+"chart"
+],
+"presenter": false,
+"note": "滑块往上拖，大数字总价和两根方案条实时重算，用来比价。"
+},
+{
+"id": "shot-248",
+"zh": "语音转写落框",
+"cat": "动态文字",
+"beats": [
+"product-ui",
+"process"
+],
+"presenter": false,
+"note": "压暗的界面上实时转写逐字铺开，随后整段浮起落进输入框。"
+},
+{
+"id": "shot-249",
+"zh": "起跑线擦除",
+"cat": "转场章节",
+"beats": [
+"transition",
+"takeaway"
+],
+"presenter": false,
+"note": "手绘起跑线被硬边逐层裁走，字标逐字上墨，青蛙跳出照片卡变成 i 上的点。"
+},
+{
+"id": "shot-250",
+"zh": "音色拾取器",
+"cat": "产品UI",
+"beats": [
+"product-ui",
+"process"
+],
+"presenter": false,
+"note": "选中的音色卡折成圆球飞进脚本文本框，点生成后变成可播放的配音条。"
+},
+{
+"id": "shot-251",
+"zh": "物件成环收尾",
+"cat": "发布片场景",
+"beats": [
+"product-ui",
+"takeaway"
+],
+"presenter": false,
+"note": "三个关键词在主物件旁逐个打出，旋转物件台甩过，十二件物品围成环收尾。"
+},
+{
+"id": "shot-252",
+"zh": "线框到答案",
+"cat": "图解步骤证据",
+"beats": [
+"process",
+"evidence"
+],
+"presenter": false,
+"note": "页面线框各处结构被打上标签，箭头画出指向答案块并引用出处。"
+},
+{
+"id": "shot-253",
+"zh": "课程播放单",
+"cat": "口播叠加",
+"beats": [
+"presenter",
+"list"
+],
+"presenter": true,
+"note": "课程封面带着主讲人，旁边是按色分类的课时表，正在播放逐条移到当前课。"
+},
+{
+"id": "shot-254",
+"zh": "调研堆叠条",
+"cat": "图表数据",
+"beats": [
+"chart",
+"evidence"
+],
+"presenter": false,
+"note": "报告里的堆叠条形图，荧光笔划过标题，关键那一段亮起。"
+},
+{
+"id": "shot-255",
+"zh": "文案纠错换卡",
+"cat": "动态文字",
+"beats": [
+"contrast",
+"concept"
+],
+"presenter": false,
+"note": "弱句被划掉缩小退场，强句落到新卡上"
+},
+{
+"id": "shot-256",
+"zh": "标题闪切三连",
+"cat": "转场章节",
+"beats": [
+"list",
+"transition"
+],
+"presenter": false,
+"note": "三条短标题闪切叠影进出，按钮滑入被点，色块擦除落到品牌标"
+},
+{
+"id": "shot-257",
+"zh": "图像生成流水线",
+"cat": "产品UI",
+"beats": [
+"steps",
+"process"
+],
+"presenter": false,
+"note": "标题注墨上移，点阵点亮成像并翻出两版变体"
+},
+{
+"id": "shot-258",
+"zh": "图标阵开屏",
+"cat": "发布片场景",
+"beats": [
+"concept",
+"product-ui"
+],
+"presenter": false,
+"note": "细线图标弹入收拢成网格，中间一枚放大成笔记本屏幕，页面下滚到特性卡"
+},
+{
+"id": "shot-259",
+"zh": "议题轮盘弹卡",
+"cat": "图解步骤证据",
+"beats": [
+"concept",
+"number"
+],
+"presenter": false,
+"note": "子议题环绕中心，一块扇形弹出，卡片点名首要问题与序号"
+},
+{
+"id": "shot-260",
+"zh": "置顶链接引手机",
+"cat": "口播叠加",
+"beats": [
+"product-ui",
+"transition"
+],
+"presenter": null,
+"note": "置顶评论里的链接被圈出，箭头把它带到手机优惠页上"
+},
+{
+"id": "shot-261",
+"zh": "排名条虚线聚焦",
+"cat": "图表数据",
+"beats": [
+"ranking",
+"chart"
+],
+"presenter": false,
+"note": "横向排名条依次增长计数，虚线框加标签圈出榜首"
+},
+{
+"id": "shot-262",
+"zh": "点阵参数演示",
+"cat": "动态文字",
+"beats": [
+"list",
+"concept"
+],
+"presenter": false,
+"note": "高亮逐条下移六项动效参数，大圆点阵逐一演示，末尾整体染色"
+},
+{
+"id": "shot-263",
+"zh": "虫洞隧道穿越",
+"cat": "转场章节",
+"beats": [
+"transition",
+"list"
+],
+"presenter": false,
+"note": "小门开出发光隧道，三个动词飞过，收束成球停在产品名与卖点上方"
+},
+{
+"id": "shot-264",
+"zh": "胶囊设置流程",
+"cat": "产品UI",
+"beats": [
+"steps",
+"process"
+],
+"presenter": false,
+"note": "一笔画出胶囊，依次走过设置任务、密钥表单、点阵地图，收成对勾"
+},
+{
+"id": "shot-265",
+"zh": "细节放大镜",
+"cat": "发布片场景",
+"beats": [
+"evidence",
+"concept"
+],
+"presenter": false,
+"note": "海面素材以原尺寸铺开，放大镜沿地平线滑过，画面缩成照片墙中心"
+},
+{
+"id": "shot-266",
+"zh": "红框圈证据",
+"cat": "图解步骤证据",
+"beats": [
+"evidence",
+"quote"
+],
+"presenter": false,
+"note": "文章剪报落版，红框手绘圈出唯一能证明观点的段落"
+},
+{
+"id": "shot-267",
+"zh": "口播前景四卡",
+"cat": "口播叠加",
+"beats": [
+"presenter",
+"list"
+],
+"presenter": true,
+"note": "四张图片卡落在口播人旁依次归位，面部始终不被遮挡"
+},
+{
+"id": "shot-268",
+"zh": "复古窗定位对比",
+"cat": "图表数据",
+"beats": [
+"contrast"
+],
+"presenter": false,
+"note": "复古浏览器窗里，模糊说法被划掉，具体卖点压在其上"
+},
+{
+"id": "shot-269",
+"zh": "标题动词连换",
+"cat": "动态文字",
+"beats": [
+"concept",
+"list"
+],
+"presenter": false,
+"note": "标题逐词成形并重新居中，下划线动词挤压后硬切两次，抬升露出副行与集成"
+},
+{
+"id": "shot-270",
+"zh": "改动轨迹时间线",
+"cat": "产品UI",
+"beats": [
+"steps",
+"timeline"
+],
+"presenter": false,
+"note": "改动堆叠成实时日志，点开一条，分步轨迹沿时间线播放后落结语"
+},
+{
+"id": "shot-271",
+"zh": "同款照片叠卡",
+"cat": "发布片场景",
+"beats": [
+"list",
+"concept"
+],
+"presenter": false,
+"note": "全屏照缩成卡片，同款照片依次堆叠弹出，最后排成带勾的一行"
+},
+{
+"id": "shot-272",
+"zh": "提线页面齐动",
+"cat": "图解步骤证据",
+"beats": [
+"concept",
+"process"
+],
+"presenter": false,
+"note": "一根控制条摆动，一排相同页面被提线牵引同步摇摆"
+},
+{
+"id": "shot-273",
+"zh": "口播旁成品档案",
+"cat": "口播叠加",
+"beats": [
+"presenter",
+"list"
+],
+"presenter": true,
+"note": "口播人旁的主页面裂成四份，再收拢成一部手机，展示成品"
+},
+{
+"id": "shot-274",
+"zh": "信号热力格",
+"cat": "图表数据",
+"beats": [
+"chart",
+"takeaway"
+],
+"presenter": false,
+"note": "按深浅着色的评分格子铺满屏，最强一行点亮并落一句结论"
+},
+{
+"id": "shot-275",
+"zh": "名字滚动换标",
+"cat": "动态文字",
+"beats": [
+"list",
+"transition"
+],
+"presenter": false,
+"note": "标识逐字滚过三个名字，标志旋转交接给新徽章，标语落定"
+},
+{
+"id": "shot-276",
+"zh": "标题分裂入窗",
+"cat": "产品UI",
+"beats": [
+"product-ui",
+"process"
+],
+"presenter": false,
+"note": "标题向两侧裂开让两枚徽章卡合拢，镜头冲进产品窗，面板拼合后部署成功"
+},
+{
+"id": "shot-277",
+"zh": "四路工单归队",
+"cat": "发布片场景",
+"beats": [
+"list",
+"ranking"
+],
+"presenter": false,
+"note": "邮件、来电、表单、前台四张请求卡依次落地，镜头拉远后按紧急度重排"
+},
+{
+"id": "shot-278",
+"zh": "店铺指标圈框",
+"cat": "图解步骤证据",
+"beats": [
+"number",
+"evidence"
+],
+"presenter": false,
+"note": "商品卡播放实拍素材，绿框圈销量、橙框圈价格"
+},
+{
+"id": "shot-279",
+"zh": "证据墙落结论",
+"cat": "口播叠加",
+"beats": [
+"evidence",
+"takeaway"
+],
+"presenter": null,
+"note": "便签与素材铺成一整面墙，压着一句短结论"
+},
+{
+"id": "shot-280",
+"zh": "三色柱状卡",
+"cat": "图表数据",
+"beats": [
+"chart",
+"ranking"
+],
+"presenter": false,
+"note": "三根高高的百分比柱依次生长计数，最高那根标签变成高亮胶囊"
+},
+{
+"id": "shot-281",
+"zh": "截图聚光框",
+"cat": "动态文字",
+"beats": [
+"evidence",
+"transition"
+],
+"presenter": false,
+"note": "镜头冲进截图，四周压暗，圆角琥珀框描出唯一区域"
+},
+{
+"id": "shot-282",
+"zh": "滑动下单确认",
+"cat": "产品UI",
+"beats": [
+"product-ui",
+"process"
+],
+"presenter": false,
+"note": "光标拖滑块下单，圆钮飞入订单卡，圆环计到满格变成对勾"
+},
+{
+"id": "shot-283",
+"zh": "换词照片墙",
+"cat": "发布片场景",
+"beats": [
+"list",
+"concept"
+],
+"presenter": false,
+"note": "照片卡落在固定词与变换词之间堆叠，三组连排，十五张铺成一面墙"
+},
+{
+"id": "shot-284",
+"zh": "倒置三问漏斗",
+"cat": "图解步骤证据",
+"beats": [
+"concept",
+"steps"
+],
+"presenter": false,
+"note": "一页纸落到倒置漏斗上，三层逐个打勾，结论从下方弹出"
+},
+{
+"id": "shot-285",
+"zh": "账本合计数",
+"cat": "口播叠加",
+"beats": [
+"list",
+"number"
+],
+"presenter": false,
+"note": "开销一行行堆成大账本，横线合计计数到精确总数"
+},
+{
+"id": "shot-286",
+"zh": "百分百占比条",
+"cat": "图表数据",
+"beats": [
+"chart",
+"takeaway"
+],
+"presenter": false,
+"note": "一根横条从左到右填满，各份额依次计数，末尾落一句结论"
+},
+{
+"id": "shot-287",
+"zh": "对决分屏",
+"cat": "动态文字",
+"beats": [
+"contrast",
+"transition"
+],
+"presenter": false,
+"note": "两块带标签的面板从两侧滑入，爆出漫画风VS，胜者镶上青柠边框"
+},
+{
+"id": "shot-288",
+"zh": "卡通代理快车道",
+"cat": "产品UI",
+"beats": [
+"contrast",
+"process"
+],
+"presenter": false,
+"note": "一群卡通代理堵在慢闸口逐个放行，闸口变成快车道后整群通过排成整齐行"
+},
+{
+"id": "shot-289",
+"zh": "双机转身亮屏",
+"cat": "发布片场景",
+"beats": [
+"product-ui",
+"list"
+],
+"presenter": false,
+"note": "产品名带扫光落定左移，两台手机转身朝镜头，三条特性和更新按钮升起"
+},
+{
+"id": "shot-290",
+"zh": "红笔划头条",
+"cat": "图解步骤证据",
+"beats": [
+"contrast",
+"evidence"
+],
+"presenter": false,
+"note": "倾斜的报纸头版落下，红笔划掉标题，下方浮出更正启事"
+},
+{
+"id": "shot-291",
+"zh": "折线画趋势",
+"cat": "口播叠加",
+"beats": [
+"chart",
+"number"
+],
+"presenter": null,
+"note": "数据线逐点画出，总变化同步计数，虚线趋势最后落定"
+},
+{
+"id": "shot-292",
+"zh": "新旧双柱对比",
+"cat": "图表数据",
+"beats": [
+"contrast",
+"chart"
+],
+"presenter": false,
+"note": "每项指标一对灰色与亮色柱并排，旧法对新法，顶上盖章结论"
+},
+{
+"id": "shot-293",
+"zh": "辉光点击开屏",
+"cat": "产品UI",
+"beats": [
+"product-ui",
+"transition"
+],
+"presenter": false,
+"note": "光标拖光尾点击发光球按钮，标题从中心炸开，网站以3D面旋入逐行搭好"
+},
+{
+"id": "shot-294",
+"zh": "全端同屏环绕",
+"cat": "发布片场景",
+"beats": [
+"product-ui",
+"process"
+],
+"presenter": false,
+"note": "近看笔记本上完成任务，镜头拉远露出手机同屏，终端、群聊、合并请求环绕排布"
+},
+{
+"id": "shot-295",
+"zh": "荧光笔划要点",
+"cat": "图解步骤证据",
+"beats": [
+"evidence",
+"quote"
+],
+"presenter": false,
+"note": "倾斜的新闻卡落下，马克笔划出两处关键事实用于引用"
+},
+{
+"id": "shot-296",
+"zh": "日历改期确认",
+"cat": "口播叠加",
+"beats": [
+"presenter",
+"product-ui"
+],
+"presenter": true,
+"note": "手机发起询问，日程滑到新时段，手机在口播人旁确认"
+},
+{
+"id": "shot-297",
+"zh": "毛玻璃圆环占比卡",
+"cat": "图表数据",
+"beats": [
+"chart",
+"number"
+],
+"presenter": false,
+"note": "店面虚化作底，磨砂卡上圆环填充到一个占比数字。"
+},
+{
+"id": "shot-298",
+"zh": "工具泛滥宫格",
+"cat": "产品UI",
+"beats": [
+"product-ui",
+"contrast"
+],
+"presenter": false,
+"note": "大标题收缩，应用宫格拉远、未读数堆高，色块擦出问题，搜索给出三个矛盾答案。"
+},
+{
+"id": "shot-299",
+"zh": "音画偏移卡尺",
+"cat": "图解步骤证据",
+"beats": [
+"concept",
+"timeline"
+],
+"presenter": false,
+"note": "胶片条与声波错位滑动，卡尺量出延迟，讲清声音滞后。"
+},
+{
+"id": "shot-300",
+"zh": "口播旁聊天应答",
+"cat": "口播叠加",
+"beats": [
+"presenter",
+"process"
+],
+"presenter": true,
+"note": "便笺页与口播小窗夹着一段对话：提问、输入停顿、给出答案。"
+},
+{
+"id": "shot-301",
+"zh": "弯箭头引实证",
+"cat": "图表数据",
+"beats": [
+"contrast",
+"number"
+],
+"presenter": false,
+"note": "含糊说法淡出，弧线箭头画向具体证据，关键数字高亮。"
+},
+{
+"id": "shot-302",
+"zh": "代理审批托盘",
+"cat": "产品UI",
+"beats": [
+"product-ui",
+"process"
+],
+"presenter": false,
+"note": "四个助手卡托盘甩入，一个请求批准，快捷键通过后全部跑完。"
+},
+{
+"id": "shot-303",
+"zh": "文件夹阶梯步骤",
+"cat": "图解步骤证据",
+"beats": [
+"steps",
+"timeline"
+],
+"presenter": false,
+"note": "四张文件夹标签卡沿斜线依次落下，收尾到带播放头的时间线。"
+},
+{
+"id": "shot-304",
+"zh": "通知转步骤日志",
+"cat": "口播叠加",
+"beats": [
+"presenter",
+"steps"
+],
+"presenter": null,
+"note": "手机提醒滑开，动态日志逐条打钩，适合讲幕后自动化。"
+},
+{
+"id": "shot-305",
+"zh": "购物车轨道条",
+"cat": "图表数据",
+"beats": [
+"chart",
+"ranking"
+],
+"presenter": false,
+"note": "购物车图标把圆角轨道填到各自数值，领先一行高亮。"
+},
+{
+"id": "shot-306",
+"zh": "团队权限波浪",
+"cat": "产品UI",
+"beats": [
+"product-ui",
+"process"
+],
+"presenter": false,
+"note": "管理员拨下开关，镜头顺连线追到成员宫格，对勾波浪式授予全员。"
+},
+{
+"id": "shot-307",
+"zh": "杂志专题跨页",
+"cat": "图解步骤证据",
+"beats": [
+"evidence"
+],
+"presenter": false,
+"note": "红色刊头的杂志跨页，专题标题配大图，马克笔划出重点。"
+},
+{
+"id": "shot-308",
+"zh": "口播旁图表横扫",
+"cat": "口播叠加",
+"beats": [
+"presenter",
+"chart"
+],
+"presenter": true,
+"note": "口播占半屏，超大条形图沿柱横向平移，停在标注数值上。"
+},
+{
+"id": "shot-309",
+"zh": "今昔四格对比",
+"cat": "图表数据",
+"beats": [
+"contrast"
+],
+"presenter": false,
+"note": "两组田字图标格新旧并列，旧标签被划掉，新卡片浮起。"
+},
+{
+"id": "shot-310",
+"zh": "芯片爆炸拆层",
+"cat": "产品UI",
+"beats": [
+"product-ui",
+"steps"
+],
+"presenter": false,
+"note": "四层安全芯片逐层标开，光穿过时合拢，落到电路板点亮旁边三颗。"
+},
+{
+"id": "shot-311",
+"zh": "客照引语卡",
+"cat": "图解步骤证据",
+"beats": [
+"quote",
+"evidence"
+],
+"presenter": false,
+"note": "客户照片或片段配一句短评，高亮落到关键那行。"
+},
+{
+"id": "shot-312",
+"zh": "图表口播换位",
+"cat": "口播叠加",
+"beats": [
+"presenter",
+"chart"
+],
+"presenter": true,
+"note": "折线图与讲者分屏，第二条线画出时两边互换位置。"
+},
+{
+"id": "shot-313",
+"zh": "长短条倍数对比",
+"cat": "图表数据",
+"beats": [
+"contrast",
+"number"
+],
+"presenter": false,
+"note": "长条配一条短强调条，大号倍数往上数，比出两种体量。"
+},
+{
+"id": "shot-314",
+"zh": "画笔改配置",
+"cat": "产品UI",
+"beats": [
+"product-ui",
+"process"
+],
+"presenter": false,
+"note": "画作撕开露出配置文件，画笔划掉旧值刷上新值，青蛙吉祥物欢呼构建更快。"
+},
+{
+"id": "shot-315",
+"zh": "手绘日历圈期",
+"cat": "图解步骤证据",
+"beats": [
+"timeline"
+],
+"presenter": false,
+"note": "手绘月历上弹出发布块，上线日期被圈出，适合排内容计划。"
+},
+{
+"id": "shot-316",
+"zh": "口播配手机标注",
+"cat": "口播叠加",
+"beats": [
+"presenter",
+"product-ui"
+],
+"presenter": true,
+"note": "口播占半屏，另一侧大手机里输入便签，两枚功能标签盖印。"
+},
+{
+"id": "shot-317",
+"zh": "基线增减柱状",
+"cat": "图表数据",
+"beats": [
+"chart",
+"number"
+],
+"presenter": false,
+"note": "三根柱对齐百点虚线基线，高出部分发光，不足落在下方。"
+},
+{
+"id": "shot-318",
+"zh": "海报墙入片选购",
+"cat": "产品UI",
+"beats": [
+"product-ui",
+"process"
+],
+"presenter": false,
+"note": "类型列表旁海报列升起，选中部落后推入播放器，给四处物件打标，再回放大成商品卡。"
+},
+{
+"id": "shot-319",
+"zh": "双机帖文取证",
+"cat": "图解步骤证据",
+"beats": [
+"evidence",
+"quote"
+],
+"presenter": false,
+"note": "两部手机作证：视频帖配质疑评论，旁边文字帖关键句被标出。"
+},
+{
+"id": "shot-320",
+"zh": "口播配渐进清单",
+"cat": "口播叠加",
+"beats": [
+"presenter",
+"list"
+],
+"presenter": true,
+"note": "口播占半屏，另半屏短要点逐条出现，一条强调竖条逐条下移。"
+},
+{
+"id": "shot-321",
+"zh": "预测行高亮表",
+"cat": "图表数据",
+"beats": [
+"list",
+"number"
+],
+"presenter": false,
+"note": "年度行依次落入表格，末年点亮，标注框把增幅数上去。"
+},
+{
+"id": "shot-322",
+"zh": "方块小角色",
+"cat": "产品UI",
+"beats": [
+"product-ui",
+"transition"
+],
+"presenter": false,
+"note": "方块角色走过动画预览，眨眼一笑，镜头钻进眼睛落到圆窗里的城市场景。"
+},
+{
+"id": "shot-323",
+"zh": "装裱样张参数板",
+"cat": "图解步骤证据",
+"beats": [
+"evidence",
+"list"
+],
+"presenter": false,
+"note": "样张在画廊卡纸里对焦清晰，随后相机参数板逐项跳入。"
+},
+{
+"id": "shot-324",
+"zh": "口播配回应划线",
+"cat": "口播叠加",
+"beats": [
+"presenter",
+"list"
+],
+"presenter": true,
+"note": "口播占半屏，高亮条在另一侧逐行扫过短回应。"
+},
+{
+"id": "shot-325",
+"zh": "手绘阶梯跑分",
+"cat": "图表数据",
+"beats": [
+"ranking",
+"number"
+],
+"presenter": false,
+"note": "手绘台阶按分数升高，新款落在顶端，适合展示生成能力对比。"
+},
+{
+"id": "shot-326",
+"zh": "灵感卡片归拢",
+"cat": "产品UI",
+"beats": [
+"product-ui",
+"list"
+],
+"presenter": false,
+"note": "闪光的标题抬起，十六张带应用标的照片卡炸开飘散，再收成一摞，结尾句逐词拼出。"
+},
+{
+"id": "shot-327",
+"zh": "三面光路图",
+"cat": "图解步骤证据",
+"beats": [
+"concept",
+"contrast"
+],
+"presenter": false,
+"note": "彩色光线依次画出，演示同一束波在三种表面上的不同走向。"
+},
+{
+"id": "shot-328",
+"zh": "口播配三态清单",
+"cat": "口播叠加",
+"beats": [
+"presenter",
+"list"
+],
+"presenter": true,
+"note": "口播占半屏，高亮条逐条下移三句陈述，各盖上是、可能、否的印章。"
+},
+{
+"id": "shot-329",
+"zh": "斜切四联对比",
+"cat": "图表数据",
+"beats": [
+"contrast",
+"list"
+],
+"presenter": false,
+"note": "同一片段切成四条斜片各带一种风格，选中的那条被描边。"
+},
+{
+"id": "shot-330",
+"zh": "需求转简报审批",
+"cat": "产品UI",
+"beats": [
+"product-ui",
+"process"
+],
+"presenter": false,
+"note": "打字发出活动需求，简报逐项填好，镜头推到批准按钮点下，邀请随即发出。"
+},
+{
+"id": "shot-331",
+"zh": "抽帧胶片条",
+"cat": "图解步骤证据",
+"beats": [
+"timeline",
+"concept"
+],
+"presenter": false,
+"note": "素材播放时播放头抽出静帧排进胶片条，讲清帧与采样。"
+},
+{
+"id": "shot-332",
+"zh": "口播旁玻璃参数板",
+"cat": "口播叠加",
+"beats": [
+"presenter",
+"number"
+],
+"presenter": true,
+"note": "口播旁的玻璃面板把一项关键数值数上去，再加两枚状态小标。"
+},
+{
+"id": "shot-333",
+"zh": "实拍浮层排行卡",
+"cat": "图表数据",
+"beats": [
+"ranking",
+"chart"
+],
+"presenter": false,
+"note": "排行卡浮在实拍画面上，条形增长、数值同步往上数。"
+},
+{
+"id": "shot-334",
+"zh": "一键应答卡组",
+"cat": "产品UI",
+"beats": [
+"product-ui",
+"list"
+],
+"presenter": false,
+"note": "一摞助手卡逐键应答：数字键选项，K 切下一个，空格回车发送。"
+},
+{
+"id": "shot-335",
+"zh": "帖文翻译对照",
+"cat": "图解步骤证据",
+"beats": [
+"quote",
+"evidence"
+],
+"presenter": false,
+"note": "满是术语的帖文配附片，随后一句通俗译文落在下方。"
+},
+{
+"id": "shot-336",
+"zh": "口播旁墙面清单",
+"cat": "口播叠加",
+"beats": [
+"presenter",
+"list"
+],
+"presenter": true,
+"note": "镜头拉远到口播旁的空墙，短清单逐条写出并打钩。"
+},
+{
+"id": "shot-337",
+"zh": "参考成片对播",
+"cat": "图表数据",
+"beats": [
+"contrast",
+"number"
+],
+"presenter": false,
+"note": "参考与成片两竖屏并排播放，匹配分数同步往上数。"
+},
+{
+"id": "shot-338",
+"zh": "白钮跳专注条",
+"cat": "产品UI",
+"beats": [
+"product-ui",
+"number"
+],
+"presenter": false,
+"note": "开关的白钮跳上竖滑条把专注时长数上去，再弹下通知堆逐条划走。"
+},
+{
+"id": "shot-339",
+"zh": "等距地形沙盘",
+"cat": "图解步骤证据",
+"beats": [
+"concept",
+"number"
+],
+"presenter": false,
+"note": "低多边形小岛依次长出海岸、山峰和城市，图钉给各区标上一项数据。"
+},
+{
+"id": "shot-340",
+"zh": "头后大标题",
+"cat": "口播叠加",
+"beats": [
+"presenter",
+"takeaway"
+],
+"presenter": true,
+"note": "大号标题从口播者头后冲出，用来钉住一句短语。"
+},
+{
+"id": "shot-341",
+"zh": "主指标悬浮卡",
+"cat": "图表数据",
+"beats": [
+"number",
+"list"
+],
+"presenter": false,
+"note": "大数字在产品实拍上方滚动上涨，下方三枚规格小标签依次浮现"
+},
+{
+"id": "shot-342",
+"zh": "健康组件四宫格",
+"cat": "产品UI",
+"beats": [
+"product-ui",
+"number"
+],
+"presenter": false,
+"note": "四块健康组件依次亮起并滚动数字，收拢成标题，随后敲入问题弹出答案"
+},
+{
+"id": "shot-343",
+"zh": "火柴人痛点块",
+"cat": "图解步骤证据",
+"beats": [
+"list",
+"concept"
+],
+"presenter": false,
+"note": "火柴人涂鸦抓狂乱动，沉重词块逐个砸进画面，用来罗列痛点"
+},
+{
+"id": "shot-344",
+"zh": "十亿播放口播",
+"cat": "口播叠加",
+"beats": [
+"presenter",
+"number"
+],
+"presenter": true,
+"note": "口播人满屏站天台，字词在身边堆叠，城市照片扇开，末尾场景抬走，计数冲上十亿"
+},
+{
+"id": "shot-345",
+"zh": "测试曲线指标卡",
+"cat": "图表数据",
+"beats": [
+"number",
+"chart"
+],
+"presenter": false,
+"note": "两张指标卡数字滚动，测试曲线边画边在越过阈值处打点标注"
+},
+{
+"id": "shot-346",
+"zh": "细字宣言硬切",
+"cat": "产品UI",
+"beats": [
+"product-ui",
+"list"
+],
+"presenter": false,
+"note": "细体字句逐句硬切、整行向左漂移，产品卡逐字点亮后滑开，露出所支持的模型"
+},
+{
+"id": "shot-347",
+"zh": "错落评论证据",
+"cat": "图解步骤证据",
+"beats": [
+"evidence",
+"list"
+],
+"presenter": false,
+"note": "一条条短评论错落叠入成堆，每条里同一句抱怨被逐一划上下划线"
+},
+{
+"id": "shot-348",
+"zh": "头像爱好环绕",
+"cat": "口播叠加",
+"beats": [
+"presenter",
+"list"
+],
+"presenter": true,
+"note": "两行字贴在发光人像旁，人像缩成头像，喜好物件迸出绕头像旋转，再整齐排上资料架"
+},
+{
+"id": "shot-349",
+"zh": "双机位倒计时",
+"cat": "图表数据",
+"beats": [
+"number",
+"contrast"
+],
+"presenter": null,
+"note": "同一段素材的广角与长焦画面并排，中间大号倒计时跳动，适合发布与截止日"
+},
+{
+"id": "shot-350",
+"zh": "云朵省钱伙伴",
+"cat": "产品UI",
+"beats": [
+"product-ui",
+"chart"
+],
+"presenter": false,
+"note": "省钱应用里云朵伙伴挥手，镜头推近，等级卡填满；硬币沿光轨旋转，图标与名称落定"
+},
+{
+"id": "shot-351",
+"zh": "风险菜单注入",
+"cat": "图解步骤证据",
+"beats": [
+"concept",
+"process"
+],
+"presenter": false,
+"note": "风险菜单选中一项威胁，红色注入行射向助手对话框，适合安全讲解"
+},
+{
+"id": "shot-352",
+"zh": "哪条帖子成交",
+"cat": "口播叠加",
+"beats": [
+"presenter",
+"ranking"
+],
+"presenter": true,
+"note": "光标变输入符敲出问题，高亮胶囊条打出答案，两条帖子落为候选，胜出者被圈出线索占比"
+},
+{
+"id": "shot-353",
+"zh": "能力对垒矩阵",
+"cat": "图表数据",
+"beats": [
+"contrast",
+"list"
+],
+"presenter": false,
+"note": "两款产品在同一组功能格上对打，勾与叉成对翻出，逐项比高低"
+},
+{
+"id": "shot-354",
+"zh": "手机一键批准",
+"cat": "产品UI",
+"beats": [
+"product-ui",
+"process"
+],
+"presenter": false,
+"note": "桌面端任务停在等待批准，手机通知弹出批准单，点一下运行，任务和后续队列全部跑完"
+},
+{
+"id": "shot-355",
+"zh": "侧栏索引规则卡",
+"cat": "图解步骤证据",
+"beats": [
+"list",
+"steps"
+],
+"presenter": false,
+"note": "规则板旁立一条章节索引，每张规则卡落位、占位符吸附进来，对应章节同步点亮"
+},
+{
+"id": "shot-356",
+"zh": "前后对比滑块",
+"cat": "图表数据",
+"beats": [
+"contrast",
+"transition"
+],
+"presenter": false,
+"note": "滑块手柄从一帧画面上横扫而过，停在中点，左右并显修改前后"
+},
+{
+"id": "shot-357",
+"zh": "滑页订房演示",
+"cat": "产品UI",
+"beats": [
+"product-ui",
+"process"
+],
+"presenter": false,
+"note": "一排应用页落下左滑，逐页砸到主页上收成手机，点一下完成预订，手机停在成果标题旁"
+},
+{
+"id": "shot-358",
+"zh": "角色标签拱环",
+"cat": "图解步骤证据",
+"beats": [
+"concept",
+"list"
+],
+"presenter": false,
+"note": "多枚角色标签沿拱形落在用笔记本的人周围，讲一人身兼数职"
+},
+{
+"id": "shot-359",
+"zh": "模式切换方案单",
+"cat": "图表数据",
+"beats": [
+"number",
+"chart"
+],
+"presenter": false,
+"note": "模式选择器滑到专家档，更优方案落进表格，省下的金额一路滚动上涨"
+},
+{
+"id": "shot-360",
+"zh": "钱包余额分享卡",
+"cat": "产品UI",
+"beats": [
+"product-ui",
+"number"
+],
+"presenter": false,
+"note": "手机钱包升起余额滚动，同一持仓甩入网页端，镜头推进收益格，快门闪出分享卡"
+},
+{
+"id": "shot-361",
+"zh": "清单样品舞台",
+"cat": "图解步骤证据",
+"beats": [
+"list",
+"evidence"
+],
+"presenter": false,
+"note": "升级项编号清单立在带框舞台旁，舞台播放样片，其中一项被点亮"
+},
+{
+"id": "shot-362",
+"zh": "百分比惊呆小人",
+"cat": "图表数据",
+"beats": [
+"number",
+"chart"
+],
+"presenter": false,
+"note": "巨大百分比滚动上涨，条形仪表随之填满，旁边小人一脸困惑，适合反差数据"
+},
+{
+"id": "shot-363",
+"zh": "四栏工作区巡览",
+"cat": "产品UI",
+"beats": [
+"product-ui",
+"process"
+],
+"presenter": false,
+"note": "四枚大胶囊缩进四栏工作区表头，镜头逐栏巡览、内容弹出，最后拉回到标题之下"
+},
+{
+"id": "shot-364",
+"zh": "路线图连手机",
+"cat": "图解步骤证据",
+"beats": [
+"timeline",
+"steps"
+],
+"presenter": false,
+"note": "进度线沿三步依次填满，旁边手机弹出连接请求，被点一下接通"
+},
+{
+"id": "shot-365",
+"zh": "长提示对一句话",
+"cat": "图表数据",
+"beats": [
+"contrast",
+"number"
+],
+"presenter": false,
+"note": "长提示词不停滚动、字数持续攀升，随后一行字敲出就完成同样的活"
+},
+{
+"id": "shot-366",
+"zh": "云海提示词条",
+"cat": "产品UI",
+"beats": [
+"product-ui",
+"process"
+],
+"presenter": false,
+"note": "云海之上的玻璃提示条自行敲入请求，特写追着光标，发送键飞回，三张海报升起"
+},
+{
+"id": "shot-367",
+"zh": "三机位俯拍图",
+"cat": "图解步骤证据",
+"beats": [
+"concept",
+"process"
+],
+"presenter": false,
+"note": "舞台周围三台机位的俯视平面图，当前机位的画面弹出成一台监视器"
+},
+{
+"id": "shot-368",
+"zh": "三滑杆找平衡",
+"cat": "图表数据",
+"beats": [
+"contrast",
+"concept"
+],
+"presenter": false,
+"note": "三根滑杆在两个极端间来回摆动，最终停在中间的甜点上，用来讲清取舍"
+},
+{
+"id": "shot-369",
+"zh": "四句支付快切",
+"cat": "产品UI",
+"beats": [
+"product-ui",
+"transition"
+],
+"presenter": false,
+"note": "快句从支付话题切到支付方式，币种旋转、各地规则闪现，最后落在全包的那款产品"
+},
+{
+"id": "shot-370",
+"zh": "指令口令对照表",
+"cat": "图解步骤证据",
+"beats": [
+"list",
+"concept"
+],
+"presenter": false,
+"note": "三栏表格列出指令、作用和触发口令，一束聚光灯落在其中一行"
+},
+{
+"id": "shot-371",
+"zh": "国旗条形榜",
+"cat": "图表数据",
+"beats": [
+"ranking",
+"chart"
+],
+"presenter": false,
+"note": "带国旗的横条逐行填满各国份额、数字同步滚动，榜首一行被单独点出"
+},
+{
+"id": "shot-372",
+"zh": "手机应用枢纽",
+"cat": "产品UI",
+"beats": [
+"product-ui",
+"number"
+],
+"presenter": false,
+"note": "手机翻到正面、营收数字滚动，随后退回画面中心，六枚工具图标逐个连线接上"
+},
+{
+"id": "shot-373",
+"zh": "信源扇开贴大数",
+"cat": "图解步骤证据",
+"beats": [
+"evidence",
+"number"
+],
+"presenter": false,
+"note": "三张信源卡从一叠里扇形展开，一张大号数据贴纸啪地盖在最上面"
+},
+{
+"id": "shot-374",
+"zh": "分组因素条形图",
+"cat": "图表数据",
+"beats": [
+"chart",
+"ranking"
+],
+"presenter": false,
+"note": "每个因素三组横条并排长出，最后领先的那个因素保持高亮"
+},
+{
+"id": "shot-375",
+"zh": "竞品广告复刻",
+"cat": "产品UI",
+"beats": [
+"ranking",
+"product-ui"
+],
+"presenter": false,
+"note": "智能体扫过竞品广告，挑出最好的两条，讲清赢在哪，再改写成两条新广告"
+},
+{
+"id": "shot-376",
+"zh": "清单手机同步",
+"cat": "图解步骤证据",
+"beats": [
+"steps",
+"product-ui"
+],
+"presenter": false,
+"note": "清单上的步骤逐项打勾，旁边的手机同步把成品帖子搭出来"
+},
+{
+"id": "shot-377",
+"zh": "双像素网格对比",
+"cat": "图表数据",
+"beats": [
+"contrast",
+"number"
+],
+"presenter": false,
+"note": "同一个形状分别扫到细、粗两张像素网格上，中间数出密度差距"
+},
+{
+"id": "shot-378",
+"zh": "大词缩成问句",
+"cat": "产品UI",
+"beats": [
+"concept",
+"list"
+],
+"presenter": false,
+"note": "手绘下划线的巨大单词缩成问句开头并自动书写，关键词点亮，答案旁弹出五枚像素图标"
+},
+{
+"id": "shot-379",
+"zh": "日志变三栏简报",
+"cat": "图解步骤证据",
+"beats": [
+"steps",
+"list"
+],
+"presenter": false,
+"note": "杂乱的原始日志变暗，一张手绘三栏简报卡落位，分列已完成、待办和紧急"
+},
+{
+"id": "shot-380",
+"zh": "页面审计双屏",
+"cat": "图表数据",
+"beats": [
+"contrast",
+"steps"
+],
+"presenter": false,
+"note": "左边网页、右边简短审计清单，逐项打勾核对"
+},
+{
+"id": "shot-381",
+"zh": "限价下单演示",
+"cat": "产品UI",
+"beats": [
+"product-ui",
+"number"
+],
+"presenter": false,
+"note": "订单票里敲入限价，滑杆调数量、总额同步上涨，最后下单并弹出确认"
+},
+{
+"id": "shot-382",
+"zh": "扫描线逐行锁定",
+"cat": "图解步骤证据",
+"beats": [
+"steps",
+"process"
+],
+"presenter": false,
+"note": "一道光束在条纹网格上逐行扫过，最后锁定其中一行，适合讲分步流程"
+},
+{
+"id": "shot-383",
+"zh": "斜置三栏表",
+"cat": "图表数据",
+"beats": [
+"contrast",
+"chart"
+],
+"presenter": false,
+"note": "三栏表格以3D斜角甩入，高亮带落到某一行"
+},
+{
+"id": "shot-384",
+"zh": "七智能体接力",
+"cat": "产品UI",
+"beats": [
+"process",
+"product-ui"
+],
+"presenter": false,
+"note": "七个工作区依次翻入，各得状态标签并在侧栏打勾"
+},
+{
+"id": "shot-385",
+"zh": "斜置配对便当格",
+"cat": "图解步骤证据",
+"beats": [
+"contrast",
+"concept"
+],
+"presenter": false,
+"note": "倾斜3D便当格里两张品牌卡并排，两侧列出对手"
+},
+{
+"id": "shot-386",
+"zh": "双曲线对决",
+"cat": "图表数据",
+"beats": [
+"chart",
+"contrast"
+],
+"presenter": false,
+"note": "左右两块测试面板同时画曲线并计数，胜者亮起"
+},
+{
+"id": "shot-387",
+"zh": "帖子舆情扫描",
+"cat": "产品UI",
+"beats": [
+"list",
+"ranking",
+"product-ui"
+],
+"presenter": false,
+"note": "智能体逐条读取帖子并打标签，给出三大主题和下一步"
+},
+{
+"id": "shot-388",
+"zh": "四层栈矩阵",
+"cat": "图解步骤证据",
+"beats": [
+"concept",
+"chart"
+],
+"presenter": false,
+"note": "分层与厂商的网格条显示覆盖度，全覆盖的厂商亮起"
+},
+{
+"id": "shot-389",
+"zh": "搜索栏三连数",
+"cat": "图表数据",
+"beats": [
+"number",
+"chart"
+],
+"presenter": false,
+"note": "搜索栏里敲入网址，下方三个大数字依次跳起"
+},
+{
+"id": "shot-390",
+"zh": "规划交付增长",
+"cat": "产品UI",
+"beats": [
+"process",
+"product-ui",
+"chart"
+],
+"presenter": false,
+"note": "巨型字词拉开，任务板打勾、通知堆叠、增长曲线爬升"
+},
+{
+"id": "shot-391",
+"zh": "搜索结果叠卡堆",
+"cat": "图解步骤证据",
+"beats": [
+"ranking",
+"evidence"
+],
+"presenter": false,
+"note": "搜索结果依次落成3D叠卡，首条结果居前"
+},
+{
+"id": "shot-392",
+"zh": "双机位裁切对决",
+"cat": "图表数据",
+"beats": [
+"contrast",
+"evidence"
+],
+"presenter": false,
+"note": "同一镜头两个机位并排，同时推近到紧凑裁切比细节"
+},
+{
+"id": "shot-393",
+"zh": "简报到预告片",
+"cat": "产品UI",
+"beats": [
+"process",
+"product-ui"
+],
+"presenter": false,
+"note": "输入简报发给智能体，它挑片并铺到时间线上"
+},
+{
+"id": "shot-394",
+"zh": "斜层资金闭环",
+"cat": "图解步骤证据",
+"beats": [
+"concept",
+"process"
+],
+"presenter": false,
+"note": "公司卡排在倾斜层轨上，双色弧线画出闭环资金流"
+},
+{
+"id": "shot-395",
+"zh": "斜缝双视图",
+"cat": "图表数据",
+"beats": [
+"contrast",
+"evidence"
+],
+"presenter": false,
+"note": "两扇素材窗沿一条斜缝展开，各带标签对比角度"
+},
+{
+"id": "shot-396",
+"zh": "欢迎卡变形记",
+"cat": "产品UI",
+"beats": [
+"product-ui",
+"process"
+],
+"presenter": false,
+"note": "对勾徽章展开成个人问候卡，镜头推入并开启工具"
+},
+{
+"id": "shot-397",
+"zh": "文档切块映射图",
+"cat": "图解步骤证据",
+"beats": [
+"steps",
+"evidence"
+],
+"presenter": false,
+"note": "文档段落逐段点亮，连到右侧编号的切块标签"
+},
+{
+"id": "shot-398",
+"zh": "先发优势积木格",
+"cat": "图表数据",
+"beats": [
+"contrast",
+"number",
+"chart"
+],
+"presenter": false,
+"note": "两列在同一网格堆周块，迟到者的空周被框出计数"
+},
+{
+"id": "shot-399",
+"zh": "随处起手",
+"cat": "产品UI",
+"beats": [
+"concept",
+"product-ui"
+],
+"presenter": false,
+"note": "镜头掠过终端、群聊和浏览器，三处任务汇到同一智能体"
+},
+{
+"id": "shot-400",
+"zh": "暗页聚光框",
+"cat": "图解步骤证据",
+"beats": [
+"evidence",
+"quote"
+],
+"presenter": false,
+"note": "文档上下压暗，一个方框段落浮起并高亮关键行"
+},
+{
+"id": "shot-401",
+"zh": "乘法算到回报",
+"cat": "图表数据",
+"beats": [
+"number",
+"chart",
+"takeaway"
+],
+"presenter": false,
+"note": "快速乘法算出总数，成本与价值条合成回报倍数"
+},
+{
+"id": "shot-402",
+"zh": "热力扫描",
+"cat": "产品UI",
+"beats": [
+"product-ui",
+"evidence",
+"number"
+],
+"presenter": false,
+"note": "城市天际线变热力图，读数钉在楼上，逐段清回实拍后推近"
+},
+{
+"id": "shot-403",
+"zh": "规格牌照片垫",
+"cat": "图解步骤证据",
+"beats": [
+"evidence",
+"quote"
+],
+"presenter": false,
+"note": "样片置于印相垫上对焦，斜切规格名牌压上"
+},
+{
+"id": "shot-404",
+"zh": "容量重置",
+"cat": "图表数据",
+"beats": [
+"chart",
+"contrast"
+],
+"presenter": false,
+"note": "两条轨道共用刻度，满的那条压成块，另一条露出余量"
+},
+{
+"id": "shot-405",
+"zh": "来源芯片入框",
+"cat": "产品UI",
+"beats": [
+"product-ui",
+"steps"
+],
+"presenter": false,
+"note": "光标选三个来源，飞成提示框里的芯片，敲字发送"
+},
+{
+"id": "shot-406",
+"zh": "章节画廊板",
+"cat": "图解步骤证据",
+"beats": [
+"chapter",
+"ranking"
+],
+"presenter": false,
+"note": "大章节号压在素材卡画廊上，其中一张被挑出"
+},
+{
+"id": "shot-407",
+"zh": "批注三栏走查",
+"cat": "图表数据",
+"beats": [
+"contrast",
+"list",
+"ranking"
+],
+"presenter": false,
+"note": "焦点扫过三张竖图栏，批注逐条叠上，选中项被圈出"
+},
+{
+"id": "shot-408",
+"zh": "标本检视器",
+"cat": "产品UI",
+"beats": [
+"product-ui",
+"steps"
+],
+"presenter": false,
+"note": "细线展开标本页，标题闪入，检查器逐模式放大扫描"
+},
+{
+"id": "shot-409",
+"zh": "斜面年度里程碑",
+"cat": "图解步骤证据",
+"beats": [
+"number",
+"timeline"
+],
+"presenter": false,
+"note": "陡斜的3D板面数字跳到里程碑年份，月份块落下"
+},
+{
+"id": "shot-410",
+"zh": "双机分工连线",
+"cat": "图表数据",
+"beats": [
+"contrast",
+"concept"
+],
+"presenter": false,
+"note": "两台设备各领角色，虚线连出共享项，用于分工说明"
+},
+{
+"id": "shot-411",
+"zh": "代理模式切换",
+"cat": "产品UI",
+"beats": [
+"product-ui",
+"transition"
+],
+"presenter": false,
+"note": "产品窗升起盖过预告，镜头推入模式开关滑到代理，名字滚出"
+},
+{
+"id": "shot-412",
+"zh": "竖屏短片展示台",
+"cat": "图解步骤证据",
+"beats": [
+"evidence",
+"number"
+],
+"presenter": false,
+"note": "竖屏片段在粉彩几何台上播放，旁边播放量数字攀升"
+},
+{
+"id": "shot-413",
+"zh": "长短对比收拢",
+"cat": "图表数据",
+"beats": [
+"contrast",
+"chart"
+],
+"presenter": false,
+"note": "两条长片缩到一侧，一条短片落在旁边，讲长与短"
+},
+{
+"id": "shot-414",
+"zh": "字体样张",
+"cat": "产品UI",
+"beats": [
+"product-ui",
+"concept"
+],
+"presenter": false,
+"note": "品牌规范页上样张文字逐字打出，滑块切换字重后推近收句"
+},
+{
+"id": "shot-415",
+"zh": "状态标签扫描表",
+"cat": "图解步骤证据",
+"beats": [
+"evidence",
+"list"
+],
+"presenter": false,
+"note": "扫描线自上而下扫过键值表，每行落一枚彩色状态标签"
+},
+{
+"id": "shot-416",
+"zh": "功能矩阵揭幕",
+"cat": "图表数据",
+"beats": [
+"contrast",
+"chart",
+"list"
+],
+"presenter": false,
+"note": "两选项并排，每行报一个维度，双方数值落在同一行"
+},
+{
+"id": "shot-417",
+"zh": "网址到方案",
+"cat": "产品UI",
+"beats": [
+"product-ui",
+"steps",
+"number"
+],
+"presenter": false,
+"note": "输入栏敲入网址，按下分析，三张结果卡计数后表头报完成"
+},
+{
+"id": "shot-418",
+"zh": "章节节点画布",
+"cat": "图解步骤证据",
+"beats": [
+"chapter",
+"steps",
+"timeline"
+],
+"presenter": false,
+"note": "章节号与进度条压在步骤节点画布上，连线画到当前步"
+},
+{
+"id": "shot-419",
+"zh": "分组指标柱",
+"cat": "图表数据",
+"beats": [
+"chart",
+"contrast",
+"number"
+],
+"presenter": false,
+"note": "前后柱逐项填满，各自刻度，末尾落一枚变化标签"
+},
+{
+"id": "shot-420",
+"zh": "扫码支付",
+"cat": "产品UI",
+"beats": [
+"product-ui",
+"process"
+],
+"presenter": false,
+"note": "大号价格滚入落进支付卡，码生成被扫，折成已付对勾"
+},
+{
+"id": "shot-421",
+"zh": "反色清单格",
+"cat": "图解步骤证据",
+"beats": [
+"steps",
+"list"
+],
+"presenter": false,
+"note": "任务格里每完成一项，格子翻成反色并落勾"
+},
+{
+"id": "shot-422",
+"zh": "最新份额优先柱",
+"cat": "图表数据",
+"beats": [
+"chart",
+"timeline",
+"number"
+],
+"presenter": false,
+"note": "百分比堆叠柱先填最新周期并计数，再补历史"
+},
+{
+"id": "shot-423",
+"zh": "语音指令",
+"cat": "产品UI",
+"beats": [
+"product-ui",
+"process"
+],
+"presenter": false,
+"note": "语音条逐字出现请求，光弧飞到代理面板对应行，转圈变对勾"
+},
+{
+"id": "shot-424",
+"zh": "等轴键帽跳格",
+"cat": "图解步骤证据",
+"beats": [
+"concept",
+"steps"
+],
+"presenter": false,
+"note": "九枚等轴键帽落入网格，小方块角色跳过去点亮当前项"
+},
+{
+"id": "shot-425",
+"zh": "以一敌多",
+"cat": "图表数据",
+"beats": [
+"contrast",
+"concept"
+],
+"presenter": false,
+"note": "单个大块缩入位，旁边排满小格，凸显少而精。"
+},
+{
+"id": "shot-426",
+"zh": "自动接管开关",
+"cat": "产品UI",
+"beats": [
+"product-ui",
+"concept"
+],
+"presenter": false,
+"note": "字句逐词落下，玻璃拨杆切到自动，光球散成任务。"
+},
+{
+"id": "shot-427",
+"zh": "雷达锁定代码流",
+"cat": "图解步骤证据",
+"beats": [
+"concept",
+"evidence"
+],
+"presenter": false,
+"note": "雷达扫过流动的代码块，锁定其中一个目标。"
+},
+{
+"id": "shot-428",
+"zh": "双结果框选",
+"cat": "图表数据",
+"beats": [
+"contrast",
+"list"
+],
+"presenter": false,
+"note": "同一需求下两份结果并列，取景框圈中更优者。"
+},
+{
+"id": "shot-429",
+"zh": "手机侧勾选清单",
+"cat": "图解步骤证据",
+"beats": [
+"steps",
+"evidence"
+],
+"presenter": false,
+"note": "手机画面旁的清单逐项打勾，节奏对齐演示。"
+},
+{
+"id": "shot-430",
+"zh": "象限聚焦",
+"cat": "图表数据",
+"beats": [
+"chart",
+"contrast"
+],
+"presenter": false,
+"note": "散点落上两轴图，某一象限亮起，其余变暗。"
+},
+{
+"id": "shot-431",
+"zh": "章节推入卡组",
+"cat": "图解步骤证据",
+"beats": [
+"chapter",
+"list"
+],
+"presenter": false,
+"note": "巨型章节号与标题切到三张图卡，镜头推向其中一张。"
+},
+{
+"id": "shot-432",
+"zh": "一搜三屏",
+"cat": "图表数据",
+"beats": [
+"contrast",
+"list"
+],
+"presenter": false,
+"note": "一条搜索词扇形展开成三块结果屏，比较答案分布。"
+},
+{
+"id": "shot-433",
+"zh": "对话气泡堆叠",
+"cat": "图解步骤证据",
+"beats": [
+"list",
+"quote"
+],
+"presenter": false,
+"note": "圆头像旁气泡逐条堆叠，下方留回复输入框。"
+},
+{
+"id": "shot-434",
+"zh": "双档滑条比价",
+"cat": "图表数据",
+"beats": [
+"contrast",
+"number"
+],
+"presenter": false,
+"note": "两档价格沿滑条滑入位，旁边列出各自包含项。"
+},
+{
+"id": "shot-435",
+"zh": "多源上下文撞车",
+"cat": "图解步骤证据",
+"beats": [
+"concept",
+"evidence"
+],
+"presenter": false,
+"note": "三张来源卡汇入一张共享表，重叠处弹出警告。"
+},
+{
+"id": "shot-436",
+"zh": "倍率括号条",
+"cat": "图表数据",
+"beats": [
+"chart",
+"number"
+],
+"presenter": false,
+"note": "两根条同一标尺生长，括号把差距折成一个大倍数。"
+},
+{
+"id": "shot-437",
+"zh": "中心四角标签",
+"cat": "图解步骤证据",
+"beats": [
+"concept",
+"list"
+],
+"presenter": false,
+"note": "中央一句话，四个支撑标签炸开飞向四角。"
+},
+{
+"id": "shot-438",
+"zh": "审计甜甜圈",
+"cat": "图表数据",
+"beats": [
+"chart",
+"evidence"
+],
+"presenter": false,
+"note": "记录逐条填满，甜甜圈数出通过占比，结论签落下。"
+},
+{
+"id": "shot-439",
+"zh": "费用合并区间",
+"cat": "图解步骤证据",
+"beats": [
+"number",
+"list"
+],
+"presenter": false,
+"note": "两张费用卡相加，低高两项合计滚成一个大区间。"
+},
+{
+"id": "shot-440",
+"zh": "双列高亮扫读",
+"cat": "图表数据",
+"beats": [
+"contrast",
+"list"
+],
+"presenter": false,
+"note": "两列素材清单并排，高亮带先扫左列再扫右列。"
+},
+{
+"id": "shot-441",
+"zh": "散页归档格",
+"cat": "图解步骤证据",
+"beats": [
+"process",
+"evidence"
+],
+"presenter": false,
+"note": "散页逐张落进带标签的文件夹格，装满即打勾。"
+},
+{
+"id": "shot-442",
+"zh": "逐柱攀升",
+"cat": "图表数据",
+"beats": [
+"chart",
+"number"
+],
+"presenter": false,
+"note": "柱子逐根升起并计数，峰值保持高亮。"
+},
+{
+"id": "shot-443",
+"zh": "放大镜分卡",
+"cat": "图解步骤证据",
+"beats": [
+"contrast",
+"concept"
+],
+"presenter": false,
+"note": "放大镜扫过两张卡，卡片分开，中间升起结论卡。"
+},
+{
+"id": "shot-444",
+"zh": "双漏斗流失道",
+"cat": "图表数据",
+"beats": [
+"chart",
+"contrast"
+],
+"presenter": false,
+"note": "两个漏斗同标尺逐级收窄，小旗标出流失最大处。"
+},
+{
+"id": "shot-445",
+"zh": "三问扩散人群",
+"cat": "图解步骤证据",
+"beats": [
+"list",
+"concept"
+],
+"presenter": false,
+"note": "三个问题在高亮人物旁搭起，波浪铺满整个人群。"
+},
+{
+"id": "shot-446",
+"zh": "双趋势镜头游",
+"cat": "图表数据",
+"beats": [
+"chart",
+"contrast"
+],
+"presenter": false,
+"note": "镜头先后探访两张趋势卡，拉回让前后并排。"
+},
+{
+"id": "shot-447",
+"zh": "主张证据矩阵",
+"cat": "图解步骤证据",
+"beats": [
+"evidence",
+"list"
+],
+"presenter": false,
+"note": "表格线框推入，主张与证据逐行成对填满。"
+},
+{
+"id": "shot-448",
+"zh": "文案优劣框选",
+"cat": "图表数据",
+"beats": [
+"contrast",
+"quote"
+],
+"presenter": false,
+"note": "两行文案上下出现，更强的一行被框选并打勾。"
+},
+{
+"id": "shot-449",
+"zh": "两侧比率翻转",
+"cat": "图解步骤证据",
+"beats": [
+"number",
+"chart"
+],
+"presenter": false,
+"note": "人数与用量之间的比率滚动计数，越过目标即变色。"
+},
+{
+"id": "shot-450",
+"zh": "主数字滚动",
+"cat": "图表数据",
+"beats": [
+"number",
+"takeaway"
+],
+"presenter": false,
+"note": "一个大数字滚到位停住，配短标签和事实小签。"
+},
+{
+"id": "shot-451",
+"zh": "路线图推近",
+"cat": "图解步骤证据",
+"beats": [
+"steps",
+"timeline"
+],
+"presenter": false,
+"note": "三层路线图搭好，镜头推入第一层并高亮本周步骤。"
+},
+{
+"id": "shot-452",
+"zh": "图标分布扫掠",
+"cat": "图表数据",
+"beats": [
+"chart",
+"list"
+],
+"presenter": false,
+"note": "各行图标逐排铺满，镜头下扫后拉回看全分布。"
+},
+{
+"id": "shot-453",
+"zh": "编号胶囊清单",
+"cat": "图解步骤证据",
+"beats": [
+"list",
+"steps"
+],
+"presenter": false,
+"note": "短标题下，带编号的胶囊条逐条填入。"
+},
+{
+"id": "shot-454",
+"zh": "雷达弱点揭示",
+"cat": "图表数据",
+"beats": [
+"chart",
+"ranking"
+],
+"presenter": false,
+"note": "雷达图从中心长出，各角分数弹出，最弱轴被点出。"
+},
+{
+"id": "shot-455",
+"zh": "三卡状态徽章",
+"cat": "图解步骤证据",
+"beats": [
+"list",
+"takeaway"
+],
+"presenter": false,
+"note": "三张卡逐个贴上状态徽章和一行备注，结尾一句收束。"
+},
+{
+"id": "shot-456",
+"zh": "越线冲量条",
+"cat": "图表数据",
+"beats": [
+"chart",
+"number"
+],
+"presenter": false,
+"note": "进度条涨到目标线后继续冲过去，显示超额完成。"
+},
+{
+"id": "shot-457",
+"zh": "步骤卡转章节",
+"cat": "图解步骤证据",
+"beats": [
+"steps",
+"chapter"
+],
+"presenter": false,
+"note": "高亮扫过相连的步骤卡，卡片推开让位给大章节标题。"
+},
+{
+"id": "shot-458",
+"zh": "钢笔工具画标",
+"cat": "图表数据",
+"beats": [
+"product-ui",
+"process"
+],
+"presenter": false,
+"note": "画布上钢笔落四锚点，拉出镜形再旋转成花环，拉远成标志。"
+},
+{
+"id": "shot-459",
+"zh": "斜叠文档轮换",
+"cat": "图解步骤证据",
+"beats": [
+"list",
+"evidence"
+],
+"presenter": false,
+"note": "倾斜纸叠最前一张不断被新文档替换。"
+},
+{
+"id": "shot-460",
+"zh": "作品集环特写",
+"cat": "图表数据",
+"beats": [
+"product-ui",
+"list"
+],
+"presenter": false,
+"note": "发光圆环特写拉远到手持设备，翻到背面，旁列三项特性。"
+},
+{
+"id": "shot-461",
+"zh": "三层视差素材场",
+"cat": "图解步骤证据",
+"beats": [
+"evidence",
+"takeaway"
+],
+"presenter": false,
+"note": "素材片在三个景深漂浮，镜头落定后浮出一句结论。"
+},
+{
+"id": "shot-462",
+"zh": "圆角拖拽演示",
+"cat": "图表数据",
+"beats": [
+"product-ui",
+"number"
+],
+"presenter": false,
+"note": "拖动手柄把卡片圆角拉圆，读数跳到40，再落入九宫格。"
+},
+{
+"id": "shot-463",
+"zh": "人物档案版面",
+"cat": "图解步骤证据",
+"beats": [
+"evidence",
+"list"
+],
+"presenter": false,
+"note": "人像照与两张情景照旁列姓名、三条备注和一道下划线。"
+},
+{
+"id": "shot-464",
+"zh": "工作台智能体",
+"cat": "图表数据",
+"beats": [
+"product-ui",
+"process"
+],
+"presenter": false,
+"note": "光标点中字标缩进应用，提示词自动输入，三个大词闪现，计划上爬。"
+},
+{
+"id": "shot-465",
+"zh": "分块相加等式",
+"cat": "图解步骤证据",
+"beats": [
+"process",
+"number"
+],
+"presenter": false,
+"note": "素材块用加号相连合成一个高亮结果，数值随后计入。"
+},
+{
+"id": "shot-466",
+"zh": "色板弹出",
+"cat": "图表数据",
+"beats": [
+"chart",
+"list"
+],
+"presenter": false,
+"note": "一个点甩入炸成色卡，九宫色板铺满波动，落定带导出按钮。"
+},
+{
+"id": "shot-467",
+"zh": "步骤引线标注",
+"cat": "图解步骤证据",
+"beats": [
+"steps"
+],
+"presenter": false,
+"note": "三个步骤排在同一块底板上，弧形引线依次牵出简短注解。"
+},
+{
+"id": "shot-468",
+"zh": "三人协同编辑",
+"cat": "图表数据",
+"beats": [
+"chart",
+"process"
+],
+"presenter": false,
+"note": "大标题落下，三个具名光标汇入，共同改动报表卡片与图表配色。"
+},
+{
+"id": "shot-469",
+"zh": "逐枝分叉展开",
+"cat": "图解步骤证据",
+"beats": [
+"process"
+],
+"presenter": false,
+"note": "一个根节点分出多条枝线，逐条绘制并依次落位。"
+},
+{
+"id": "shot-470",
+"zh": "销售总额翻数",
+"cat": "图表数据",
+"beats": [
+"number",
+"chart"
+],
+"presenter": false,
+"note": "钩子句弹起并高亮关键词，光爆亮出标志，看板搭起后镜头推进总额翻滚。"
+},
+{
+"id": "shot-471",
+"zh": "容量对比标注",
+"cat": "图解步骤证据",
+"beats": [
+"list",
+"contrast"
+],
+"presenter": false,
+"note": "一张清单同时填入大小两个仓库，标注指出大仓多留的内容。"
+},
+{
+"id": "shot-472",
+"zh": "风格样片翻页",
+"cat": "图表数据",
+"beats": [
+"list",
+"product-ui"
+],
+"presenter": false,
+"note": "标题让位，画框连翻五种照片风格，参考图拖入提示词后出图并列展示。"
+},
+{
+"id": "shot-473",
+"zh": "多源汇聚证据",
+"cat": "图解步骤证据",
+"beats": [
+"concept",
+"evidence"
+],
+"presenter": false,
+"note": "多个来源向同一结论汇聚，图表退让，带实拍素材的证据卡登场。"
+},
+{
+"id": "shot-474",
+"zh": "营收看板展开",
+"cat": "图表数据",
+"beats": [
+"number",
+"chart"
+],
+"presenter": false,
+"note": "词句聚焦收成应用图标，营收看板推近，计数翻滚并滚到高收益内容。"
+},
+{
+"id": "shot-475",
+"zh": "环形状态流转",
+"cat": "图解步骤证据",
+"beats": [
+"process",
+"steps"
+],
+"presenter": false,
+"note": "活动沿环形轨道绕行两圈，旁边的圆形日志逐格点亮步骤。"
+},
+{
+"id": "shot-476",
+"zh": "支付看板登场",
+"cat": "图表数据",
+"beats": [
+"product-ui",
+"chart"
+],
+"presenter": false,
+"note": "字标沿发光轨道升起，落开后露出看板，两侧是请求卡与收据卡。"
+},
+{
+"id": "shot-477",
+"zh": "拆解逐项扫描",
+"cat": "图解步骤证据",
+"beats": [
+"steps",
+"process"
+],
+"presenter": false,
+"note": "问题拆成若干部分，扫描线逐项检查并给出结果。"
+},
+{
+"id": "shot-478",
+"zh": "语音球开应用",
+"cat": "图表数据",
+"beats": [
+"product-ui",
+"list"
+],
+"presenter": false,
+"note": "镀铬圆球展开成语音应用，选好音色播放，窗口后仰回到标题下。"
+},
+{
+"id": "shot-479",
+"zh": "新旧交接讲解",
+"cat": "图解步骤证据",
+"beats": [
+"process",
+"list"
+],
+"presenter": false,
+"note": "旧状态交接给新状态，镜头跟随推进，优势逐条打勾浮现。"
+},
+{
+"id": "shot-480",
+"zh": "创作者评分榜",
+"cat": "图表数据",
+"beats": [
+"ranking",
+"number"
+],
+"presenter": false,
+"note": "四张创作者卡片被评分后重排成榜，冠军让位，版税流水与总额上爬。"
+},
+{
+"id": "shot-481",
+"zh": "中枢路由分发",
+"cat": "图解步骤证据",
+"beats": [
+"process",
+"concept"
+],
+"presenter": false,
+"note": "多路输入汇入中央枢纽，再分发到以实拍呈现的输出端。"
+},
+{
+"id": "shot-482",
+"zh": "自动派单维修",
+"cat": "图表数据",
+"beats": [
+"process",
+"ranking"
+],
+"presenter": false,
+"note": "故障警报变成自动填写的维修单，地图拉远给附近门店排序并推进最优报价。"
+},
+{
+"id": "shot-483",
+"zh": "清单架桥终点",
+"cat": "图解步骤证据",
+"beats": [
+"list",
+"steps"
+],
+"presenter": false,
+"note": "一张清单通过连线架桥，收束到单独的目的地卡片。"
+},
+{
+"id": "shot-484",
+"zh": "品牌套件展开",
+"cat": "图表数据",
+"beats": [
+"list",
+"number"
+],
+"presenter": false,
+"note": "风景照上的字标逐字溶成三张帖子，电池卡冲到电量值，品牌页扇形展开。"
+},
+{
+"id": "shot-485",
+"zh": "嵌套工作区搭建",
+"cat": "图解步骤证据",
+"beats": [
+"product-ui",
+"steps"
+],
+"presenter": false,
+"note": "工作区外框描边成形，内部逐张填入任务卡片。"
+},
+{
+"id": "shot-486",
+"zh": "网址擦入展开",
+"cat": "图表数据",
+"beats": [
+"product-ui",
+"list"
+],
+"presenter": false,
+"note": "网址擦入放大浏览器地址栏，镜头拉远，网页滚到行程卡片并落到双端。"
+},
+{
+"id": "shot-487",
+"zh": "管线扇出结果",
+"cat": "图解步骤证据",
+"beats": [
+"process",
+"list"
+],
+"presenter": false,
+"note": "三张素材卡首尾串成链，收拢成标题条，再扇形铺开到多个产出。"
+},
+{
+"id": "shot-488",
+"zh": "屏墙指标俯冲",
+"cat": "图表数据",
+"beats": [
+"product-ui",
+"number"
+],
+"presenter": false,
+"note": "四块应用看板甩过并折成倾斜屏墙，镜头俯冲到三张指标卡翻数。"
+},
+{
+"id": "shot-489",
+"zh": "管线打包成品",
+"cat": "图解步骤证据",
+"beats": [
+"process",
+"takeaway"
+],
+"presenter": false,
+"note": "各阶段连成链并扇出产出，随后收缩进一个带结果的盒装系统。"
+},
+{
+"id": "shot-490",
+"zh": "四象限定位图",
+"cat": "图解步骤证据",
+"beats": [
+"chart",
+"concept"
+],
+"presenter": false,
+"note": "条目逐一落到双轴象限图上，其中一个被强调环圈出。"
+},
+{
+"id": "shot-491",
+"zh": "放射分支揭示",
+"cat": "图解步骤证据",
+"beats": [
+"concept",
+"process"
+],
+"presenter": false,
+"note": "中心概念向三个出口放出辐条，每条落位时带出各自图标。"
+},
+{
+"id": "shot-492",
+"zh": "嵌套范围强调",
+"cat": "图解步骤证据",
+"beats": [
+"concept",
+"takeaway"
+],
+"presenter": false,
+"note": "强调描边从层级结构中圈出一层范围，下方列出优势与提醒。"
+},
+{
+"id": "shot-493",
+"zh": "消息时序泳道",
+"cat": "图解步骤证据",
+"beats": [
+"process",
+"timeline"
+],
+"presenter": false,
+"note": "消息在三条泳道间传递，回复前有短暂等待，呈现请求与响应流。"
+},
+{
+"id": "shot-494",
+"zh": "层级金字塔图",
+"cat": "图解步骤证据",
+"beats": [
+"steps",
+"list"
+],
+"presenter": false,
+"note": "金字塔从底座向上逐层垒起，每层旁边配一句简短说明。"
+},
+{
+"id": "shot-495",
+"zh": "时间轴逐点亮",
+"cat": "图解步骤证据",
+"beats": [
+"timeline"
+],
+"presenter": false,
+"note": "进度沿单条轨道前行，里程碑节点一个接一个点亮。"
+},
+{
+"id": "shot-496",
+"zh": "卡片累加翻数",
+"cat": "图解步骤证据",
+"beats": [
+"number",
+"list"
+],
+"presenter": false,
+"note": "素材卡逐张落下，旁边的里程表滚动累加每张卡的数值。"
+},
+{
+"id": "shot-497",
+"zh": "架构画布拼装",
+"cat": "图解步骤证据",
+"beats": [
+"product-ui",
+"process"
+],
+"presenter": false,
+"note": "运行日志爬升到就绪卡，点击打开画布，云架构自行拼装并确认生效。"
+},
+{
+"id": "shot-498",
+"zh": "失物寻回演示",
+"cat": "图解步骤证据",
+"beats": [
+"steps",
+"evidence"
+],
+"presenter": false,
+"note": "黑场亮起问题并给出答案，硬切展示追踪器发脉冲、城市定位与家中提醒。"
+},
+{
+"id": "shot-499",
+"zh": "一字展开成名",
+"cat": "图解步骤证据",
+"beats": [
+"concept",
+"list"
+],
+"presenter": false,
+"note": "打出的词交出一个字母，色块展开成名称，标志环再换成创作者头像环。"
+},
+{
+"id": "shot-500",
+"zh": "年代风格重绘",
+"cat": "图解步骤证据",
+"beats": [
+"product-ui",
+"contrast"
+],
+"presenter": false,
+"note": "主体固定在大画布上，侧栏每选一种风格就擦过一层年代感，最后五版并排。"
+},
+{
+"id": "shot-501",
+"zh": "照片汇聚作答",
+"cat": "图解步骤证据",
+"beats": [
+"concept",
+"transition"
+],
+"presenter": false,
+"note": "一排旅行照聚成应用图标并提问，色彩扫过后问题变成名称。"
+},
+{
+"id": "shot-502",
+"zh": "机械手画布作答",
+"cat": "图解步骤证据",
+"beats": [
+"product-ui",
+"process"
+],
+"presenter": false,
+"note": "机械手伸入，选框内问题打字，镜头穿孔而过，答案在画布上搭起并配图。"
+},
+{
+"id": "shot-503",
+"zh": "智能体先发问",
+"cat": "图解步骤证据",
+"beats": [
+"product-ui",
+"steps"
+],
+"presenter": false,
+"note": "照片卡甩入并从单色显影，智能体检查后追问形状与分辨率再开始出图。"
+},
+{
+"id": "shot-504",
+"zh": "物体检测框示",
+"cat": "图解步骤证据",
+"beats": [
+"evidence",
+"list"
+],
+"presenter": false,
+"note": "主图落位旁配逐词名称，检测框吸附到物体，变体网格滑入后散开成环。"
+},
+{
+"id": "shot-505",
+"zh": "参考图拼成图",
+"cat": "图解步骤证据",
+"beats": [
+"list",
+"process"
+],
+"presenter": false,
+"note": "四张参考图被选中后飞成一叠，再发成节点连到出图端，一键擦入成品。"
+}
+]
+}
