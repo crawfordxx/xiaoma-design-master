@@ -108,3 +108,13 @@ node engine/webcheck.mjs http://localhost:5173/ --widths 390,1024,1280,1440,1920
 4. 品牌信息（logo、公司名）和正式资料一致
 5. 手机上能读、能点，没有被截断的内容
 6. 演示经得起较真：换任何条件都对，失败有出口
+
+## 8. 延伸参考（在 xiaoma-gen-ui 技能里，仓库相对路径 `skills/xiaoma-gen-ui/references/`）
+
+| 要做的事 | 读 |
+|---|---|
+| 动效令牌（140 / 220 / 640–700ms、四条缓动）、reveal 与路由切换配方、自动演示三规则、减少动效、禁令 | `motion-system.md` |
+| 按站点类型（SaaS / 开发者工具 / 作品集 / 工作室 / 电商 / DTC / 礼品 App / 耐用品）排首页区块与内页，路由下限，数量弹性区间，区块清单写法 | `page-library.md` |
+| 交付前逐项检查（视觉 / 图像 / 动效 / 路由 / 交互 / 响应式 / 无障碍 / 性能）与交付报告六项 | `quality-checklist.md` |
+
+这些规则和本文件的 GSAP + Lenis 骨架不冲突：令牌值照抄进 `css/base.css` 的变量，reveal 用 IntersectionObserver 或 Lenis 的 scroll 事件都行，关键是"只动 transform / opacity、无 JS 也看得见、减少动效时瞬时完成"。

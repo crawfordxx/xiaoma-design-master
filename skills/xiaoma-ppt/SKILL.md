@@ -44,6 +44,13 @@ pip install python-pptx python-docx pillow lxml   # Python 3.9+
    - 目录条数要和章节数对上；模板目录位置不够就合并章节，或者不放目录。
    - 有进度标签的模板：每个内容页的 `tracker.items` 用 4–6 个字的短章节名，`current` 对上当前章。
    - 封面/结尾：模板原有的品牌名、口号会自动保留；要改就显式写 `title`/`subtitle`。
+   - 标题挑原文里**带结论的那句**而不是名词短语，`lead` 说条件、`conclusion` 说"所以"，一页只回答一个问题；删掉的原文进 `notes`，备注写成 3–5 句能念的讲稿（点题 → 事实 → 桥接）。写法与"不合格 → 改法"见 `references/writing.md`。
+
+3.5 **可读性体检**（生成前跑，比 lint 早一步发现"字太多"）：
+   ```bash
+   python3 $E/readability.py deck.json        # 标题字数 / 上屏字数 / 条目数 / 讲稿；❌ 必须修
+   ```
+   ❌ 的修法永远是拆页或删字，不是缩字号；⚠️ 每条写一句"可接受"的理由。门槛与"机器能查 / 只能人眼看"的边界见 `references/readability.md`。
 
 4. **生成**
    ```bash
@@ -76,6 +83,8 @@ pip install python-pptx python-docx pillow lxml   # Python 3.9+
 | md 的结构怎么对应到页、内容形态怎么对应到版式、模板的哪一页用来做什么 | `references/matching.md` |
 | 审美标准：模板一致性、层级、字数上限、配色用法、目视打分表 | `references/aesthetics.md` |
 | deck.json 每个字段、13 种版式各要什么数据 | `references/deck-spec.md` |
+| 标题怎么挑、一页一个重点、砍字顺序、备注写成讲稿 | `references/writing.md` |
+| 字号 / 字数 / 条目 / 对比度门槛，哪些机器能查、哪些只能人眼看 | `references/readability.md` |
 | lint 报错、模板识别不准、字体缺失、颜色不对怎么办 | `references/troubleshooting.md` |
 
 ## 交付清单
@@ -85,6 +94,7 @@ pip install python-pptx python-docx pillow lxml   # Python 3.9+
 - [ ] `profile.md` 读过，角色和主色核对过（不对的已在 deck.json 里改）
 - [ ] 内容不是 md 时，`*.converted.md` 读过，标题层级和列表核对过
 - [ ] deck.json 逐页检查过：每页一个重点、版式对、字数在上限内、完整原文在 `notes`
+- [ ] `readability.py` 没有 ❌（⚠️ 每条有理由）；每页备注是 80–320 字的讲稿
 - [ ] `build.py` 没有 ⚠️（或每条都能说明为什么可以接受）
 - [ ] `lint.py` 全绿
 - [ ] 渲染拼图逐张看过、6 项都 ≥ 8；不能读图的在交付说明里写明「未目视检查」

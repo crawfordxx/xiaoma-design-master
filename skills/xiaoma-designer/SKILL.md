@@ -30,7 +30,7 @@ description: Use when creating or reviewing visual designs - 海报、宣传图�
    - 产出：基调关键词（3-5 个形容词）+ 核心信息 + 差异化动作
 2. **规范决策** → 读 `references/design-rules.md`，五元素逐个做决策：
    色彩（≤5 色板 + 对比度）｜形状（圆角/曲率语言）｜字体（层级 + 正文标准化标题风格化）｜版面（第一落点 + 阅读顺序 + 接近律 + 对比比例）｜风格（全局统一）
-3. **风格选择** → 读 `references/style-dictionary.md`，按基调关键词从风格词典选 1 个主流派 + 媒介质感，给出理由
+3. **风格选择** → 读 `references/style-dictionary.md`，按基调关键词从风格词典选 1 个主流派 + 媒介质感，给出理由；封面 / KV / 海报 / deck 这类现代题材先到 `references/style-library.md` 选一式"视觉系统"（底 / 字 / 圆角 / 阴影 / 强调规则整套照用），流派只做点缀层
 4. **产出**：
    - 结构化图像生成提示词（主体 + 场景 + 风格 + 光线 + 氛围 + 逐字写出的文字内容）。
      本 skill 不绑定任何生图服务：提示词交给用户已接入的任何图像生成能力即可
@@ -69,6 +69,7 @@ description: Use when creating or reviewing visual designs - 海报、宣传图�
 - `references/strategy.md` — 策略层完整方法论
 - `references/design-rules.md` — 五元素规范与决策表
 - `references/style-dictionary.md` — 艺术风格词典（流派→特征→情绪→提示词）
+- `references/style-library.md` — 现代视觉风格库 24 式（机构蓝 / 编辑衬线 / 暖纸手作 / 玻璃磨砂 / 描边硬影 / 霓虹暗面 / 沉稳舞台：色值、字体、版式、禁忌、token 模板）
 - `references/review-rubric.md` — 评分表、高频扣分点、A/B 迭代法
 - `references/logo.md` — Logo/品牌标识：七段提示词结构、四类风格写法、小尺寸验证、使用边界
 - `examples/README.md` — 11 个场景案例索引（先查这里再找同类）

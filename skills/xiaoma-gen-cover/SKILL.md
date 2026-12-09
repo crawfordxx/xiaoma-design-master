@@ -41,6 +41,8 @@ requires: gen
 
 三个方向的提示词都给用户看，说明各自适合的读者心理。
 
+选定方向后到 [`references/styles.md`](references/styles.md) 的速查表选一套视觉系统（式一/式二是文章封面默认款）；系列文章锁死一套，只换概念隐喻不换式。
+
 **Step 4 draft 三方向**：
 ```bash
 $S/toolkit/gen image --prompt "<方向A>" --ratio 2.35:1 --tier draft
@@ -49,11 +51,15 @@ $S/toolkit/gen image --prompt "<方向A>" --ratio 2.35:1 --tier draft
 
 **Step 5 选定+迭代**：选定方向后一次一变量微调。**每张 draft 都裁一张中心正方形看**：主体完整吗？缩到 200px 还认得出吗？主体跑出正方形 = 不合格，改构图重出，不进入下一步。
 
+**缩略与字形两道关**：每张再缩到 25% 看一次（1200 宽 → 300px），标题仍要能读出每个字；模型直出的文字只用汉字/字母/数字/常用标点，提示词里不写箭头、制表符、框线、emoji（© ® ™ 可），详见 [`references/og-rules.md`](references/og-rules.md) 第 2–3 节。
+
 **Step 6 final + 交付**：
 ```bash
 $S/toolkit/gen image --prompt "<锁定提示词>" --ratio 2.35:1 --tier final --out workspace/projects/<slug>/images/cover.png
 ```
 **上标题**：按 [`shared/visual-prompts.md`](shared/visual-prompts.md)「图上文字规则」——标题 ≤12 字直接写进提示词让模型出（逐字校对）；更长或校对不过 → 底图 + HTML 排版叠字后截图。
+
+**交付前核对**：按 [`references/og-rules.md`](references/og-rules.md) 的校验项过一遍——格式按字节识别、尺寸精确到用途比例（16:9 位 W×9 === H×16；公众号 2.35:1 主体落在中心正方形）、宽度 ≥ 下限、≤ 5MB、非动图、logo 排版层叠；不过就重导，不交付。
 
 交付：**带标题的成品封面** + 中心正方形缩略预览 + 三个方向的提示词存档（下次同系列可复用）+ 结果链接区。
 
@@ -72,3 +78,5 @@ auto：三方向 draft 出齐后停一次等选择（这是必停点）。intera
 - **交白板**：只交没字的底图 = 半成品，标题必须上图再交付
 - **方向跟风**：干货文硬凹氛围感封面 = 点击率和内容错配，跟着内容类型走
 - **系列不锁风格**：同系列封面换风格 = 读者认不出你，四件套锁死
+- **让模型画 logo**：几何漂移 + 字母乱码，还可能自造别家的标——logo 一律排版层叠上去，提示词写 no logos
+- **比例当请求值**：`--ratio 16:9` 只是请求，返回像素未必是精确 16:9（1200×630 也不是）——交付前按文件实测像素裁到精确比例
