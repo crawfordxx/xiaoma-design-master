@@ -1,0 +1,140 @@
+{
+ "id": "skyline-developer-journal",
+ "zh": "Skyline Developer Journal",
+ "type": "docs",
+ "en": "Skyline Developer Journal",
+ "note": "Build a calm, content-first personal site for an independent developer: a sticky sidebar, one blue accent, a quiet text-led hero, long-form essays set for readi",
+ "tokens": {
+  "bg": "#e0f2fe",
+  "surface": "#ffffff",
+  "ink": "#0c4a6e",
+  "muted": "#5b6b7a",
+  "accent": "#0284c7",
+  "accentInk": "#ffffff",
+  "accent2": "#facc15",
+  "radius": "16px",
+  "font": "mono",
+  "fontDisplay": "mono",
+  "dark": false
+ },
+ "brand": {
+  "name": "衔铁",
+  "tag": "开发者自动化平台",
+  "nav": [
+   "产品",
+   "定价",
+   "文档",
+   "博客"
+  ]
+ },
+ "sections": [
+  {
+   "type": "hero",
+   "variant": "product",
+   "kicker": "Skyline",
+   "title": "把重复的工程活交给智能体",
+   "sub": "从代码审查到发布，一条流水线跑完。",
+   "cta": [
+    "免费试用",
+    "看演示"
+   ]
+  },
+  {
+   "type": "features",
+   "title": "它能替你做什么",
+   "items": [
+    {
+     "icon": "zap",
+     "title": "自动审查",
+     "text": "PR 一开就给出可合并建议"
+    },
+    {
+     "icon": "shield",
+     "title": "发布流水线",
+     "text": "灰度、回滚一键完成"
+    },
+    {
+     "icon": "chart",
+     "title": "日志检索",
+     "text": "秒级检索全量日志"
+    },
+    {
+     "icon": "users",
+     "title": "团队权限",
+     "text": "按仓库与环境精细授权"
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "title": "三步开始",
+   "items": [
+    {
+     "title": "注册账号",
+     "text": "邮箱或手机号，一分钟"
+    },
+    {
+     "title": "接入数据",
+     "text": "支持 CSV 与常见工具导入"
+    },
+    {
+     "title": "开始使用",
+     "text": "第一天就能看到结果"
+    }
+   ]
+  },
+  {
+   "type": "compare",
+   "title": "新旧对比",
+   "left": {
+    "title": "过去",
+    "items": [
+     "表格散落各处",
+     "手动汇总",
+     "月底才知道结果"
+    ]
+   },
+   "right": {
+    "title": "现在",
+    "items": [
+     "一处看全",
+     "自动更新",
+     "随时看趋势"
+    ]
+   }
+  },
+  {
+   "type": "faq",
+   "title": "常见问题",
+   "items": [
+    {
+     "q": "数据安全吗？",
+     "a": "传输与存储全程加密，支持随时导出与删除。"
+    },
+    {
+     "q": "可以私有部署吗？",
+     "a": "团队版支持私有化部署，两周内完成。"
+    },
+    {
+     "q": "不合适能退款吗？",
+     "a": "购买后 14 天内无理由退款。"
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "现在开始",
+   "sub": "免费试用 14 天，不需要信用卡。",
+   "button": "免费试用"
+  },
+  {
+   "type": "contact",
+   "title": "联系我们",
+   "fields": [
+    "姓名",
+    "邮箱",
+    "想说的话"
+   ]
+  }
+ ]
+}

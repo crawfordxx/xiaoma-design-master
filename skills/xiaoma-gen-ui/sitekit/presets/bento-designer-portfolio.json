@@ -1,0 +1,165 @@
+{
+ "id": "bento-designer-portfolio",
+ "zh": "Bento Designer Portfolio",
+ "type": "portfolio",
+ "en": "Bento Designer Portfolio",
+ "note": "Build a designer portfolio with a pale grey stage, a two-line headline with a faded second line, floating bento cards around a red portrait tile, giant faded le",
+ "tokens": {
+  "bg": "#e9e9e7",
+  "surface": "#ffffff",
+  "ink": "#111111",
+  "muted": "#5b6b7a",
+  "accent": "#dc2626",
+  "accentInk": "#ffffff",
+  "accent2": "#0f766e",
+  "radius": "16px",
+  "font": "sans",
+  "fontDisplay": "sans",
+  "dark": false
+ },
+ "brand": {
+  "name": "北岭旅行",
+  "tag": "小团徒步与向导",
+  "nav": [
+   "产品",
+   "定价",
+   "文档",
+   "博客"
+  ]
+ },
+ "sections": [
+  {
+   "type": "hero",
+   "variant": "gallery",
+   "kicker": "Bento",
+   "title": "走进山野，不走马观花",
+   "sub": "12 人小团，本地向导，一路有故事。",
+   "cta": [
+    "免费试用",
+    "看演示"
+   ]
+  },
+  {
+   "type": "gallery",
+   "title": "看看效果",
+   "items": [
+    {
+     "caption": "街角"
+    },
+    {
+     "caption": "咖啡馆"
+    },
+    {
+     "caption": "展览"
+    },
+    {
+     "caption": "夜色"
+    },
+    {
+     "caption": "书店"
+    },
+    {
+     "caption": "地铁"
+    }
+   ]
+  },
+  {
+   "type": "features",
+   "title": "它能替你做什么",
+   "items": [
+    {
+     "icon": "zap",
+     "title": "精选路线",
+     "text": "30 条经过实地踩线的路线"
+    },
+    {
+     "icon": "shield",
+     "title": "本地向导",
+     "text": "每一位向导都在当地生活十年以上"
+    },
+    {
+     "icon": "chart",
+     "title": "小团出行",
+     "text": "每团不超过 12 人"
+    },
+    {
+     "icon": "users",
+     "title": "灵活改期",
+     "text": "出发前 7 天免费改期"
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "title": "三步开始",
+   "items": [
+    {
+     "title": "注册账号",
+     "text": "邮箱或手机号，一分钟"
+    },
+    {
+     "title": "接入数据",
+     "text": "支持 CSV 与常见工具导入"
+    },
+    {
+     "title": "开始使用",
+     "text": "第一天就能看到结果"
+    }
+   ]
+  },
+  {
+   "type": "testimonials",
+   "title": "用户怎么说",
+   "items": [
+    {
+     "quote": "用了两周，周会少开了一次。",
+     "by": "林某，某公司运营负责人"
+    },
+    {
+     "quote": "上手比想象中简单，数据一眼看懂。",
+     "by": "周某，某工作室主理人"
+    },
+    {
+     "quote": "客服回复很快，问题当天解决。",
+     "by": "吴某，某品牌市场经理"
+    }
+   ]
+  },
+  {
+   "type": "blog",
+   "title": "最新文章",
+   "items": [
+    {
+     "title": "我们如何把上手时间压到三分钟",
+     "date": "05-12",
+     "tag": "方法"
+    },
+    {
+     "title": "客户案例：一家工作室的协作改造",
+     "date": "04-28",
+     "tag": "案例"
+    },
+    {
+     "title": "下个版本会做什么",
+     "date": "04-10",
+     "tag": "产品"
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "现在开始",
+   "sub": "免费试用 14 天，不需要信用卡。",
+   "button": "免费试用"
+  },
+  {
+   "type": "contact",
+   "title": "联系我们",
+   "fields": [
+    "姓名",
+    "邮箱",
+    "想说的话"
+   ]
+  }
+ ]
+}

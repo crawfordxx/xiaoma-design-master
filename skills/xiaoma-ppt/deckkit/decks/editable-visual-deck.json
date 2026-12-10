@@ -1,0 +1,152 @@
+{
+ "id": "editable-visual-deck",
+ "zh": "Editable Visual",
+ "en": "Editable Visual Deck",
+ "note": "Create a polished presentation from editable text, shapes, diagrams, and chart elements. It prioritizes a dependable browser deck and records which objects stay",
+ "kind": "company",
+ "meta": {
+  "title": "让协作像拼图一样简单",
+  "by": "小马",
+  "date": "2026-10"
+ },
+ "theme": {
+  "bg": "#ffffff",
+  "surface": "#f6f6f7",
+  "ink": "#111111",
+  "muted": "#5b6b7a",
+  "accent": "#2563eb",
+  "accentInk": "#ffffff",
+  "accent2": "#0f766e",
+  "radius": "16px",
+  "font": "sans",
+  "fontDisplay": "sans",
+  "dark": false,
+  "band": true
+ },
+ "slides": [
+  {
+   "layout": "cover",
+   "kicker": "2026",
+   "title": "让协作像拼图一样简单",
+   "sub": "任务、文档、讨论，一块板上看全。"
+  },
+  {
+   "layout": "toc",
+   "title": "目录",
+   "items": [
+    "现状",
+    "方法",
+    "结果",
+    "计划"
+   ]
+  },
+  {
+   "layout": "section",
+   "number": "01",
+   "title": "现状",
+   "sub": "三个信号"
+  },
+  {
+   "layout": "section",
+   "number": "02",
+   "title": "方法",
+   "sub": "怎么做"
+  },
+  {
+   "layout": "stats",
+   "title": "核心指标全面达成",
+   "items": [
+    {
+     "value": "1286",
+     "unit": "亿元",
+     "label": "管理规模",
+     "note": "同比 +18.6%"
+    },
+    {
+     "value": "4.2",
+     "unit": "万户",
+     "label": "有效客户",
+     "note": "净增 5,300 户"
+    }
+   ],
+   "note": "三季度超额完成年度节奏"
+  },
+  {
+   "layout": "cards",
+   "title": "三件事做对了",
+   "items": [
+    {
+     "icon": "zap",
+     "title": "看板视图",
+     "text": "按人、按项目、按状态切换"
+    },
+    {
+     "icon": "zap",
+     "title": "文档协作",
+     "text": "多人实时编辑与评论"
+    },
+    {
+     "icon": "zap",
+     "title": "自动化规则",
+     "text": "状态变化自动通知与派发"
+    }
+   ]
+  },
+  {
+   "layout": "chart",
+   "title": "收入逐季上升",
+   "kind": "bar",
+   "categories": [
+    "Q1",
+    "Q2",
+    "Q3"
+   ],
+   "series": [
+    {
+     "name": "营收",
+     "values": [
+      12,
+      18,
+      24
+     ]
+    }
+   ],
+   "takeaway": "Q3 环比 +33%"
+  },
+  {
+   "layout": "table",
+   "title": "下季度目标",
+   "header": [
+    "方向",
+    "目标",
+    "负责人"
+   ],
+   "rows": [
+    [
+     "扩面",
+     "覆盖 120 家",
+     "销售部"
+    ],
+    [
+     "提效",
+     "交付周期 -20%",
+     "交付部"
+    ],
+    [
+     "风控",
+     "不良率 <0.5%",
+     "风控部"
+    ]
+   ],
+   "highlightRow": 0
+  },
+  {
+   "layout": "closing",
+   "title": "下一步",
+   "sub": "下周一复盘目标拆解",
+   "contacts": [
+    "小马 · 经营"
+   ]
+  }
+ ]
+}

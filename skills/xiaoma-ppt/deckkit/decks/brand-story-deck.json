@@ -1,0 +1,135 @@
+{
+ "id": "brand-story-deck",
+ "zh": "Brand Story",
+ "en": "Brand Story Deck",
+ "note": "Build a high-contrast editorial brand story deck with a narrative spine, visual codes, and editable 16:9 HTML slides. Use for brand origins, positioning stories",
+ "kind": "product",
+ "meta": {
+  "title": "把重复的工程活交给智能体",
+  "by": "小马",
+  "date": "2026-10"
+ },
+ "theme": {
+  "bg": "#ffffff",
+  "surface": "#f6f6f7",
+  "ink": "#111111",
+  "muted": "#5b6b7a",
+  "accent": "#2563eb",
+  "accentInk": "#ffffff",
+  "accent2": "#0f766e",
+  "radius": "16px",
+  "font": "sans",
+  "fontDisplay": "sans",
+  "dark": false,
+  "band": true
+ },
+ "slides": [
+  {
+   "layout": "cover",
+   "kicker": "2026",
+   "title": "把重复的工程活交给智能体",
+   "sub": "从代码审查到发布，一条流水线跑完。"
+  },
+  {
+   "layout": "toc",
+   "title": "目录",
+   "items": [
+    "现状",
+    "方法",
+    "结果",
+    "计划"
+   ]
+  },
+  {
+   "layout": "section",
+   "number": "01",
+   "title": "现状",
+   "sub": "三个信号"
+  },
+  {
+   "layout": "section",
+   "number": "02",
+   "title": "方法",
+   "sub": "怎么做"
+  },
+  {
+   "layout": "cards",
+   "title": "四个新能力",
+   "items": [
+    {
+     "icon": "sparkle",
+     "title": "自动审查",
+     "text": "PR 一开就给出可合并建议"
+    },
+    {
+     "icon": "sparkle",
+     "title": "发布流水线",
+     "text": "灰度、回滚一键完成"
+    },
+    {
+     "icon": "sparkle",
+     "title": "日志检索",
+     "text": "秒级检索全量日志"
+    },
+    {
+     "icon": "sparkle",
+     "title": "团队权限",
+     "text": "按仓库与环境精细授权"
+    }
+   ]
+  },
+  {
+   "layout": "chart",
+   "title": "上线后周活持续上升",
+   "kind": "line",
+   "categories": [
+    "W1",
+    "W2",
+    "W3",
+    "W4",
+    "W5",
+    "W6"
+   ],
+   "series": [
+    {
+     "name": "周活",
+     "values": [
+      12,
+      18,
+      15,
+      26,
+      31,
+      42
+     ]
+    }
+   ],
+   "takeaway": "第六周是第一周的 3.5 倍"
+  },
+  {
+   "layout": "steps",
+   "title": "路线图",
+   "items": [
+    {
+     "title": "本月",
+     "text": "开放公测"
+    },
+    {
+     "title": "下月",
+     "text": "接入主流工具"
+    },
+    {
+     "title": "季度末",
+     "text": "推出团队版"
+    }
+   ]
+  },
+  {
+   "layout": "closing",
+   "title": "下一步",
+   "sub": "本周开始公测招募",
+   "contacts": [
+    "小马 · 产品"
+   ]
+  }
+ ]
+}

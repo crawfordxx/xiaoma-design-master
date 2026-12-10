@@ -1,0 +1,152 @@
+{
+ "id": "consulting-storyline-deck",
+ "zh": "Consulting Storyline",
+ "en": "Consulting Storyline Deck",
+ "note": "Creates a consulting storyline deck with action titles, restrained red accents, structured evidence blocks, and a recommendation-to-implementation sequence. It ",
+ "kind": "company",
+ "meta": {
+  "title": "把重复的工程活交给智能体",
+  "by": "小马",
+  "date": "2026-10"
+ },
+ "theme": {
+  "bg": "#fff3f0",
+  "surface": "#ffffff",
+  "ink": "#1c1414",
+  "muted": "#5b6b7a",
+  "accent": "#dc2626",
+  "accentInk": "#ffffff",
+  "accent2": "#0f766e",
+  "radius": "16px",
+  "font": "sans",
+  "fontDisplay": "sans",
+  "dark": false,
+  "band": true
+ },
+ "slides": [
+  {
+   "layout": "cover",
+   "kicker": "2026",
+   "title": "把重复的工程活交给智能体",
+   "sub": "从代码审查到发布，一条流水线跑完。"
+  },
+  {
+   "layout": "toc",
+   "title": "目录",
+   "items": [
+    "现状",
+    "方法",
+    "结果",
+    "计划"
+   ]
+  },
+  {
+   "layout": "section",
+   "number": "01",
+   "title": "现状",
+   "sub": "三个信号"
+  },
+  {
+   "layout": "section",
+   "number": "02",
+   "title": "方法",
+   "sub": "怎么做"
+  },
+  {
+   "layout": "stats",
+   "title": "核心指标全面达成",
+   "items": [
+    {
+     "value": "1286",
+     "unit": "亿元",
+     "label": "管理规模",
+     "note": "同比 +18.6%"
+    },
+    {
+     "value": "4.2",
+     "unit": "万户",
+     "label": "有效客户",
+     "note": "净增 5,300 户"
+    }
+   ],
+   "note": "三季度超额完成年度节奏"
+  },
+  {
+   "layout": "cards",
+   "title": "三件事做对了",
+   "items": [
+    {
+     "icon": "zap",
+     "title": "自动审查",
+     "text": "PR 一开就给出可合并建议"
+    },
+    {
+     "icon": "zap",
+     "title": "发布流水线",
+     "text": "灰度、回滚一键完成"
+    },
+    {
+     "icon": "zap",
+     "title": "日志检索",
+     "text": "秒级检索全量日志"
+    }
+   ]
+  },
+  {
+   "layout": "chart",
+   "title": "收入逐季上升",
+   "kind": "bar",
+   "categories": [
+    "Q1",
+    "Q2",
+    "Q3"
+   ],
+   "series": [
+    {
+     "name": "营收",
+     "values": [
+      12,
+      18,
+      24
+     ]
+    }
+   ],
+   "takeaway": "Q3 环比 +33%"
+  },
+  {
+   "layout": "table",
+   "title": "下季度目标",
+   "header": [
+    "方向",
+    "目标",
+    "负责人"
+   ],
+   "rows": [
+    [
+     "扩面",
+     "覆盖 120 家",
+     "销售部"
+    ],
+    [
+     "提效",
+     "交付周期 -20%",
+     "交付部"
+    ],
+    [
+     "风控",
+     "不良率 <0.5%",
+     "风控部"
+    ]
+   ],
+   "highlightRow": 0
+  },
+  {
+   "layout": "closing",
+   "title": "下一步",
+   "sub": "下周一复盘目标拆解",
+   "contacts": [
+    "小马 · 经营"
+   ]
+  }
+ ]
+}

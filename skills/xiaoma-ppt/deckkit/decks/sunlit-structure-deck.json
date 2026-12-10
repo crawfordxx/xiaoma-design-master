@@ -1,0 +1,157 @@
+{
+ "id": "sunlit-structure-deck",
+ "zh": "Sunlit Structure",
+ "en": "Sunlit Structure Deck",
+ "note": "Create detailed construction and architecture presentation pages with mustard-yellow panels, white and graphite grids, chamfered photo cards, dense project mosa",
+ "kind": "marketing",
+ "meta": {
+  "title": "一条内容，多平台分发",
+  "by": "小马",
+  "date": "2026-10"
+ },
+ "theme": {
+  "bg": "#fff9e6",
+  "surface": "#ffffff",
+  "ink": "#1f1a17",
+  "muted": "#5b6b7a",
+  "accent": "#ffe600",
+  "accentInk": "#0a0a0a",
+  "accent2": "#0a0a0a",
+  "radius": "16px",
+  "font": "sans",
+  "fontDisplay": "sans",
+  "dark": false,
+  "band": true
+ },
+ "slides": [
+  {
+   "layout": "cover",
+   "kicker": "2026",
+   "title": "一条内容，多平台分发",
+   "sub": "脚本、字幕、封面、发布计划都在一处。"
+  },
+  {
+   "layout": "toc",
+   "title": "目录",
+   "items": [
+    "现状",
+    "方法",
+    "结果",
+    "计划"
+   ]
+  },
+  {
+   "layout": "section",
+   "number": "01",
+   "title": "现状",
+   "sub": "三个信号"
+  },
+  {
+   "layout": "section",
+   "number": "02",
+   "title": "方法",
+   "sub": "怎么做"
+  },
+  {
+   "layout": "bullets",
+   "title": "目标用户有三类，痛点各不相同",
+   "lead": "按使用场景分层",
+   "items": [
+    {
+     "title": "脚本工作台",
+     "text": "钩子、逐字稿、分镜同屏"
+    },
+    {
+     "title": "自动字幕",
+     "text": "逐字时间戳，可导出 SRT"
+    },
+    {
+     "title": "封面生成",
+     "text": "按平台规格一键出图"
+    }
+   ]
+  },
+  {
+   "layout": "stats",
+   "title": "预算按季度分配",
+   "items": [
+    {
+     "value": "40",
+     "unit": "%",
+     "label": "第一季度",
+     "note": "拉新"
+    },
+    {
+     "value": "30",
+     "unit": "%",
+     "label": "第二季度",
+     "note": "留存"
+    },
+    {
+     "value": "30",
+     "unit": "%",
+     "label": "第三四季度",
+     "note": "复购"
+    }
+   ],
+   "note": "总预算的 70% 投在能直接带来转化的渠道"
+  },
+  {
+   "layout": "steps",
+   "title": "上线节奏四步走",
+   "items": [
+    {
+     "title": "预热",
+     "text": "提前两周积累名单"
+    },
+    {
+     "title": "发布",
+     "text": "首周集中投放"
+    },
+    {
+     "title": "放量",
+     "text": "按数据调整素材"
+    },
+    {
+     "title": "复盘",
+     "text": "沉淀可复用的素材"
+    }
+   ]
+  },
+  {
+   "layout": "table",
+   "title": "渠道预算明细",
+   "header": [
+    "渠道",
+    "预算",
+    "预期"
+   ],
+   "rows": [
+    [
+     "内容",
+     "40 万",
+     "自然流量 +30%"
+    ],
+    [
+     "投放",
+     "35 万",
+     "获客成本 -12%"
+    ],
+    [
+     "活动",
+     "25 万",
+     "线索 2,000 条"
+    ]
+   ],
+   "highlightRow": 0
+  },
+  {
+   "layout": "closing",
+   "title": "下一步",
+   "sub": "下周确认预算与负责人",
+   "contacts": [
+    "小马 · 市场"
+   ]
+  }
+ ]
+}

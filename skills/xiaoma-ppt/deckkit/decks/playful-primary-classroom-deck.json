@@ -1,0 +1,127 @@
+{
+ "id": "playful-primary-classroom-deck",
+ "zh": "Playful Primary Classroom",
+ "en": "Playful Primary Classroom Deck",
+ "note": "Create an editable presentation with friendly bold headings with handwritten accents, ink-outline original children, pastel cards, and colorful doodle corners. ",
+ "kind": "course",
+ "meta": {
+  "title": "好东西，不用挑",
+  "by": "小马",
+  "date": "2026-10"
+ },
+ "theme": {
+  "bg": "#ffffff",
+  "surface": "#f6f6f7",
+  "ink": "#111111",
+  "muted": "#5b6b7a",
+  "accent": "#2563eb",
+  "accentInk": "#ffffff",
+  "accent2": "#0f766e",
+  "radius": "16px",
+  "font": "sans",
+  "fontDisplay": "sans",
+  "dark": false,
+  "band": false
+ },
+ "slides": [
+  {
+   "layout": "cover",
+   "kicker": "2026",
+   "title": "好东西，不用挑",
+   "sub": "每周上新，只选我们自己在用的。"
+  },
+  {
+   "layout": "toc",
+   "title": "目录",
+   "items": [
+    "现状",
+    "方法",
+    "结果",
+    "计划"
+   ]
+  },
+  {
+   "layout": "section",
+   "number": "01",
+   "title": "现状",
+   "sub": "三个信号"
+  },
+  {
+   "layout": "section",
+   "number": "02",
+   "title": "方法",
+   "sub": "怎么做"
+  },
+  {
+   "layout": "bullets",
+   "title": "学完能做到三件事",
+   "lead": "以作品结课",
+   "items": [
+    {
+     "title": "严选上架",
+     "text": "每件商品亲自试用"
+    },
+    {
+     "title": "次日达",
+     "text": "主要城市次日送达"
+    },
+    {
+     "title": "无理由退换",
+     "text": "30 天无理由退换"
+    }
+   ]
+  },
+  {
+   "layout": "steps",
+   "title": "六周学习路径",
+   "items": [
+    {
+     "title": "第 1–2 周",
+     "text": "基础与方法"
+    },
+    {
+     "title": "第 3–4 周",
+     "text": "项目实战"
+    },
+    {
+     "title": "第 5 周",
+     "text": "作品打磨"
+    },
+    {
+     "title": "第 6 周",
+     "text": "展示与点评"
+    }
+   ]
+  },
+  {
+   "layout": "stats",
+   "title": "学员成果",
+   "items": [
+    {
+     "value": "1200",
+     "unit": "+",
+     "label": "结课学员"
+    },
+    {
+     "value": "92",
+     "unit": "%",
+     "label": "完成率"
+    },
+    {
+     "value": "4.8",
+     "unit": "分",
+     "label": "平均评分"
+    }
+   ],
+   "note": "完成率来自最近三期"
+  },
+  {
+   "layout": "closing",
+   "title": "下一期",
+   "sub": "每月 1 日开课",
+   "contacts": [
+    "小马 · 教学"
+   ]
+  }
+ ]
+}

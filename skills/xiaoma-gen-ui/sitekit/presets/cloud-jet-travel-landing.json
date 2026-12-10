@@ -1,0 +1,258 @@
+{
+ "id": "cloud-jet-travel-landing",
+ "zh": "Cloud Jet Travel",
+ "type": "landing",
+ "en": "Cloud Jet Travel Landing",
+ "note": "Build a complete private-travel website on a soft lilac grey ground: a dark jet gliding through pale clouds, two-tone headlines with a faded first line, giant f",
+ "tokens": {
+  "bg": "#f3effa",
+  "surface": "#ffffff",
+  "ink": "#231a33",
+  "muted": "#5b6b7a",
+  "accent": "#111111",
+  "accentInk": "#ffffff",
+  "accent2": "#6ee7c8",
+  "radius": "28px",
+  "font": "sans",
+  "fontDisplay": "sans",
+  "dark": false
+ },
+ "brand": {
+  "name": "北岭旅行",
+  "tag": "小团徒步与向导",
+  "nav": [
+   "产品",
+   "定价",
+   "文档",
+   "博客"
+  ]
+ },
+ "sections": [
+  {
+   "type": "hero",
+   "variant": "gallery",
+   "kicker": "Cloud",
+   "title": "走进山野，不走马观花",
+   "sub": "12 人小团，本地向导，一路有故事。",
+   "cta": [
+    "免费试用",
+    "看演示"
+   ]
+  },
+  {
+   "type": "logos",
+   "items": [
+    "客户 A",
+    "客户 B",
+    "客户 C",
+    "客户 D",
+    "客户 E",
+    "客户 F"
+   ]
+  },
+  {
+   "type": "features",
+   "title": "它能替你做什么",
+   "items": [
+    {
+     "icon": "zap",
+     "title": "精选路线",
+     "text": "30 条经过实地踩线的路线"
+    },
+    {
+     "icon": "shield",
+     "title": "本地向导",
+     "text": "每一位向导都在当地生活十年以上"
+    },
+    {
+     "icon": "chart",
+     "title": "小团出行",
+     "text": "每团不超过 12 人"
+    },
+    {
+     "icon": "users",
+     "title": "灵活改期",
+     "text": "出发前 7 天免费改期"
+    }
+   ]
+  },
+  {
+   "type": "bento",
+   "title": "一屏看懂",
+   "cells": [
+    {
+     "title": "精选路线",
+     "text": "30 条经过实地踩线的路线",
+     "size": "big",
+     "icon": "sparkle"
+    },
+    {
+     "title": "本地向导",
+     "text": "每一位向导都在当地生活十年以上",
+     "icon": "layers",
+     "size": "small"
+    },
+    {
+     "title": "小团出行",
+     "text": "每团不超过 12 人",
+     "icon": "search",
+     "size": "small"
+    },
+    {
+     "title": "灵活改期",
+     "text": "出发前 7 天免费改期",
+     "icon": "clock",
+     "size": "small"
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "title": "三步开始",
+   "items": [
+    {
+     "title": "注册账号",
+     "text": "邮箱或手机号，一分钟"
+    },
+    {
+     "title": "接入数据",
+     "text": "支持 CSV 与常见工具导入"
+    },
+    {
+     "title": "开始使用",
+     "text": "第一天就能看到结果"
+    }
+   ]
+  },
+  {
+   "type": "stats",
+   "title": "数字说话",
+   "items": [
+    {
+     "value": "12000",
+     "unit": "+",
+     "label": "团队在用"
+    },
+    {
+     "value": "98",
+     "unit": "%",
+     "label": "续费率"
+    },
+    {
+     "value": "3",
+     "unit": "分钟",
+     "label": "平均上手"
+    }
+   ]
+  },
+  {
+   "type": "compare",
+   "title": "新旧对比",
+   "left": {
+    "title": "过去",
+    "items": [
+     "表格散落各处",
+     "手动汇总",
+     "月底才知道结果"
+    ]
+   },
+   "right": {
+    "title": "现在",
+    "items": [
+     "一处看全",
+     "自动更新",
+     "随时看趋势"
+    ]
+   }
+  },
+  {
+   "type": "testimonials",
+   "title": "用户怎么说",
+   "items": [
+    {
+     "quote": "用了两周，周会少开了一次。",
+     "by": "林某，某公司运营负责人"
+    },
+    {
+     "quote": "上手比想象中简单，数据一眼看懂。",
+     "by": "周某，某工作室主理人"
+    },
+    {
+     "quote": "客服回复很快，问题当天解决。",
+     "by": "吴某，某品牌市场经理"
+    }
+   ]
+  },
+  {
+   "type": "pricing",
+   "title": "定价",
+   "plans": [
+    {
+     "name": "免费版",
+     "price": "¥0",
+     "period": "/月",
+     "features": [
+      "基础功能",
+      "单人使用"
+     ],
+     "highlight": false
+    },
+    {
+     "name": "专业版",
+     "price": "¥49",
+     "period": "/月",
+     "features": [
+      "全部功能",
+      "5 人协作",
+      "优先支持"
+     ],
+     "highlight": true
+    },
+    {
+     "name": "团队版",
+     "price": "¥199",
+     "period": "/月",
+     "features": [
+      "不限人数",
+      "专属客户成功",
+      "私有部署"
+     ],
+     "highlight": false
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "常见问题",
+   "items": [
+    {
+     "q": "数据安全吗？",
+     "a": "传输与存储全程加密，支持随时导出与删除。"
+    },
+    {
+     "q": "可以私有部署吗？",
+     "a": "团队版支持私有化部署，两周内完成。"
+    },
+    {
+     "q": "不合适能退款吗？",
+     "a": "购买后 14 天内无理由退款。"
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "现在开始",
+   "sub": "免费试用 14 天，不需要信用卡。",
+   "button": "免费试用"
+  },
+  {
+   "type": "contact",
+   "title": "联系我们",
+   "fields": [
+    "姓名",
+    "邮箱",
+    "想说的话"
+   ]
+  }
+ ]
+}

@@ -45,6 +45,10 @@ requires: gen
 
 依赖纪律：`package.json` 里动画库只有 motion、图标库只有 lucide、拖拽库只有 dnd-kit、状态库只有 zustand。同类第二个 = 违规。
 
+## 快速路径：单文件落地页（sitekit）
+
+用户要"一个能直接打开 / 部署的落地页或官网"、不要求框架、或要离线单文件时，不必走完整 Pipeline：`node sitekit/build.mjs --list` 按 type 选一套预设（116 套：SaaS / 工具 / 作品集 / 工作室 / 电商 / 内容站 / 活动页 / 文档站 / 产品套件），复制 JSON 改 tokens、文案和区块顺序，`--out` 生成自包含 `index.html`，`--shot` 出全页截图后按 Step 10 自检。预设、区块类型与规矩见 [`sitekit/README.md`](sitekit/README.md)。
+
 ## Pipeline
 
 `S=<本技能目录>`；图片/视频用 `$S/toolkit/gen`。
@@ -124,6 +128,7 @@ requires: gen
 | 要做的事 | 读 |
 |---|---|
 | 匹配风格（18 个结构原型 × 6 套调色板） | [`shared/ui-design-styles/README.md`](shared/ui-design-styles/README.md) |
+| 单文件落地页 / 官网：116 套预设、区块类型、生成与截图 | [`sitekit/README.md`](sitekit/README.md) |
 | 按品类选交互模式库 | [`shared/ui-interactions/README.md`](shared/ui-interactions/README.md) |
 | 定信息架构：首页区块顺序、内页类型、路由下限、数量弹性区间、区块清单 | [`references/page-library.md`](references/page-library.md) |
 | 动效令牌、reveal / 路由 / hover / 自动演示配方、减少动效、禁令 | [`references/motion-system.md`](references/motion-system.md) |

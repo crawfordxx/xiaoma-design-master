@@ -20,6 +20,10 @@ pip install python-pptx python-docx pillow lxml   # Python 3.9+
 
 下文 `E=<skill 目录>/engine`。所有脚本都有 `--help`。
 
+## 没有模板时：内置 HTML 演示套件（deckkit）
+
+用户没有 PPT 模板、或要的是网页演示 / 视频版幻灯片时：`node deckkit/build.mjs --list` 按类型选一套风格（51 套：公司介绍 / 营销计划 / 学术 / 创意提案 / 课程 / 产品发布），复制 JSON 改 theme 与 slides，`--out` 生成自包含 `deck.html`（1280×720，键盘翻页），再用 xiaoma-studio 技能的渲染器导出每页 PNG 和 PDF（`node <xiaoma-studio>/engine/render.mjs deck.html --slides out/png --pdf out/deck.pdf`，需先在该 engine 目录 npm install）。版式、字段与规矩见 [`deckkit/README.md`](deckkit/README.md)；写作与可读性规则和下面一样（`references/writing.md` / `readability.md`）。
+
 ## 工作流（不要跳步）
 
 1. **拆模板**
@@ -86,6 +90,7 @@ pip install python-pptx python-docx pillow lxml   # Python 3.9+
 | 标题怎么挑、一页一个重点、砍字顺序、备注写成讲稿 | `references/writing.md` |
 | 字号 / 字数 / 条目 / 对比度门槛，哪些机器能查、哪些只能人眼看 | `references/readability.md` |
 | lint 报错、模板识别不准、字体缺失、颜色不对怎么办 | `references/troubleshooting.md` |
+| 没有模板：内置 51 套 HTML 演示风格、版式与导出 | [`deckkit/README.md`](deckkit/README.md) |
 
 ## 交付清单
 

@@ -1,0 +1,151 @@
+{
+ "id": "research-paper-deck",
+ "zh": "Research Paper",
+ "en": "Research Paper Deck",
+ "note": "Convert a supplied research paper into a figure-first 16:9 HTML deck with traceable captions, explicit sources, calibrated claims, and a problem-to-evidence nar",
+ "kind": "academic",
+ "meta": {
+  "title": "让协作像拼图一样简单",
+  "by": "小马",
+  "date": "2026-10"
+ },
+ "theme": {
+  "bg": "#f5ede0",
+  "surface": "#fffdf8",
+  "ink": "#1c1917",
+  "muted": "#5b6b7a",
+  "accent": "#ea580c",
+  "accentInk": "#ffffff",
+  "accent2": "#0f766e",
+  "radius": "16px",
+  "font": "sans",
+  "fontDisplay": "sans",
+  "dark": false,
+  "band": false
+ },
+ "slides": [
+  {
+   "layout": "cover",
+   "kicker": "2026",
+   "title": "让协作像拼图一样简单",
+   "sub": "任务、文档、讨论，一块板上看全。"
+  },
+  {
+   "layout": "toc",
+   "title": "目录",
+   "items": [
+    "现状",
+    "方法",
+    "结果",
+    "计划"
+   ]
+  },
+  {
+   "layout": "section",
+   "number": "01",
+   "title": "现状",
+   "sub": "三个信号"
+  },
+  {
+   "layout": "section",
+   "number": "02",
+   "title": "方法",
+   "sub": "怎么做"
+  },
+  {
+   "layout": "quote",
+   "text": "结论必须有证据，证据必须可追溯。",
+   "by": "研究问题"
+  },
+  {
+   "layout": "chart",
+   "title": "实验组显著高于对照组",
+   "kind": "column",
+   "categories": [
+    "第一周",
+    "第二周",
+    "第三周",
+    "第四周"
+   ],
+   "series": [
+    {
+     "name": "实验组",
+     "values": [
+      12,
+      18,
+      26,
+      31
+     ]
+    },
+    {
+     "name": "对照组",
+     "values": [
+      10,
+      12,
+      14,
+      15
+     ]
+    }
+   ],
+   "takeaway": "第四周差异 2.1 倍"
+  },
+  {
+   "layout": "table",
+   "title": "样本与效应量",
+   "header": [
+    "指标",
+    "实验组",
+    "对照组",
+    "p"
+   ],
+   "rows": [
+    [
+     "样本量",
+     "128",
+     "131",
+     "—"
+    ],
+    [
+     "均值",
+     "42.1",
+     "20.3",
+     "<0.01"
+    ],
+    [
+     "效应量",
+     "0.81",
+     "—",
+     "—"
+    ]
+   ],
+   "highlightRow": 1
+  },
+  {
+   "layout": "bullets",
+   "title": "局限有三点，不改变结论",
+   "lead": "已知的边界",
+   "items": [
+    {
+     "title": "样本来源",
+     "text": "单一平台用户"
+    },
+    {
+     "title": "时间窗口",
+     "text": "四周"
+    },
+    {
+     "title": "自我报告",
+     "text": "部分指标为自报"
+    }
+   ]
+  },
+  {
+   "layout": "closing",
+   "title": "结论",
+   "sub": "效应稳定，可进入下一阶段",
+   "contacts": [
+    "小马 · 研究"
+   ]
+  }
+ ]
+}

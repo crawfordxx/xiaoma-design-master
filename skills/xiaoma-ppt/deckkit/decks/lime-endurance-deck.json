@@ -1,0 +1,135 @@
+{
+ "id": "lime-endurance-deck",
+ "zh": "Lime Endurance",
+ "en": "Lime Endurance Deck",
+ "note": "Create sports presentation pages with original warm outdoor photography, lime accents, oversized rounded canvases and frosted feature cards. Use this visual lan",
+ "kind": "product",
+ "meta": {
+  "title": "一条内容，多平台分发",
+  "by": "小马",
+  "date": "2026-10"
+ },
+ "theme": {
+  "bg": "#080a0b",
+  "surface": "#11161e",
+  "ink": "#ffffff",
+  "muted": "#9aa3ad",
+  "accent": "#bef264",
+  "accentInk": "#0a0a0a",
+  "accent2": "#38bdf8",
+  "radius": "28px",
+  "font": "sans",
+  "fontDisplay": "sans",
+  "dark": true,
+  "band": false
+ },
+ "slides": [
+  {
+   "layout": "cover",
+   "kicker": "2026",
+   "title": "一条内容，多平台分发",
+   "sub": "脚本、字幕、封面、发布计划都在一处。"
+  },
+  {
+   "layout": "toc",
+   "title": "目录",
+   "items": [
+    "现状",
+    "方法",
+    "结果",
+    "计划"
+   ]
+  },
+  {
+   "layout": "section",
+   "number": "01",
+   "title": "现状",
+   "sub": "三个信号"
+  },
+  {
+   "layout": "section",
+   "number": "02",
+   "title": "方法",
+   "sub": "怎么做"
+  },
+  {
+   "layout": "cards",
+   "title": "四个新能力",
+   "items": [
+    {
+     "icon": "sparkle",
+     "title": "脚本工作台",
+     "text": "钩子、逐字稿、分镜同屏"
+    },
+    {
+     "icon": "sparkle",
+     "title": "自动字幕",
+     "text": "逐字时间戳，可导出 SRT"
+    },
+    {
+     "icon": "sparkle",
+     "title": "封面生成",
+     "text": "按平台规格一键出图"
+    },
+    {
+     "icon": "sparkle",
+     "title": "发布日历",
+     "text": "按平台排期并提醒"
+    }
+   ]
+  },
+  {
+   "layout": "chart",
+   "title": "上线后周活持续上升",
+   "kind": "line",
+   "categories": [
+    "W1",
+    "W2",
+    "W3",
+    "W4",
+    "W5",
+    "W6"
+   ],
+   "series": [
+    {
+     "name": "周活",
+     "values": [
+      12,
+      18,
+      15,
+      26,
+      31,
+      42
+     ]
+    }
+   ],
+   "takeaway": "第六周是第一周的 3.5 倍"
+  },
+  {
+   "layout": "steps",
+   "title": "路线图",
+   "items": [
+    {
+     "title": "本月",
+     "text": "开放公测"
+    },
+    {
+     "title": "下月",
+     "text": "接入主流工具"
+    },
+    {
+     "title": "季度末",
+     "text": "推出团队版"
+    }
+   ]
+  },
+  {
+   "layout": "closing",
+   "title": "下一步",
+   "sub": "本周开始公测招募",
+   "contacts": [
+    "小马 · 产品"
+   ]
+  }
+ ]
+}

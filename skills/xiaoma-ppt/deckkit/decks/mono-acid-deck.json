@@ -1,0 +1,130 @@
+{
+ "id": "mono-acid-deck",
+ "zh": "Mono Acid",
+ "en": "Mono Acid Deck",
+ "note": "Create premium monochrome proposal slides with oversized neutral typography, obsidian and glass sculpture, acid-yellow cards, asymmetric modular layouts and edi",
+ "kind": "agency",
+ "meta": {
+  "title": "一条内容，多平台分发",
+  "by": "小马",
+  "date": "2026-10"
+ },
+ "theme": {
+  "bg": "#0e1015",
+  "surface": "#161a21",
+  "ink": "#f8fafc",
+  "muted": "#9aa3ad",
+  "accent": "#ffe600",
+  "accentInk": "#0a0a0a",
+  "accent2": "#38bdf8",
+  "radius": "16px",
+  "font": "mono",
+  "fontDisplay": "mono",
+  "dark": true,
+  "band": false
+ },
+ "slides": [
+  {
+   "layout": "cover",
+   "kicker": "2026",
+   "title": "一条内容，多平台分发",
+   "sub": "脚本、字幕、封面、发布计划都在一处。"
+  },
+  {
+   "layout": "toc",
+   "title": "目录",
+   "items": [
+    "现状",
+    "方法",
+    "结果",
+    "计划"
+   ]
+  },
+  {
+   "layout": "section",
+   "number": "01",
+   "title": "现状",
+   "sub": "三个信号"
+  },
+  {
+   "layout": "section",
+   "number": "02",
+   "title": "方法",
+   "sub": "怎么做"
+  },
+  {
+   "layout": "cards",
+   "title": "四个阶段，每阶段一个交付物",
+   "items": [
+    {
+     "icon": "search",
+     "title": "调研",
+     "text": "用户访谈与竞品拆解"
+    },
+    {
+     "icon": "layers",
+     "title": "策略",
+     "text": "定位与信息架构"
+    },
+    {
+     "icon": "zap",
+     "title": "设计",
+     "text": "视觉系统与关键页面"
+    },
+    {
+     "icon": "rocket",
+     "title": "落地",
+     "text": "开发协同与验收"
+    }
+   ]
+  },
+  {
+   "layout": "compare",
+   "title": "两种方案，推荐 B",
+   "left": {
+    "title": "方案 A",
+    "items": [
+     "保守",
+     "周期短",
+     "预算低"
+    ]
+   },
+   "right": {
+    "title": "方案 B",
+    "items": [
+     "大胆",
+     "周期长",
+     "预算高"
+    ]
+   },
+   "verdict": "方案 B 更有记忆点，推荐"
+  },
+  {
+   "layout": "bullets",
+   "title": "团队四人，各管一段",
+   "lead": "每周同步一次",
+   "items": [
+    {
+     "title": "策略",
+     "text": "十年品牌经验"
+    },
+    {
+     "title": "设计",
+     "text": "两套获奖作品"
+    },
+    {
+     "title": "技术",
+     "text": "前后端全栈"
+    }
+   ]
+  },
+  {
+   "layout": "closing",
+   "title": "下一步",
+   "sub": "本周确认方案与排期",
+   "contacts": [
+    "小马 · 创意总监"
+   ]
+  }
+ ]
+}
