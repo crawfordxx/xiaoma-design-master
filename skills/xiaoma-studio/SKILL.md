@@ -26,7 +26,7 @@ B-roll 镜头库（`<skill>/broll`）用的是同一个引擎，字体和 GSAP �
 ## 工作流（不要跳步）
 
 1. **Brief**：弄清楚主题、时长、画幅（16:9 / 9:16 / 1:1）、受众、有没有品牌素材 / 音乐 / 旁白。缺的按默认值来，不要卡住（默认值：16:9、30–60 秒、纯音乐 + 字幕叙事）。
-2. **选风格原型**：从 `references/aesthetics.md` 的 10 个原型里选一个，整片只用这一个。题材和原型的对应关系见同一文档开头的选型表。用户点名某种动效风格（等轴、像素、Synthwave、综艺花字……）时，改用 `references/mg-styles.md` 的风格卡。
+2. **选风格原型**：从 `references/aesthetics.md` 的 10 个原型里选一个，整片只用这一个。题材和原型的对应关系见同一文档开头的选型表。用户点名某种动效风格（等轴、像素、Synthwave、综艺花字……）时，改用 `references/mg-styles.md` 的风格卡。做的是 30–60 秒带旁白 / 配乐节奏的故事片、发布片时，选 `references/story-styles-*.md` 的 30 张故事片风格卡之一，或直接用 `story/` 里现成的纸片剪贴 / 毛绒剧组引擎（分镜 JSON 驱动，不用从零写画面）。
 3. **写 STORYBOARD.md**：按 `templates/STORYBOARD.md` 写。要有一句话 logline、钩子、按拍排的镜头表、每个镜头要让观众「读到」什么、转场、首尾怎么呼应。写完先对照 `references/storyboard.md` 的检查表自查。有用户在场时，先给用户看分镜。
 4. **搭合成**：`node engine/init.mjs <项目目录> video|slides` 建一个自包含项目（模板 + 运行时 + STORYBOARD.md），只改内容和镜头函数，不改 engine。动效写法见 `references/motion.md`，引擎 API 和坑见 `references/code-rules.md`。
 5. **拼图自检循环**（最关键的一步）：
@@ -113,6 +113,8 @@ node <skill>/broll/scripts/create.mjs --shot <镜头id> --out <项目>/01 --data
 | 选风格、配色、字体、版式、手机可读字号 | `references/aesthetics.md` |
 | 用户点名某种动效风格；17 张风格卡和写新风格卡的模板 | `references/mg-styles.md` |
 | 按风格卡直接开工的完整提示词（17 份，可整段发给模型或子 agent） | `references/mg-prompts/` |
+| 故事片 / 品牌开场 / 发布片风格（30 张卡，卡 18–47，各带完整提示词） | `references/story-styles-1.md`、`story-styles-2.md`、`story-styles-3.md` |
+| 纸片剪贴 / 毛绒剧组两套故事片引擎（分镜 JSON → 预览 → 逐帧确定性渲染） | `story/README.md` |
 | 纸片 / 牛皮纸 / 黏土 / 毛毡 / 半调网点 / 剪刀白边的 SVG 滤镜链、阴影分层、纸面覆盖层、`--t` 局部循环 | `references/textures.md` |
 | 独立评委：评审提示词、7 维刻度、修改提示词、过线规则 | `references/jury.md` |
 | 写分镜、排节奏、选叙事结构（纪录片 / 闯关 / showreel / 发布片 / MV / 角色科普） | `references/storyboard.md` |

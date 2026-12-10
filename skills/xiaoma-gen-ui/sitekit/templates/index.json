@@ -1,0 +1,62 @@
+[
+ {
+  "id": "ember-ebike-store",
+  "zh": "Ember E-Bike Store",
+  "desc": "Build a premium electric-bike store with an orange photographic hero, bold condensed headings, dark photographic category cards and a dark component explorer that swaps close-up photos. Stone product ",
+  "size": 2527302
+ },
+ {
+  "id": "green-pharmacy-storefront",
+  "zh": "Green Pharmacy Storefront",
+  "desc": "Build a bright, trustworthy online pharmacy: a lime hero frame with a one-line navy headline, a pharmacist rising from the bottom edge and an upload-prescription card, then pastel category tiles, grey",
+  "size": 969920
+ },
+ {
+  "id": "gridpaper-beverage-brand",
+  "zh": "Grid-Paper Beverage Brand Site",
+  "desc": "Build a complete, shoppable brand website on warm grid paper: heavy condensed headlines, outlined cards with hard ink shadows, a rotated photo fan with stickers in the hero, and one playful color per ",
+  "size": 2514684
+ },
+ {
+  "id": "lime-frame-portfolio",
+  "zh": "Lime-Frame Designer Portfolio",
+  "desc": "Build a multi-page portfolio for a digital designer or small studio: a lime-green frame around one rounded white sheet, a calm three-column hero with a centred portrait card, social buttons and an ava",
+  "size": 1422827
+ },
+ {
+  "id": "marker-doodle-studio",
+  "zh": "Marker-Doodle Brand Studio",
+  "desc": "Build a loud, warm, hand-drawn website for a brand or packaging designer: cobalt, red and yellow marker accents on warm paper, a laughing cut-out portrait in a cobalt blob, colour-blocked service card",
+  "size": 1663070
+ },
+ {
+  "id": "mint-noir-saas",
+  "zh": "Mint Noir SaaS Site",
+  "desc": "Build a dark product marketing website for an AI or SaaS tool, with near-black graphite surfaces, a single mint accent and italic serif highlight words inside bold headlines. You get five connected pa",
+  "size": 158406
+ },
+ {
+  "id": "mono-designer-portfolio",
+  "zh": "Mono Designer Portfolio",
+  "desc": "Build a monochrome graphic-design portfolio on faint, tilted grid paper: a huge black display title beside a greyscale cut-out portrait, white-on-black label chips, a two-by-four poster grid and craft",
+  "size": 2626788
+ },
+ {
+  "id": "royal-blue-pet-store",
+  "zh": "Royal Blue Pet Store",
+  "desc": "Build a premium pet store with a royal-blue frame, blue serif headings, a golden-retriever hero, category tiles and seasonal banners. Filters, product variants, a mini cart, a refill planner and a dem",
+  "size": 1490404
+ },
+ {
+  "id": "sticker-gifting-app",
+  "zh": "Sticker Gifting App Landing",
+  "desc": "A warm, playful marketing site for a gifting or greeting-card app. Large black headlines sit on cream beside a phone hero with die-cut coral and yellow stickers, then full-bleed bands carry a card edi",
+  "size": 1472018
+ },
+ {
+  "id": "tracklane-devtool",
+  "zh": "Tracklane Devtool Landing",
+  "desc": "Build a complete developer-tool marketing site with a warm sand canvas, mint section bands, tight headlines and a quiet split hero beside a live product window. Workflow tabs, an evaluation path, secu",
+  "size": 835347
+ }
+]

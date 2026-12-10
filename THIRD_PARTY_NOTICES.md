@@ -89,3 +89,14 @@ WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN
 ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF
 OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
 ```
+
+## 可编辑演示引擎（skills/xiaoma-ppt/deckkit/framework/vendor）
+
+- PptxGenJS — MIT，许可全文见 `vendor/PptxGenJS-LICENSE.txt`
+- Lucide — ISC，许可全文见 `vendor/Lucide-LICENSE.txt`
+
+## 故事片引擎（skills/xiaoma-studio/story）
+
+- Lucide 图标节点数据 — ISC
+- Noto Sans SC（可变字体子集，`story/plush/engine/fonts`）— SIL Open Font License 1.1
+- 毛绒成员贴图与道具（`crew/`）— 随引擎一并引入，仅用于本引擎输出

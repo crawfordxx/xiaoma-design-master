@@ -1,0 +1,2074 @@
+<!doctype html>
+<!--
+  Mono Designer Portfolio: template and visual blueprint.
+  Images load from images/<id>.webp next to this file; fonts load from the fontsource CDN.
+  Build a single self-contained file (images and fonts embedded) with: node scripts/inline-assets.mjs path/to/source.html path/to/index.html
+  Every REPLACE comment marks a content slot. Fill them, then delete the comments.
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<!-- REPLACE: page title, description and OG tags (designer name, discipline, city); also the data-title of every page section and SITE.name in the script -->
+<title>Jonas Ferreira | Graphic Design, Lisbon</title>
+<meta name="description" content="Jonas Ferreira designs posters, record sleeves and print editions for venues, festivals and independent labels from a small studio in Lisbon.">
+<meta name="theme-color" content="#e6e6e3">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Jonas Ferreira | Graphic Design">
+<meta property="og:description" content="Posters, record sleeves and print editions from a small studio in Lisbon.">
+<meta property="og:site_name" content="Jonas Ferreira">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231c1c1b'/%3E%3Cpath d='M23 16h10v24c0 6-4 9-9.5 9-3 0-5.5-.8-7.5-2.4l2.6-6.6c1.1.9 2.4 1.4 3.7 1.4 1.8 0 2.7-1.1 2.7-3.4z' fill='%23f4f4f1'/%3E%3Crect x='38' y='16' width='10' height='10' fill='%23f4f4f1'/%3E%3C/svg%3E">
+<script>document.documentElement.classList.add('js');</script>
+<style>
+/* =========================================================================
+   FONTS  (fontsource CDN; in a framework use the @fontsource-variable packages or next/font/google)
+   ========================================================================= */
+@font-face { font-family: "Schibsted Grotesk"; src: url(https://cdn.jsdelivr.net/fontsource/fonts/schibsted-grotesk:vf@latest/latin-wght-normal.woff2) format("woff2"); font-weight: 400 900; font-style: normal; font-display: swap; }
+@font-face { font-family: "Geist Mono"; src: url(https://cdn.jsdelivr.net/fontsource/fonts/geist-mono:vf@latest/latin-wght-normal.woff2) format("woff2"); font-weight: 100 900; font-style: normal; font-display: swap; }
+
+/* =========================================================================
+   TOKENS
+   Greyscale interface only. Colour enters exclusively through the work.
+   ========================================================================= */
+:root {
+  --paper: #e6e6e3;          /* page ground: pale grey paper, a hair warm */
+  --paper-2: #eeeeeb;        /* lighter panels, inputs */
+  --paper-3: #f7f7f5;        /* raised paper: cards, frames */
+  --ink: #1c1c1b;            /* headings, buttons, active states */
+  --ink-2: #2a2a28;          /* label chips, tool tiles, dark band */
+  --ink-3: #3a3a37;          /* hover on dark surfaces */
+  --muted: #52524e;          /* body copy (7.0:1 on paper) */
+  --soft: #63635e;           /* meta, captions (4.9:1 on paper) */
+  --on-ink: #f4f4f1;         /* text on dark surfaces */
+  --on-ink-soft: #b4b4ae;    /* secondary text on dark */
+  --line: rgba(28, 28, 27, .12);
+  --line-strong: rgba(28, 28, 27, .26);
+  --grid: rgba(255, 255, 255, .66);
+  --danger: #8f2d1f;         /* form errors only: a dark brick that reads as ink */
+
+  --font: "Schibsted Grotesk", "Helvetica Neue", Arial, system-ui, sans-serif;
+  --mono: "Geist Mono", ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+
+  --wrap: 1320px;
+  --gutter: clamp(20px, 4vw, 48px);
+  --section: clamp(88px, 10vw, 152px);
+  --header-h: 72px;
+
+  --r-paper: 0;              /* posters, photos, panels: square like paper */
+  --r-ctl: 3px;              /* buttons, inputs, chips */
+  --r-tile: 14px;            /* tool tiles only */
+
+  --shadow-poster: 0 1px 1px rgba(30, 30, 26, .06), 0 8px 14px -8px rgba(30, 30, 26, .16), 0 30px 44px -26px rgba(30, 30, 26, .42);
+  --shadow-poster-hover: 0 2px 2px rgba(30, 30, 26, .06), 0 16px 24px -12px rgba(30, 30, 26, .20), 0 44px 60px -30px rgba(30, 30, 26, .50);
+  --shadow-sheet: 0 1px 2px rgba(30, 30, 26, .08), 0 20px 50px -24px rgba(30, 30, 26, .35);
+
+  --ease-out: cubic-bezier(.22, 1, .36, 1);
+  --ease-in-out: cubic-bezier(.77, 0, .175, 1);
+  --t-fast: 160ms;
+  --t-med: 280ms;
+  --t-slow: 700ms;
+}
+
+/* =========================================================================
+   BASE
+   ========================================================================= */
+*, *::before, *::after { box-sizing: border-box; }
+html { background: var(--paper); -webkit-text-size-adjust: 100%; text-size-adjust: 100%; scroll-padding-top: calc(var(--header-h) + 16px); }
+body {
+  margin: 0; min-height: 100vh; min-height: 100svh; background: var(--paper); color: var(--ink);
+  font-family: var(--font); font-size: 17px; line-height: 1.6; font-weight: 400;
+  font-feature-settings: "ss01", "cv11"; -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden; position: relative; isolation: isolate;
+}
+/* Grid paper: faint white hairlines tilted about nine degrees (atan 1/6), printed
+   on the sheet so they scroll with the page. The 700px tile is exactly periodic,
+   so it repeats without seams and costs one small SVG instead of a rotated layer. */
+body {
+  background-color: var(--paper);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='700' height='700' viewBox='0 0 37 37'%3E%3Cpath d='M-2 -5.8333L39 -12.6667M-2 0.3333L39 -6.5000M-2 6.5000L39 -0.3333M-2 12.6667L39 5.8333M-2 18.8333L39 12.0000M-2 25.0000L39 18.1667M-2 31.1667L39 24.3333M-2 37.3333L39 30.5000M-2 43.5000L39 36.6667M-2 49.6667L39 42.8333M-6.5000 -2L0.3333 39M-0.3333 -2L6.5000 39M5.8333 -2L12.6667 39M12.0000 -2L18.8333 39M18.1667 -2L25.0000 39M24.3333 -2L31.1667 39M30.5000 -2L37.3333 39M36.6667 -2L43.5000 39M42.8333 -2L49.6667 39M49.0000 -2L55.8333 39' fill='none' stroke='white' stroke-opacity='.66' stroke-width='.08'/%3E%3C/svg%3E");
+  background-size: 700px 700px; background-position: 50% -40px;
+}
+/* Soft daylight falling on the top of the sheet */
+body::before {
+  content: ""; position: absolute; left: 0; right: 0; top: 0; height: 1100px; z-index: -1; pointer-events: none;
+  background: radial-gradient(1100px 620px at 50% -8%, rgba(255, 255, 255, .55), transparent 70%);
+}
+.grain { position: absolute; inset: 0; z-index: -1; pointer-events: none; opacity: .32; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.1 0 0 0 0 0.1 0 0 0 0 0.1 0 0 0 .11 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"); }
+
+img { display: block; max-width: 100%; height: auto; }
+a { color: inherit; text-decoration: none; }
+button, input, select, textarea { font: inherit; color: inherit; }
+button { cursor: pointer; background: none; border: 0; padding: 0; }
+h1, h2, h3, h4, p, ul, ol, dl, dd, figure, blockquote { margin: 0; }
+ul, ol { padding: 0; list-style: none; }
+h1, h2, h3 { text-wrap: balance; }
+p { text-wrap: pretty; }
+::selection { background: var(--ink); color: var(--on-ink); }
+:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; border-radius: 2px; }
+.on-ink :focus-visible, .on-ink:focus-visible { outline-color: var(--on-ink); }
+[hidden] { display: none !important; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+.skip { position: fixed; top: 12px; left: 12px; z-index: 100; padding: 12px 16px; background: var(--ink); color: var(--on-ink); border-radius: var(--r-ctl); transform: translateY(-160%); transition: transform var(--t-fast) var(--ease-out); }
+.skip:focus { transform: none; }
+.ic { width: 1em; height: 1em; flex: none; stroke: currentColor; fill: none; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; }
+.num { font-variant-numeric: tabular-nums; }
+
+.wrap { width: 100%; max-width: var(--wrap); margin-inline: auto; padding-inline: var(--gutter); }
+.section { padding-block: var(--section); }
+.section + .section { padding-top: 0; }
+
+/* =========================================================================
+   TYPE
+   ========================================================================= */
+.display { font-weight: 900; letter-spacing: -.055em; line-height: .84; }
+.h1 { font-size: clamp(38px, 4.7vw, 68px); font-weight: 800; letter-spacing: -.045em; line-height: .98; max-width: 16ch; }
+.h2 { font-size: clamp(32px, 3.9vw, 56px); font-weight: 800; letter-spacing: -.036em; line-height: 1; }
+.h3 { font-size: clamp(21px, 1.7vw, 25px); font-weight: 700; letter-spacing: -.018em; line-height: 1.15; }
+.lead { font-size: clamp(19px, 1.55vw, 22px); line-height: 1.45; color: var(--muted); max-width: 52ch; }
+.body { color: var(--muted); max-width: 64ch; }
+.body strong, .lead strong { color: var(--ink); font-weight: 650; }
+.small { font-size: 14px; line-height: 1.5; }
+.mono { font-family: var(--mono); font-size: 12.5px; letter-spacing: .01em; }
+.meta { font-family: var(--mono); font-size: 12px; letter-spacing: .06em; text-transform: uppercase; color: var(--soft); }
+
+/* Label chips: every section title is white type on a dark chip */
+.chip-label {
+  display: inline-block; background: var(--ink-2); color: var(--on-ink);
+  font-size: clamp(22px, 2.15vw, 31px); font-weight: 780; letter-spacing: -.024em; line-height: 1;
+  padding: .36em .62em .42em; border-radius: 2px; box-shadow: 0 10px 24px -16px rgba(20, 20, 18, .55);
+}
+.chip-label.is-sm { font-size: clamp(18px, 1.5vw, 21px); }
+/* Meta chips: hairline-bordered facts */
+.chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.chip {
+  display: inline-flex; align-items: center; gap: 8px; min-height: 34px; padding: 6px 12px;
+  border: 1px solid var(--line-strong); border-radius: var(--r-ctl); background: rgba(247, 247, 245, .5);
+  font-size: 12px; font-weight: 650; letter-spacing: .1em; text-transform: uppercase; color: var(--ink);
+}
+.chip .live { width: 7px; height: 7px; border-radius: 50%; background: var(--ink); position: relative; }
+.chip .live::after { content: ""; position: absolute; inset: -4px; border-radius: 50%; border: 1px solid var(--ink); opacity: 0; animation: ping 2.6s var(--ease-out) infinite; }
+@keyframes ping { 0% { transform: scale(.4); opacity: .7; } 70%, 100% { transform: scale(1.5); opacity: 0; } }
+
+/* =========================================================================
+   BUTTONS & LINKS
+   ========================================================================= */
+.btn {
+  --bg: var(--ink); --fg: var(--on-ink); --bd: var(--ink);
+  display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 50px; padding: 0 22px;
+  background: var(--bg); color: var(--fg); border: 1.5px solid var(--bd); border-radius: var(--r-ctl);
+  font-size: 15px; font-weight: 650; letter-spacing: -.005em; white-space: nowrap; position: relative; overflow: hidden;
+  transition: background-color var(--t-fast) ease, color var(--t-fast) ease, border-color var(--t-fast) ease, transform var(--t-fast) var(--ease-out);
+}
+.btn .ic { font-size: 17px; transition: transform var(--t-med) var(--ease-out); }
+.btn:hover { --bg: #0d0d0c; --bd: #0d0d0c; }
+.btn:hover .ic-go { transform: translateX(3px); }
+.btn:hover .ic-diag { transform: translate(2px, -2px); }
+.btn:active { transform: scale(.97); }
+.btn-ghost { --bg: transparent; --fg: var(--ink); --bd: var(--ink); }
+.btn-ghost:hover { --bg: var(--ink); --fg: var(--on-ink); --bd: var(--ink); }
+.btn-light { --bg: var(--on-ink); --fg: var(--ink); --bd: var(--on-ink); }
+.btn-light:hover { --bg: #fff; --bd: #fff; }
+.btn-ghost-light { --bg: transparent; --fg: var(--on-ink); --bd: rgba(244, 244, 241, .45); }
+.btn-ghost-light:hover { --bg: rgba(244, 244, 241, .08); --bd: var(--on-ink); }
+.btn-sm { min-height: 40px; padding: 0 16px; font-size: 14px; }
+.btn[disabled], .btn[aria-disabled="true"] { opacity: .45; pointer-events: none; }
+.btn.is-loading { pointer-events: none; }
+.btn.is-loading::after { content: ""; position: absolute; left: 0; bottom: 0; height: 2px; width: 40%; background: currentColor; animation: sweep 1s var(--ease-in-out) infinite; }
+@keyframes sweep { from { transform: translateX(-100%); } to { transform: translateX(260%); } }
+.btn-row { display: flex; flex-wrap: wrap; gap: 12px; }
+
+.link {
+  display: inline-flex; align-items: center; gap: 8px; font-weight: 650; padding-bottom: 4px;
+  background: linear-gradient(currentColor, currentColor) 0 100% / 100% 1.5px no-repeat; transition: background-size var(--t-med) var(--ease-out);
+}
+.link .ic { font-size: 16px; transition: transform var(--t-med) var(--ease-out); }
+.link:hover { background-size: 0% 1.5px; background-position: 100% 100%; }
+.link:hover .ic { transform: translate(2px, -2px); }
+
+/* =========================================================================
+   HEADER
+   ========================================================================= */
+.site-header { position: sticky; top: 0; z-index: 40; height: var(--header-h); }
+.site-header::before {
+  content: ""; position: absolute; inset: 0; background: rgba(230, 230, 227, .78);
+  -webkit-backdrop-filter: blur(16px) saturate(1.1); backdrop-filter: blur(16px) saturate(1.1);
+  border-bottom: 1px solid var(--line); opacity: 0; transition: opacity var(--t-med) ease;
+}
+.site-header.is-stuck::before { opacity: 1; }
+.site-header .wrap { position: relative; height: 100%; display: flex; align-items: center; gap: 24px; }
+.wordmark { display: inline-flex; align-items: baseline; gap: 12px; margin-right: auto; min-height: 44px; align-items: center; }
+.wordmark b { font-size: 19px; font-weight: 800; letter-spacing: -.03em; }
+.wordmark span { font-size: 11px; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; color: var(--soft); transform: translateY(1px); }
+.nav { display: flex; align-items: center; gap: 4px; }
+.nav a {
+  position: relative; display: inline-flex; align-items: center; min-height: 44px; padding: 0 14px;
+  font-size: 13px; font-weight: 650; letter-spacing: .12em; text-transform: uppercase; color: var(--muted);
+  transition: color var(--t-fast) ease;
+}
+.nav a::after { content: ""; position: absolute; left: 14px; right: 14px; bottom: 9px; height: 2px; background: var(--ink); transform: scaleX(0); transform-origin: right; transition: transform var(--t-med) var(--ease-out); }
+.nav a:hover { color: var(--ink); }
+.nav a:hover::after, .nav a[aria-current="page"]::after { transform: scaleX(1); transform-origin: left; }
+.nav a[aria-current="page"] { color: var(--ink); }
+.header-cta { margin-left: 12px; }
+.menu-btn { display: none; width: 46px; height: 46px; border: 1.5px solid var(--ink); border-radius: var(--r-ctl); align-items: center; justify-content: center; }
+.menu-btn .ic { font-size: 20px; }
+.menu-btn:active { transform: scale(.96); }
+
+/* Mobile sheet */
+.sheet { position: fixed; inset: 0; z-index: 60; display: grid; grid-template-rows: auto 1fr auto; background: var(--paper); padding: 0 var(--gutter) 28px; visibility: hidden; opacity: 0; transform: translateY(-8px); transition: opacity var(--t-med) var(--ease-out), transform var(--t-med) var(--ease-out), visibility 0s linear var(--t-med); }
+.sheet.is-open { visibility: visible; opacity: 1; transform: none; transition: opacity var(--t-med) var(--ease-out), transform var(--t-med) var(--ease-out), visibility 0s; }
+.sheet-top { height: var(--header-h); display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid var(--line); }
+.sheet-nav { display: flex; flex-direction: column; padding-top: 18px; }
+.sheet-nav a { display: flex; align-items: baseline; justify-content: space-between; padding: 12px 0; border-bottom: 1px solid var(--line); font-size: clamp(34px, 10vw, 46px); font-weight: 820; letter-spacing: -.04em; line-height: 1.05; }
+.sheet-nav a span { font-family: var(--mono); font-size: 12px; font-weight: 500; letter-spacing: .04em; color: var(--soft); }
+.sheet-nav a[aria-current="page"] { text-decoration: underline; text-decoration-thickness: 3px; text-underline-offset: 6px; }
+.sheet-foot { display: grid; gap: 14px; }
+.sheet-foot .btn { width: 100%; }
+
+/* =========================================================================
+   ROUTED PAGES
+   ========================================================================= */
+main { display: block; min-height: 60vh; }
+.page { outline: none; }
+.js .page.is-entering { opacity: 0; transform: translateY(10px); }
+.js .page.is-entered { opacity: 1; transform: none; transition: opacity 380ms var(--ease-out), transform 480ms var(--ease-out); }
+.js .page.is-leaving { opacity: 0; transform: translateY(-6px); transition: opacity 170ms ease, transform 170ms ease; }
+
+/* Reveal-on-scroll: visible by default, hidden only under .js until revealed */
+.js .rv { opacity: 0; transform: translateY(18px); }
+.js .rv.in { opacity: 1; transform: none; transition: opacity var(--t-slow) var(--ease-out), transform var(--t-slow) var(--ease-out); transition-delay: calc(var(--i, 0) * 70ms); }
+
+/* Page head (inner pages) */
+.page-head { padding-top: clamp(40px, 6vw, 88px); padding-bottom: clamp(48px, 6vw, 88px); }
+.page-head .chip-label { margin-bottom: clamp(22px, 2.6vw, 34px); }
+.page-head .h1 { margin-bottom: 26px; }
+.crumbs { display: flex; align-items: center; gap: 10px; font-size: 14px; color: var(--soft); margin-bottom: 30px; min-height: 44px; }
+.crumbs a { color: var(--ink); font-weight: 650; display: inline-flex; align-items: center; gap: 8px; min-height: 44px; }
+.crumbs a:hover { text-decoration: underline; text-underline-offset: 4px; }
+.crumbs .sep { width: 18px; height: 1px; background: var(--line-strong); }
+
+/* =========================================================================
+   HOME / HERO
+   ========================================================================= */
+/* Hero composition: a 300 px cut-out on the left, copy bottom-aligned
+   beside it, a 142 px display word, the name, a one-line role, two meta chips
+   and two buttons. Nothing else. */
+.hero { position: relative; display: grid; grid-template-columns: 300px minmax(0, 1fr); column-gap: 54px; align-items: end; padding-top: 40px; padding-bottom: 56px; }
+.hero-portrait { position: relative; width: 100%; max-width: 300px; }
+.portrait-cutout { position: relative; aspect-ratio: 2 / 3; mix-blend-mode: multiply; }
+.portrait-cutout img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 0; -webkit-mask-image: linear-gradient(to bottom, #000 60%, rgba(0, 0, 0, .5) 82%, transparent 98%); mask-image: linear-gradient(to bottom, #000 60%, rgba(0, 0, 0, .5) 82%, transparent 98%); }
+.hero-copy { min-width: 0; padding-bottom: 34px; }
+.hero-title { font-size: clamp(68px, 10vw, 142px); font-weight: 800; letter-spacing: -.05em; line-height: .9; margin: 0 0 0 -.02em; white-space: nowrap; }
+.hero-title .ch { display: inline-block; }
+.js .hero-title .ch { opacity: 0; transform: translateY(.3em) rotate(2deg); transform-origin: 0 100%; }
+.js .is-entered .hero-title .ch, .js .hero-title.play .ch { animation: rise 560ms var(--ease-out) forwards; animation-delay: calc(60ms + var(--i) * 28ms); }
+@keyframes rise { to { opacity: 1; transform: none; } }
+.hero-name { margin-top: .3em; font-size: clamp(26px, 3.3vw, 46px); font-weight: 600; letter-spacing: -.025em; line-height: 1.1; }
+.hero-role { margin-top: .4em; font-size: clamp(18px, 1.9vw, 26px); font-weight: 400; color: var(--muted); letter-spacing: .005em; line-height: 1.4; }
+.hero .chips { margin-top: 22px; gap: 10px; }
+.hero .btn-row { margin-top: 26px; }
+.hero .btn { min-height: 46px; padding: 0 20px; font-size: 14.5px; }
+.js .hero-in { opacity: 0; transform: translateY(10px); }
+.js .is-entered .hero-in { opacity: 1; transform: none; transition: opacity 480ms var(--ease-out), transform 480ms var(--ease-out); transition-delay: calc(220ms + var(--i, 0) * 60ms); }
+.js .hero-portrait .portrait-cutout { opacity: 0; transform: translateY(12px); }
+.js .is-entered .hero-portrait .portrait-cutout { opacity: 1; transform: none; transition: opacity 720ms var(--ease-out), transform 780ms var(--ease-out); transition-delay: 40ms; }
+
+/* About teaser + toolkit */
+.intro-grid { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 5fr); gap: clamp(40px, 7vw, 120px); align-items: start; }
+.intro-grid .chip-label { margin-bottom: 28px; }
+.intro-grid .lead { margin-bottom: 26px; }
+.tool-tiles { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 22px 14px; }
+.tool { display: grid; justify-items: center; gap: 10px; text-align: center; }
+.tool-ic { width: 64px; height: 64px; border-radius: var(--r-tile); background: var(--ink-2); color: var(--on-ink); display: grid; place-items: center; box-shadow: 0 1px 0 rgba(255, 255, 255, .08) inset, 0 12px 22px -14px rgba(20, 20, 18, .7); transition: transform var(--t-med) var(--ease-out); }
+.tool-ic .ic { font-size: 26px; stroke-width: 1.6; }
+.tool:hover .tool-ic { transform: translateY(-3px) rotate(-5deg); }
+.tool .tool-label { font-size: 13px; color: var(--muted); font-weight: 500; }
+
+/* Poster grid */
+.work-head { display: grid; justify-items: center; text-align: center; gap: 16px; margin-bottom: clamp(40px, 5vw, 64px); }
+.work-head p { color: var(--muted); }
+.poster-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: clamp(40px, 4vw, 56px) clamp(18px, 2.4vw, 34px); }
+.poster { display: block; position: relative; }
+.poster-frame { position: relative; aspect-ratio: 2 / 3; background: var(--pbg, #ddd); box-shadow: var(--shadow-poster); container-type: inline-size; overflow: hidden; transition: transform 520ms var(--ease-out), box-shadow 520ms var(--ease-out); }
+.poster-frame img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform 1100ms var(--ease-out); }
+.poster-frame::after { content: ""; position: absolute; inset: 0; pointer-events: none; background: linear-gradient(118deg, rgba(255, 255, 255, .10), rgba(255, 255, 255, 0) 38%), linear-gradient(to bottom, rgba(0, 0, 0, 0) 70%, rgba(0, 0, 0, .04)); box-shadow: inset 0 0 0 1px rgba(0, 0, 0, .05); }
+a.poster:hover .poster-frame, a.poster:focus-visible .poster-frame { transform: translateY(-6px); box-shadow: var(--shadow-poster-hover); }
+a.poster:hover .poster-frame img { transform: scale(1.03); }
+a.poster:active .poster-frame { transform: translateY(-3px) scale(.99); }
+a.poster:focus-visible { outline: none; }
+a.poster:focus-visible .poster-frame { outline: 2px solid var(--ink); outline-offset: 5px; }
+.poster-cap { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; column-gap: 10px; row-gap: 3px; align-items: baseline; margin-top: 18px; font-size: 16px; line-height: 1.25; }
+.poster-cap .idx { font-family: var(--mono); font-size: 12px; color: var(--soft); }
+.poster-cap .t { font-weight: 700; letter-spacing: -.015em; }
+.poster-cap .c { grid-column: 2; font-size: 11.5px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: var(--soft); }
+.poster-cap .go { font-size: 16px; opacity: 0; transform: translate(-4px, 4px); transition: opacity var(--t-fast) ease, transform var(--t-med) var(--ease-out); align-self: center; }
+a.poster:hover .poster-cap .go { opacity: 1; transform: none; }
+
+/* Poster type layer: live HTML type set on top of the artwork */
+.pt { position: absolute; left: 7cqw; right: 7cqw; color: var(--pt-ink); display: grid; gap: 3.4cqw; z-index: 1; }
+.pt--top { top: 6.5cqw; }
+.pt--bottom { bottom: 6.5cqw; }
+.pt--right { text-align: right; }
+.pt-title { font-size: var(--pt-size, 13.2cqw); font-weight: 900; line-height: .84; letter-spacing: -.055em; margin: 0; }
+.pt-title span { display: block; }
+.pt-meta { display: grid; grid-template-columns: 1fr 1fr; gap: 4cqw; padding-top: 2.4cqw; border-top: max(1px, .45cqw) solid currentColor; font-family: var(--mono); font-size: 2.7cqw; line-height: 1.32; letter-spacing: .02em; text-transform: uppercase; font-weight: 500; }
+.pt--right .pt-meta > :last-child { text-align: right; }
+.pt--bottom .pt-meta { order: 2; }
+.poster-frame.is-square, .poster-frame.is-story { aspect-ratio: 1 / 1; }
+.poster-frame.is-story { aspect-ratio: 9 / 16; }
+.poster-frame.is-square .pt, .poster-frame.is-story .pt { --pt-size: 12cqw; }
+.poster-frame.is-square .pt-title { font-size: 10.5cqw; }
+.poster-frame.is-mount { display: grid; place-items: center; }
+.poster-frame.is-mount::after { display: none; }
+.poster-frame.is-mount > .poster { width: 54%; }
+.poster-frame.is-mount > .poster .poster-frame { box-shadow: 0 2px 3px rgba(0, 0, 0, .12), 0 14px 24px -12px rgba(0, 0, 0, .4); }
+@container (max-width: 170px) { .pt-meta { display: none; } .pt { gap: 0; } }
+
+/* Feature: on the wall */
+.feature { display: grid; grid-template-columns: minmax(0, 8fr) minmax(0, 4fr); gap: clamp(28px, 4vw, 64px); align-items: end; }
+.photo { position: relative; overflow: hidden; background: var(--paper-2); box-shadow: var(--shadow-sheet); }
+.photo img { width: 100%; height: 100%; object-fit: cover; }
+.feature .photo { aspect-ratio: 3 / 2; }
+.feature-copy .chip-label { margin-bottom: 24px; }
+.feature-copy .h2 { margin-bottom: 18px; }
+.feature-copy .body { margin-bottom: 24px; }
+
+/* Service rows */
+.svc-head { display: grid; justify-items: start; gap: 18px; margin-bottom: 36px; }
+.svc-head p { color: var(--muted); max-width: 44ch; }
+.svc-rows { border-top: 1.5px solid var(--ink); }
+.svc-row { display: grid; grid-template-columns: 64px minmax(0, 3.2fr) minmax(0, 4fr) minmax(0, 1.6fr) 28px; align-items: center; gap: 20px; padding: 26px 0; border-bottom: 1px solid var(--line-strong); }
+.svc-row .n { font-family: var(--mono); font-size: 12.5px; color: var(--soft); }
+.svc-row .h3 { transition: transform var(--t-med) var(--ease-out); }
+.svc-row .d { color: var(--muted); }
+.svc-row .p { font-family: var(--mono); font-size: 13px; color: var(--ink); }
+.svc-row .ic { font-size: 20px; justify-self: end; transition: transform var(--t-med) var(--ease-out); }
+.svc-row:hover .h3 { transform: translateX(8px); }
+.svc-row:hover .ic { transform: translateX(4px); }
+
+/* Quote */
+.quote { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 8fr); gap: clamp(32px, 6vw, 96px); align-items: center; }
+.quote-poster { max-width: 280px; transform: rotate(-2.2deg); }
+.quote blockquote p { font-size: clamp(26px, 3vw, 42px); font-weight: 650; letter-spacing: -.028em; line-height: 1.16; max-width: 26ch; }
+.quote figcaption { margin-top: 26px; display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 6px 16px; align-items: baseline; justify-items: start; }
+.quote figcaption .link { grid-column: 1 / -1; margin-top: 16px; font-size: 15px; }
+.quote figcaption b { font-weight: 700; }
+.quote figcaption span { color: var(--soft); font-size: 15px; }
+
+/* Dark CTA band */
+.cta-band { background: var(--ink-2); color: var(--on-ink); position: relative; overflow: hidden; }
+.cta-band::before { content: ""; position: absolute; inset: -60%; background-image: linear-gradient(to right, rgba(255, 255, 255, .045) 1.5px, transparent 1.5px), linear-gradient(to bottom, rgba(255, 255, 255, .045) 1.5px, transparent 1.5px); background-size: 116px 116px; transform: rotate(-9deg); pointer-events: none; }
+.cta-band .wrap { position: relative; display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 32px 48px; align-items: end; padding-block: clamp(72px, 9vw, 128px); }
+.cta-band h2 { font-size: clamp(32px, 3.9vw, 56px); font-weight: 800; letter-spacing: -.04em; line-height: 1; max-width: 13ch; }
+.cta-band p { margin-top: 20px; color: var(--on-ink-soft); font-size: 18px; max-width: 44ch; }
+
+/* =========================================================================
+   FOOTER
+   ========================================================================= */
+.site-footer { padding-top: clamp(64px, 7vw, 96px); padding-bottom: 32px; }
+.footer-cols { display: grid; grid-template-columns: minmax(0, 4.4fr) minmax(0, 2fr) minmax(0, 2.4fr) minmax(0, 3fr); gap: 40px; padding-bottom: 56px; border-bottom: 1px solid var(--line-strong); }
+.footer-brand b { font-size: 22px; font-weight: 800; letter-spacing: -.03em; display: block; margin-bottom: 12px; }
+.footer-brand p { color: var(--muted); font-size: 15px; max-width: 36ch; }
+.footer-col h3 { font-size: 12px; font-weight: 650; letter-spacing: .14em; text-transform: uppercase; color: var(--soft); margin-bottom: 14px; }
+.footer-col li a, .footer-col li span { display: inline-flex; min-height: 34px; align-items: center; font-size: 15px; color: var(--muted); transition: color var(--t-fast) ease; }
+.footer-col li a:hover, .footer-copy:hover { color: var(--ink); }
+.footer-copy { display: inline-flex; align-items: center; gap: 9px; min-height: 34px; font-size: 15px; color: var(--muted); text-align: left; transition: color var(--t-fast) ease; }
+.footer-copy .ic, .fc .ic { font-size: 15px; opacity: .7; }
+.fc { display: inline-flex; align-items: center; gap: 9px; min-height: 34px; font-size: 15px; color: var(--muted); }
+.news { margin-top: 26px; }
+.news label { display: block; font-size: 14px; font-weight: 650; margin-bottom: 8px; }
+.news-row { display: flex; gap: 8px; max-width: 380px; }
+.news-row .field-input { flex: 1; min-width: 0; }
+.news .hint { margin-top: 8px; font-size: 13px; color: var(--soft); min-height: 20px; }
+.news .hint.is-error { color: var(--danger); }
+.footer-base { display: flex; flex-wrap: wrap; gap: 12px 24px; align-items: center; justify-content: space-between; padding-top: 24px; font-size: 14px; color: var(--soft); }
+.footer-base nav { display: flex; gap: 20px; flex-wrap: wrap; }
+.footer-base a { display: inline-flex; align-items: center; gap: 8px; min-height: 40px; color: var(--muted); }
+.footer-base a:hover, .footer-base button:hover { color: var(--ink); }
+.to-top { display: inline-flex; align-items: center; gap: 8px; min-height: 40px; font-weight: 650; color: var(--ink); }
+.to-top .ic { transition: transform var(--t-med) var(--ease-out); }
+.to-top:hover .ic { transform: translateY(-3px); }
+
+/* =========================================================================
+   FORMS
+   ========================================================================= */
+.field { display: grid; gap: 8px; align-content: start; }
+.field > label, .field > .label { font-size: 14px; font-weight: 650; color: var(--ink); }
+.field .opt { font-weight: 400; color: var(--soft); }
+.field-input { width: 100%; min-height: 50px; padding: 12px 14px; border: 1.5px solid var(--line-strong); border-radius: var(--r-ctl); background: var(--paper-3); font-size: 16px; color: var(--ink); transition: border-color var(--t-fast) ease, box-shadow var(--t-fast) ease, background-color var(--t-fast) ease; }
+.field-input::placeholder { color: #7a7a75; }
+.field-input:hover { border-color: rgba(28, 28, 27, .45); }
+.field-input:focus { outline: none; border-color: var(--ink); box-shadow: 0 0 0 3px rgba(28, 28, 27, .14); background: #fff; }
+textarea.field-input { min-height: 150px; resize: vertical; line-height: 1.5; }
+select.field-input { appearance: none; -webkit-appearance: none; padding-right: 44px; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24' fill='none' stroke='%231c1c1b' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E"); background-repeat: no-repeat; background-position: right 14px center; background-size: 18px; }
+.field-input[aria-invalid="true"] { border-color: var(--danger); box-shadow: 0 0 0 3px rgba(143, 45, 31, .12); }
+.field .err { display: none; align-items: center; gap: 6px; font-size: 13.5px; color: var(--danger); font-weight: 550; }
+.field .err .ic { font-size: 15px; }
+.field.has-error .err { display: flex; }
+.field .help { font-size: 13px; color: var(--soft); display: flex; justify-content: space-between; gap: 12px; }
+.seg { display: flex; flex-wrap: wrap; gap: 8px; }
+.seg button { min-height: 44px; padding: 0 16px; border: 1.5px solid var(--line-strong); border-radius: var(--r-ctl); background: rgba(247, 247, 245, .6); font-size: 14px; font-weight: 600; transition: background-color var(--t-fast) ease, color var(--t-fast) ease, border-color var(--t-fast) ease, transform var(--t-fast) var(--ease-out); }
+.seg button:hover { border-color: var(--ink); }
+.seg button:active { transform: scale(.97); }
+.seg button[aria-checked="true"], .seg button[aria-pressed="true"] { background: var(--ink); color: var(--on-ink); border-color: var(--ink); }
+
+/* Toast */
+.toast { position: fixed; left: 50%; bottom: 24px; z-index: 80; display: inline-flex; align-items: center; gap: 10px; padding: 12px 18px; background: var(--ink); color: var(--on-ink); border-radius: var(--r-ctl); font-size: 14px; font-weight: 600; box-shadow: 0 18px 40px -18px rgba(0, 0, 0, .6); transform: translate(-50%, 16px); opacity: 0; pointer-events: none; transition: opacity var(--t-med) var(--ease-out), transform var(--t-med) var(--ease-out); }
+.toast.is-on { opacity: 1; transform: translate(-50%, 0); }
+.toast .ic { font-size: 16px; }
+
+/* =========================================================================
+   ABOUT
+   ========================================================================= */
+.about-cols { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 6fr); gap: clamp(40px, 6vw, 104px); align-items: start; }
+.framed { background: var(--paper-3); padding: clamp(10px, 1.2vw, 16px) clamp(10px, 1.2vw, 16px) 0; box-shadow: var(--shadow-sheet); transform: rotate(-1.4deg); }
+.framed img { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; filter: grayscale(1) contrast(1.04); }
+.framed figcaption { padding: 14px 4px 16px; font-family: var(--mono); font-size: 12px; color: var(--soft); }
+.about-text .body + .body { margin-top: 18px; }
+.facts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); margin-top: 36px; border-top: 1.5px solid var(--ink); }
+.facts div { padding: 16px 16px 16px 0; border-bottom: 1px solid var(--line-strong); }
+.facts dt { font-size: 12px; font-weight: 650; letter-spacing: .12em; text-transform: uppercase; color: var(--soft); margin-bottom: 4px; }
+.facts dd { font-weight: 650; }
+.timeline { border-top: 1.5px solid var(--ink); margin-top: 32px; }
+.tl-row { display: grid; grid-template-columns: 110px minmax(0, 4fr) minmax(0, 5fr); gap: 24px; padding: 24px 0; border-bottom: 1px solid var(--line-strong); align-items: baseline; }
+.tl-row .y { font-family: var(--mono); font-size: 14px; }
+.tl-row .r b { display: block; font-size: 19px; font-weight: 700; letter-spacing: -.012em; }
+.tl-row .r span { color: var(--soft); font-size: 15px; }
+.tl-row p { color: var(--muted); }
+.two-col { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(40px, 6vw, 104px); align-items: start; }
+.two-col .chip-label { margin-bottom: 28px; }
+.checks { display: grid; gap: 14px; }
+.checks li { display: grid; grid-template-columns: 26px minmax(0, 1fr); gap: 10px; color: var(--muted); }
+.checks li .ic { font-size: 18px; color: var(--ink); margin-top: 4px; stroke-width: 2; }
+.values { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr) minmax(0, 1fr); gap: 20px; margin-top: 32px; }
+.value { padding: 30px 28px 32px; background: rgba(247, 247, 245, .62); border: 1px solid var(--line); }
+.value:first-child { background: var(--ink-2); color: var(--on-ink); border-color: var(--ink-2); }
+.value:first-child p { color: var(--on-ink-soft); }
+.value:first-child .vi { background: var(--on-ink); color: var(--ink); }
+.vi { width: 46px; height: 46px; border-radius: 12px; background: var(--ink-2); color: var(--on-ink); display: grid; place-items: center; margin-bottom: 36px; }
+.vi .ic { font-size: 21px; }
+.value h3 { margin-bottom: 10px; }
+.value p { color: var(--muted); font-size: 16px; }
+.colophon { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); gap: 40px; padding: 32px 0; border-top: 1px solid var(--line-strong); border-bottom: 1px solid var(--line-strong); }
+.colophon .spec { font-size: clamp(34px, 3.9vw, 56px); font-weight: 800; letter-spacing: -.045em; line-height: .95; }
+.colophon .spec.mono-spec { font-family: var(--mono); font-weight: 400; font-size: clamp(22px, 2.2vw, 30px); letter-spacing: -.01em; margin-top: 16px; }
+
+/* =========================================================================
+   WORK INDEX
+   ========================================================================= */
+.toolbar { position: sticky; top: var(--header-h); z-index: 20; display: flex; flex-wrap: wrap; align-items: center; gap: 14px 20px; padding: 14px 0; margin-bottom: 44px; background: linear-gradient(var(--paper) 72%, rgba(230, 230, 227, 0)); }
+.filters { display: flex; flex-wrap: wrap; gap: 8px; }
+.filters button { display: inline-flex; align-items: center; gap: 8px; min-height: 42px; padding: 0 14px; border: 1.5px solid var(--line-strong); border-radius: var(--r-ctl); background: rgba(247, 247, 245, .7); font-size: 13px; font-weight: 650; letter-spacing: .08em; text-transform: uppercase; transition: background-color var(--t-fast) ease, color var(--t-fast) ease, border-color var(--t-fast) ease, transform var(--t-fast) var(--ease-out); }
+.filters button sup { font-family: var(--mono); font-size: 10.5px; letter-spacing: 0; font-weight: 500; opacity: .7; top: 0; }
+.filters button:hover { border-color: var(--ink); }
+.filters button:active { transform: scale(.97); }
+.filters button[aria-pressed="true"] { background: var(--ink); color: var(--on-ink); border-color: var(--ink); }
+.tool-right { margin-left: auto; display: flex; align-items: center; gap: 10px; }
+.search { position: relative; }
+.search .ic { position: absolute; left: 13px; top: 50%; transform: translateY(-50%); font-size: 17px; color: var(--soft); pointer-events: none; }
+.search input { min-height: 44px; width: 240px; padding: 8px 12px 8px 38px; }
+.viewtog { display: inline-flex; border: 1.5px solid var(--line-strong); border-radius: var(--r-ctl); padding: 3px; background: rgba(247, 247, 245, .7); }
+.viewtog button { width: 40px; height: 36px; display: grid; place-items: center; border-radius: 2px; color: var(--soft); transition: background-color var(--t-fast) ease, color var(--t-fast) ease; }
+.viewtog button .ic { font-size: 18px; }
+.viewtog button[aria-pressed="true"] { background: var(--ink); color: var(--on-ink); }
+.count { font-family: var(--mono); font-size: 12.5px; color: var(--soft); white-space: nowrap; }
+.empty { display: grid; justify-items: center; text-align: center; gap: 14px; padding: 72px 20px; border: 1.5px dashed var(--line-strong); }
+.empty .h3 { max-width: 30ch; }
+.empty p { color: var(--muted); max-width: 44ch; }
+.index-view { display: grid; grid-template-columns: minmax(0, 8fr) minmax(0, 3.4fr); gap: clamp(28px, 4vw, 64px); align-items: start; }
+.index-list { border-top: 1.5px solid var(--ink); }
+.ix-row { display: grid; grid-template-columns: 52px minmax(0, 3fr) minmax(0, 2.6fr) minmax(0, 1.4fr) 60px 22px; gap: 16px; align-items: center; min-height: 72px; padding: 12px 0; border-bottom: 1px solid var(--line-strong); transition: background-color var(--t-fast) ease, padding var(--t-med) var(--ease-out); }
+.ix-row .n, .ix-row .y { font-family: var(--mono); font-size: 13px; color: var(--soft); }
+.ix-row .t { font-size: clamp(20px, 1.8vw, 26px); font-weight: 750; letter-spacing: -.025em; transition: transform var(--t-med) var(--ease-out); }
+.ix-row .cl { color: var(--muted); font-size: 15px; }
+.ix-row .ct { font-size: 12px; font-weight: 650; letter-spacing: .1em; text-transform: uppercase; color: var(--soft); }
+.ix-row .ic { font-size: 18px; opacity: .35; transition: opacity var(--t-fast) ease, transform var(--t-med) var(--ease-out); }
+.ix-row:hover .t, .ix-row:focus-visible .t, .ix-row.is-hot .t { transform: translateX(8px); }
+.ix-row:hover .ic, .ix-row.is-hot .ic { opacity: 1; transform: translate(2px, -2px); }
+.ix-preview { position: sticky; top: calc(var(--header-h) + 96px); }
+.ix-preview .poster-frame { transition: none; }
+.ix-preview > p { margin-top: 16px; font-size: 14px; color: var(--muted); }
+.archive-note { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px 32px; margin-top: clamp(56px, 6vw, 88px); padding: 28px 0; border-top: 1.5px solid var(--ink); border-bottom: 1px solid var(--line-strong); }
+.archive-note p { font-size: 19px; font-weight: 600; letter-spacing: -.012em; max-width: 52ch; }
+
+/* =========================================================================
+   PROJECT DETAIL
+   ========================================================================= */
+.case { padding-top: clamp(28px, 4vw, 56px); }
+.case-grid { display: grid; grid-template-columns: minmax(0, 5.6fr) minmax(0, 6.4fr); gap: clamp(36px, 6vw, 104px); align-items: start; }
+.case-poster { position: sticky; top: calc(var(--header-h) + 28px); }
+.case-poster > * { width: min(100%, calc((100svh - var(--header-h) - 120px) * .6667)); }
+.case-poster .zoom-hint { margin-top: 14px; display: flex; justify-content: space-between; font-family: var(--mono); font-size: 12px; color: var(--soft); }
+.case-info .chips { margin-bottom: 22px; }
+.case-info .h1 { font-size: clamp(36px, 4.4vw, 62px); margin-bottom: 18px; }
+.case-meta { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); margin: 40px 0 8px; border-top: 1.5px solid var(--ink); }
+.case-meta div { padding: 14px 16px 14px 0; border-bottom: 1px solid var(--line-strong); }
+.case-meta dt { font-size: 12px; font-weight: 650; letter-spacing: .12em; text-transform: uppercase; color: var(--soft); }
+.case-meta dd { font-weight: 650; margin-top: 2px; }
+.case-block { margin-top: 44px; }
+.case-block h2 { font-size: 13px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--ink); margin-bottom: 12px; display: flex; align-items: center; gap: 12px; }
+.case-block h2::after { content: ""; flex: 1; height: 1px; background: var(--line-strong); }
+.case-block .body + .body { margin-top: 14px; }
+.deliv { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 24px; }
+.deliv li { display: grid; grid-template-columns: 22px minmax(0, 1fr); gap: 8px; color: var(--muted); font-size: 16px; }
+.deliv .ic { font-size: 17px; color: var(--ink); margin-top: 4px; stroke-width: 2; }
+.specs { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+.specs div { padding: 16px 18px; background: rgba(247, 247, 245, .66); border: 1px solid var(--line); }
+.specs dt { font-family: var(--mono); font-size: 11.5px; letter-spacing: .06em; text-transform: uppercase; color: var(--soft); }
+.specs dd { font-weight: 650; margin-top: 4px; }
+.swatches { display: flex; flex-wrap: wrap; gap: 12px; }
+.swatch { display: grid; gap: 8px; justify-items: start; text-align: left; }
+.swatch i { display: block; width: 76px; height: 76px; background: var(--c); box-shadow: inset 0 0 0 1px rgba(0, 0, 0, .1), 0 10px 18px -12px rgba(0, 0, 0, .5); transition: transform var(--t-med) var(--ease-out); }
+.swatch span { font-family: var(--mono); font-size: 12px; color: var(--muted); display: inline-flex; align-items: center; gap: 6px; }
+.swatch span .ic { font-size: 13px; opacity: 0; transition: opacity var(--t-fast) ease; }
+.swatch:hover i { transform: translateY(-3px); }
+.swatch:hover span .ic, .swatch:focus-visible span .ic { opacity: 1; }
+.case-gallery { margin-top: var(--section); }
+.case-gallery > .chip-label { margin-bottom: 32px; }
+.insitu { aspect-ratio: 3 / 2; }
+.gal-caption { margin-top: 14px; display: flex; justify-content: space-between; gap: 20px; font-size: 15px; color: var(--muted); }
+.case { padding-bottom: var(--section); }
+.detail-crop { aspect-ratio: 4 / 5; position: relative; overflow: hidden; background: var(--pbg); box-shadow: var(--shadow-poster); }
+.detail-crop.is-wide { aspect-ratio: 3 / 2; box-shadow: var(--shadow-sheet); }
+.detail-crop img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transform: scale(2.1); }
+.detail-crop.is-wide img { transform: scale(1.55); }
+.formats-wrap { margin-top: clamp(40px, 5vw, 72px); }
+.formats { display: grid; grid-template-columns: minmax(0, .667fr) minmax(0, 1fr) minmax(0, .5625fr); gap: clamp(16px, 2.4vw, 36px); align-items: end; padding: clamp(24px, 3.6vw, 56px); background: rgba(247, 247, 245, .55); border: 1px solid var(--line); }
+.formats.has-detail { grid-template-columns: minmax(0, .667fr) minmax(0, 1fr) minmax(0, .5625fr) minmax(0, .8fr); }
+.formats figure figcaption { margin-top: 12px; font-family: var(--mono); font-size: 11.5px; color: var(--soft); text-transform: uppercase; letter-spacing: .05em; }
+.case-nav { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-top: var(--section); border-top: 1.5px solid var(--ink); padding-top: 28px; }
+.case-nav a { display: grid; grid-template-columns: 92px minmax(0, 1fr); gap: 20px; align-items: center; padding: 12px; margin: -12px; border-radius: 2px; transition: background-color var(--t-fast) ease; }
+.case-nav a:hover { background: rgba(247, 247, 245, .6); }
+.case-nav a.next { grid-template-columns: minmax(0, 1fr) 92px; text-align: right; }
+.case-nav .poster-frame { box-shadow: 0 10px 20px -12px rgba(0, 0, 0, .45); }
+.case-nav small { display: inline-flex; align-items: center; gap: 8px; font-size: 12px; font-weight: 650; letter-spacing: .12em; text-transform: uppercase; color: var(--soft); }
+.case-nav b { display: block; font-size: clamp(22px, 2.4vw, 34px); font-weight: 800; letter-spacing: -.035em; line-height: 1.05; margin-top: 6px; }
+.case-nav a.next small { justify-content: flex-end; }
+
+/* =========================================================================
+   SERVICES
+   ========================================================================= */
+.svc-cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
+.svc-card { display: grid; grid-template-rows: auto auto 1fr auto; gap: 18px; padding: clamp(26px, 3vw, 40px); background: rgba(247, 247, 245, .66); border: 1px solid var(--line); scroll-margin-top: calc(var(--header-h) + 24px); transition: border-color var(--t-med) ease, box-shadow var(--t-med) ease; }
+.svc-card.is-flash { border-color: var(--ink); box-shadow: 0 0 0 1px var(--ink); }
+.svc-card .top { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; }
+.svc-card .n { font-family: var(--mono); font-size: 12.5px; color: var(--soft); }
+.svc-card h2 { font-size: clamp(28px, 2.8vw, 40px); font-weight: 820; letter-spacing: -.04em; line-height: 1; }
+.svc-card > p { color: var(--muted); max-width: 42ch; }
+.svc-card .price { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 16px; padding-top: 22px; border-top: 1px solid var(--line-strong); }
+.svc-card .price b { display: block; font-size: 26px; font-weight: 800; letter-spacing: -.03em; }
+.svc-card .price span { font-family: var(--mono); font-size: 12.5px; color: var(--soft); }
+.process { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: clamp(36px, 6vw, 96px); align-items: start; }
+.process .photo { aspect-ratio: 4 / 5; position: sticky; top: calc(var(--header-h) + 28px); }
+.steps { counter-reset: step; }
+.step { display: grid; grid-template-columns: 64px minmax(0, 1fr); gap: 16px; padding: 28px 0; border-top: 1px solid var(--line-strong); }
+.step:first-child { border-top: 1.5px solid var(--ink); }
+.step .k { font-family: var(--mono); font-size: 13px; color: var(--soft); padding-top: 6px; }
+.step h3 { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 14px; margin-bottom: 8px; }
+.step h3 small { font-family: var(--mono); font-size: 12px; font-weight: 500; letter-spacing: .04em; color: var(--soft); text-transform: uppercase; }
+.step p { color: var(--muted); max-width: 54ch; }
+.faq-grid { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 7fr); gap: clamp(36px, 6vw, 104px); align-items: start; }
+.faq-grid .chip-label { margin-bottom: 24px; }
+.acc { border-top: 1.5px solid var(--ink); }
+.acc-item { border-bottom: 1px solid var(--line-strong); }
+.acc-item h3 { margin: 0; }
+.acc-trigger { width: 100%; display: flex; align-items: center; justify-content: space-between; gap: 20px; min-height: 76px; padding: 18px 0; text-align: left; font-size: clamp(18px, 1.6vw, 21px); font-weight: 700; letter-spacing: -.015em; }
+.acc-trigger .pm { flex: none; width: 40px; height: 40px; border: 1.5px solid var(--line-strong); border-radius: 50%; display: grid; place-items: center; transition: transform var(--t-med) var(--ease-out), background-color var(--t-fast) ease, color var(--t-fast) ease, border-color var(--t-fast) ease; }
+.acc-trigger .pm .ic { font-size: 18px; }
+.acc-trigger:hover .pm { border-color: var(--ink); }
+.acc-trigger[aria-expanded="true"] .pm { transform: rotate(45deg); background: var(--ink); color: var(--on-ink); border-color: var(--ink); }
+.acc-panel { display: grid; grid-template-rows: 0fr; transition: grid-template-rows var(--t-med) var(--ease-out); }
+.acc-panel > div { overflow: hidden; }
+.acc-panel p { color: var(--muted); max-width: 60ch; padding: 0 56px 26px 0; }
+.acc-item.is-open .acc-panel { grid-template-rows: 1fr; }
+
+/* =========================================================================
+   CONTACT
+   ========================================================================= */
+.contact-grid { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 4.4fr); gap: clamp(28px, 4vw, 64px); align-items: start; }
+.form-card { padding: clamp(24px, 3.4vw, 48px); background: rgba(247, 247, 245, .7); border: 1px solid var(--line); box-shadow: 0 30px 60px -48px rgba(20, 20, 18, .5); }
+.form-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px 18px; }
+.form-grid .full { grid-column: 1 / -1; }
+.form-foot { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 22px; margin-top: 28px; padding-top: 24px; border-top: 1px solid var(--line-strong); }
+.form-foot p { font-size: 14px; color: var(--soft); max-width: 40ch; }
+.form-summary { display: none; align-items: center; gap: 10px; padding: 12px 14px; margin-bottom: 22px; border: 1.5px solid var(--danger); border-radius: var(--r-ctl); color: var(--danger); font-weight: 600; font-size: 15px; }
+.form-summary.is-on { display: flex; }
+.success { display: grid; gap: 18px; justify-items: start; }
+.success .tick { width: 56px; height: 56px; border-radius: 50%; background: var(--ink); color: var(--on-ink); display: grid; place-items: center; }
+.success .tick .ic { font-size: 26px; stroke-width: 2.2; }
+.js .success .tick { transform: scale(.6); opacity: 0; }
+.js .success.is-on .tick { transform: none; opacity: 1; transition: transform 500ms var(--ease-out), opacity 300ms ease; }
+.success dl { display: grid; grid-template-columns: 120px minmax(0, 1fr); gap: 8px 16px; width: 100%; padding: 18px 0; border-top: 1px solid var(--line-strong); border-bottom: 1px solid var(--line-strong); font-size: 15px; }
+.success dt { color: var(--soft); }
+.success dd { font-weight: 600; overflow-wrap: anywhere; }
+.contact-card { background: var(--ink-2); color: var(--on-ink); padding: clamp(26px, 3vw, 40px); position: sticky; top: calc(var(--header-h) + 24px); }
+.contact-card h2 { font-size: 26px; font-weight: 800; letter-spacing: -.03em; margin-bottom: 8px; }
+.contact-card > p { color: var(--on-ink-soft); font-size: 15px; margin-bottom: 22px; }
+.c-rows { border-top: 1px solid rgba(244, 244, 241, .16); }
+.c-row { display: grid; grid-template-columns: 40px minmax(0, 1fr) auto; gap: 14px; align-items: center; padding: 16px 0; border-bottom: 1px solid rgba(244, 244, 241, .16); }
+.c-row .ci { width: 40px; height: 40px; border-radius: 10px; background: rgba(244, 244, 241, .08); display: grid; place-items: center; }
+.c-row .ci .ic { font-size: 18px; }
+.c-row small { display: block; font-size: 11.5px; font-weight: 650; letter-spacing: .12em; text-transform: uppercase; color: var(--on-ink-soft); }
+.c-row b { font-weight: 600; font-size: 15.5px; overflow-wrap: anywhere; }
+.copy-btn { display: inline-flex; align-items: center; gap: 6px; min-height: 36px; padding: 0 12px; border: 1px solid rgba(244, 244, 241, .3); border-radius: var(--r-ctl); font-size: 13px; font-weight: 600; transition: background-color var(--t-fast) ease, border-color var(--t-fast) ease, transform var(--t-fast) var(--ease-out); }
+.copy-btn:hover { background: rgba(244, 244, 241, .1); border-color: var(--on-ink); }
+.copy-btn:active { transform: scale(.96); }
+.next-steps { margin-top: 26px; display: grid; gap: 12px; }
+.next-steps li { display: grid; grid-template-columns: 28px minmax(0, 1fr); gap: 10px; font-size: 15px; color: var(--on-ink-soft); }
+.next-steps li span { font-family: var(--mono); font-size: 12px; color: var(--on-ink); padding-top: 3px; }
+
+/* =========================================================================
+   404
+   ========================================================================= */
+.nf { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 4fr); gap: clamp(36px, 6vw, 96px); align-items: center; min-height: calc(100svh - var(--header-h) - 120px); padding-block: 48px; }
+.nf .chip-label { margin-bottom: 26px; }
+.nf .h1 { margin-bottom: 22px; }
+.nf .btn-row { margin-top: 32px; }
+.blank-poster { width: 100%; max-width: 360px; justify-self: center; aspect-ratio: 2 / 3; border: 2px dashed var(--line-strong); display: grid; place-items: center; text-align: center; padding: 24px; color: var(--soft); transform: rotate(2deg); background: rgba(247, 247, 245, .45); }
+.blank-poster b { display: block; font-size: clamp(30px, 3vw, 40px); font-weight: 850; letter-spacing: -.04em; color: rgba(28, 28, 27, .3); line-height: 1; margin-bottom: 10px; }
+
+/* =========================================================================
+   RESPONSIVE
+   ========================================================================= */
+@media (max-width: 1180px) {
+  .nav a { padding: 0 10px; }
+  .nav a::after { left: 10px; right: 10px; }
+  .svc-row { grid-template-columns: 52px minmax(0, 3fr) minmax(0, 3.6fr) 24px; }
+  .svc-row .p { display: none; }
+  .search input { width: 200px; }
+}
+@media (max-width: 1023px) {
+  :root { --header-h: 64px; }
+  .nav, .header-cta { display: none; }
+  .menu-btn { display: inline-flex; }
+  .poster-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .intro-grid, .two-col, .about-cols, .faq-grid, .process { grid-template-columns: minmax(0, 1fr); }
+  .process .photo { position: relative; top: 0; aspect-ratio: 3 / 2; }
+  .feature { grid-template-columns: minmax(0, 1fr); }
+  .quote { grid-template-columns: minmax(0, 1fr); }
+  .quote-poster { max-width: 200px; }
+  .case-grid { grid-template-columns: minmax(0, 1fr); }
+  .case-poster { position: relative; top: 0; max-width: 520px; }
+  .case-poster > * { width: 100%; }
+  .contact-grid { grid-template-columns: minmax(0, 1fr); }
+  .contact-card { position: relative; top: 0; }
+  .values { grid-template-columns: minmax(0, 1fr); }
+  .footer-cols { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .footer-brand { grid-column: 1 / -1; }
+  .index-view { grid-template-columns: minmax(0, 1fr); }
+  .ix-preview { display: none; }
+  .toolbar { position: relative; top: 0; }
+  .tool-right { margin-left: 0; width: 100%; }
+  .search { flex: 1; }
+  .search input { width: 100%; }
+  .nf { grid-template-columns: minmax(0, 1fr); }
+  .blank-poster { max-width: 260px; }
+}
+@media (max-width: 760px) {
+  body { font-size: 16px; }
+  /* Phone hero: small portrait left, copy right, one chip, one button */
+  .hero { grid-template-columns: clamp(120px, 26vw, 190px) minmax(0, 1fr); column-gap: 18px; align-items: center; padding-top: 40px; padding-bottom: 42px; }
+  .hero-copy { padding-bottom: 0; }
+  .hero-title { font-size: clamp(33px, 10vw, 64px); margin-left: -.01em; }
+  .hero-name { font-size: clamp(23px, 5.9vw, 34px); margin-top: .28em; }
+  .hero-role { font-size: clamp(15px, 3.85vw, 20px); margin-top: .3em; }
+  .hero .chips { margin-top: 16px; }
+  .hero .chip { font-size: 10px; min-height: 28px; padding: 4px 9px; gap: 7px; letter-spacing: .08em; }
+  .hero .chip.is-place { display: none; }
+  .hero .btn-row { margin-top: 16px; }
+  .hero .btn { min-height: 44px; padding: 0 15px; font-size: 13px; gap: 8px; }
+  .hero .btn-ghost { display: none; }
+  .tool-tiles { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px 8px; }
+  .tool-ic { width: 56px; height: 56px; }
+  .poster-grid { gap: 32px 14px; }
+  .poster-cap { column-gap: 8px; margin-top: 12px; font-size: 14.5px; }
+  .poster-cap .c { font-size: 10.5px; letter-spacing: .08em; }
+  .poster-cap .go { display: none; }
+  .svc-row { grid-template-columns: 36px minmax(0, 1fr) 22px; gap: 12px; padding: 20px 0; }
+  .svc-row .d { grid-column: 2; grid-row: 2; font-size: 15px; }
+  .svc-row .ic { grid-row: 1; grid-column: 3; }
+  .svc-row .p { display: block; grid-column: 2; grid-row: 3; font-size: 12.5px; color: var(--soft); }
+  .cta-band .wrap { grid-template-columns: minmax(0, 1fr); }
+  .cta-band .btn-row { display: grid; grid-template-columns: 1fr; }
+  .footer-cols { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 32px 20px; }
+  .footer-col.contact-col { grid-column: 1 / -1; }
+  .facts { grid-template-columns: minmax(0, 1fr); }
+  .tl-row { grid-template-columns: 64px minmax(0, 1fr); gap: 8px 14px; }
+  .tl-row p { grid-column: 2; }
+  .svc-cards { grid-template-columns: minmax(0, 1fr); }
+  .form-grid { grid-template-columns: minmax(0, 1fr); }
+  .form-foot .btn { width: 100%; }
+  .ix-row { grid-template-columns: 36px minmax(0, 1fr) 20px; gap: 6px 12px; }
+  .ix-row .cl { grid-column: 2; grid-row: 2; font-size: 14px; }
+  .ix-row .ct, .ix-row .y { display: none; }
+  .ix-row .ic { grid-column: 3; grid-row: 1; }
+  .filters { flex-wrap: nowrap; overflow-x: auto; margin-inline: calc(var(--gutter) * -1); padding-inline: var(--gutter); scrollbar-width: none; width: calc(100% + var(--gutter) * 2); }
+  .filters::-webkit-scrollbar { display: none; }
+  .filters button { flex: none; }
+  .case-meta, .specs { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+  .deliv { grid-template-columns: minmax(0, 1fr); }
+  .formats, .formats.has-detail { grid-template-columns: minmax(0, .667fr) minmax(0, 1fr); }
+  .formats figure:nth-child(n+3) { display: none; }
+  .case-nav { grid-template-columns: minmax(0, 1fr); }
+  .case-nav a, .case-nav a.next { grid-template-columns: 72px minmax(0, 1fr); text-align: left; }
+  .case-nav a.next small { justify-content: flex-start; }
+  .case-nav a.next > .poster { order: -1; }
+  .gal-caption { flex-direction: column; gap: 4px; }
+  .c-row { grid-template-columns: 40px minmax(0, 1fr); row-gap: 10px; }
+  .c-row .copy-btn { grid-column: 2; justify-self: start; }
+  .c-row > span:empty { display: none; }
+  .colophon { grid-template-columns: minmax(0, 1fr); gap: 16px; }
+  .success dl { grid-template-columns: minmax(0, 1fr); gap: 2px; }
+  .success dd { margin-bottom: 8px; }
+}
+@media (max-width: 380px) {
+  .wordmark span { display: none; }
+}
+
+/* =========================================================================
+   REDUCED MOTION: everything appears in place, nothing travels
+   ========================================================================= */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; transition-delay: 0s !important; scroll-behavior: auto !important; }
+  .js .rv, .js .hero-in, .js .hero-title .ch, .js .hero-portrait .portrait-cutout, .js .page.is-entering { opacity: 1 !important; transform: none !important; }
+  .chip .live::after { display: none; }
+}
+/* modern-platform-primitives */
+:root { color-scheme: light; interpolate-size: allow-keywords; }
+@supports (scrollbar-color: auto) { :root { scrollbar-width: thin; scrollbar-color: rgba(15, 23, 42, 0.22) transparent; } }
+</style>
+</head>
+<body>
+<!-- Icon sprite: Lucide grammar (24 viewBox, currentColor stroke, round caps) -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <g id="i-menu"><path d="M4 8h16"/><path d="M4 16h16"/></g>
+    <g id="i-x"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></g>
+    <g id="i-arrow-right"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></g>
+    <g id="i-arrow-left"><path d="m12 19-7-7 7-7"/><path d="M19 12H5"/></g>
+    <g id="i-arrow-up-right"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></g>
+    <g id="i-arrow-up"><path d="m5 12 7-7 7 7"/><path d="M12 19V5"/></g>
+    <g id="i-plus"><path d="M5 12h14"/><path d="M12 5v14"/></g>
+    <g id="i-check"><path d="M20 6 9 17l-5-5"/></g>
+    <g id="i-send"><path d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z"/><path d="m21.854 2.147-10.94 10.939"/></g>
+    <g id="i-mail"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></g>
+    <g id="i-phone"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></g>
+    <g id="i-map-pin"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></g>
+    <g id="i-calendar"><path d="M8 2v4"/><path d="M16 2v4"/><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M3 10h18"/></g>
+    <g id="i-copy"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></g>
+    <g id="i-search"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></g>
+    <g id="i-grid"><rect width="7" height="7" x="3" y="3" rx="1"/><rect width="7" height="7" x="14" y="3" rx="1"/><rect width="7" height="7" x="14" y="14" rx="1"/><rect width="7" height="7" x="3" y="14" rx="1"/></g>
+    <g id="i-list"><path d="M3 6h.01"/><path d="M3 12h.01"/><path d="M3 18h.01"/><path d="M8 6h13"/><path d="M8 12h13"/><path d="M8 18h13"/></g>
+    <g id="i-pencil"><path d="M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z"/><path d="m15 5 4 4"/></g>
+    <g id="i-pen-tool"><path d="M15.707 21.293a1 1 0 0 1-1.414 0l-1.586-1.586a1 1 0 0 1 0-1.414l5.586-5.586a1 1 0 0 1 1.414 0l1.586 1.586a1 1 0 0 1 0 1.414z"/><path d="m18 13-1.375-6.874a1 1 0 0 0-.746-.776L3.235 2.028a1 1 0 0 0-1.207 1.207L5.35 15.879a1 1 0 0 0 .776.746L13 18"/><path d="m2.3 2.3 7.286 7.286"/><circle cx="11" cy="11" r="2"/></g>
+    <g id="i-layout"><rect width="18" height="7" x="3" y="3" rx="1"/><rect width="9" height="7" x="3" y="14" rx="1"/><rect width="5" height="7" x="16" y="14" rx="1"/></g>
+    <g id="i-type"><path d="M4 7V4h16v3"/><path d="M9 20h6"/><path d="M12 4v16"/></g>
+    <g id="i-printer"><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><path d="M6 9V3a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v6"/><rect x="6" y="14" width="12" height="8" rx="1"/></g>
+    <g id="i-layers"><path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z"/><path d="m22 17.65-9.17 4.16a2 2 0 0 1-1.66 0L2 17.65"/><path d="m22 12.65-9.17 4.16a2 2 0 0 1-1.66 0L2 12.65"/></g>
+    <g id="i-scissors"><circle cx="6" cy="6" r="3"/><path d="M8.12 8.12 12 12"/><path d="M20 4 8.12 15.88"/><circle cx="6" cy="18" r="3"/><path d="M14.8 14.8 20 20"/></g>
+    <g id="i-scan"><path d="M3 7V5a2 2 0 0 1 2-2h2"/><path d="M17 3h2a2 2 0 0 1 2 2v2"/><path d="M21 17v2a2 2 0 0 1-2 2h-2"/><path d="M7 21H5a2 2 0 0 1-2-2v-2"/><path d="M7 12h10"/></g>
+    <g id="i-clock"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></g>
+    <g id="i-alert"><circle cx="12" cy="12" r="10"/><path d="M12 8v4"/><path d="M12 16h.01"/></g>
+    <g id="i-zoom"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/><path d="M11 8v6"/><path d="M8 11h6"/></g>
+    <g id="i-at-sign"><circle cx="12" cy="12" r="4"/><path d="M16 8v5a3 3 0 0 0 6 0v-1a10 10 0 1 0-4 8"/></g>
+    <g id="i-rotate"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></g>
+  </defs>
+</svg>
+
+<a class="skip" href="#main" data-skip>Skip to content</a>
+<div class="grain" aria-hidden="true"></div>
+
+<!-- =====================================================================
+     HEADER
+     ===================================================================== -->
+<!-- REPLACE: wordmark (name + discipline label); keep the five nav items unless pages are removed -->
+<header class="site-header" id="top">
+  <div class="wrap">
+    <a class="wordmark" href="#/" aria-label="Jonas Ferreira, Graphic Design, home"><b>Jonas Ferreira</b><span>Graphic Design</span></a>
+    <nav class="nav" aria-label="Main">
+      <a href="#/" data-nav="home">Home</a>
+      <a href="#/about" data-nav="about">About</a>
+      <a href="#/work" data-nav="work">Work</a>
+      <a href="#/services" data-nav="services">Services</a>
+      <a href="#/contact" data-nav="contact">Contact</a>
+    </nav>
+    <a class="btn btn-sm header-cta" href="#/contact">Start a project <svg class="ic ic-go" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow-right"/></svg></a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="sheet" aria-label="Open menu" data-menu-open><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-menu"/></svg></button>
+  </div>
+</header>
+
+<div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-label="Menu" hidden>
+  <div class="sheet-top">
+    <a class="wordmark" href="#/"><b>Jonas Ferreira</b><span>Graphic Design</span></a>
+    <button class="menu-btn" type="button" aria-label="Close menu" data-menu-close style="display:inline-flex"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-x"/></svg></button>
+  </div>
+  <nav class="sheet-nav" aria-label="Mobile">
+    <a href="#/" data-nav="home">Home <span>01</span></a>
+    <a href="#/about" data-nav="about">About <span>02</span></a>
+    <a href="#/work" data-nav="work">Work <span>03</span></a>
+    <a href="#/services" data-nav="services">Services <span>04</span></a>
+    <a href="#/contact" data-nav="contact">Contact <span>05</span></a>
+  </nav>
+  <!-- REPLACE: menu sheet contact line (email, availability) -->
+  <div class="sheet-foot">
+    <p class="small" style="color:var(--muted)">studio@jonasferreira.example<br>Booking from January 2027</p>
+    <a class="btn" href="#/contact">Start a project <svg class="ic ic-go" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow-right"/></svg></a>
+  </div>
+</div>
+
+<main id="main" tabindex="-1">
+
+<!-- =====================================================================
+     HOME
+     ===================================================================== -->
+<section class="page" data-page="home" data-title="Jonas Ferreira | Graphic Design, Lisbon" aria-label="Home">
+
+  <!-- REPLACE: hero portrait (greyscale cut-out on pure white), display word, name, short role line, two fact chips (city, availability) and two buttons; keep this scale and add nothing -->
+  <div class="wrap hero">
+    <div class="hero-portrait">
+      <figure class="portrait-cutout">
+        <img src="images/portrait-jonas.webp" width="960" height="1440" alt="Jonas Ferreira in a dark short-sleeved shirt, holding a rolled poster under one arm" decoding="async" fetchpriority="high">
+      </figure>
+    </div>
+    <div class="hero-copy">
+      <h1 class="hero-title display" aria-label="Portfolio, Jonas Ferreira"><span aria-hidden="true" data-letters>Portfolio</span></h1>
+      <div class="hero-meta">
+        <p class="hero-name hero-in" style="--i:0">Jonas Ferreira</p>
+        <p class="hero-role hero-in" style="--i:1">Graphic Design</p>
+        <ul class="chips hero-in" style="--i:2" aria-label="Studio facts">
+          <li class="chip is-place">Lisbon</li>
+          <li class="chip"><span class="live" aria-hidden="true"></span>Booking Jan 2027</li>
+        </ul>
+      </div>
+      <div class="btn-row hero-in" style="--i:3">
+        <a class="btn" href="#/work">See the work <svg class="ic ic-go" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow-right"/></svg></a>
+        <a class="btn btn-ghost" href="#/contact">Get in touch</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- REPLACE: about teaser with two or three bolded facts; tool tiles render from TOOLS -->
+  <div class="section wrap intro-grid" style="padding-top:0">
+    <div class="rv">
+      <h2 class="chip-label">About me</h2>
+      <p class="lead">I make posters, record sleeves and print editions for <strong>venues, festivals and independent labels</strong>. One clear idea per piece, proofed on <strong>real paper</strong> before it goes to press.</p>
+      <a class="link" href="#/about">More about me <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
+    </div>
+    <div class="rv" style="--i:1">
+      <h2 class="chip-label">Toolkit</h2>
+      <ul class="tool-tiles" data-tools></ul>
+    </div>
+  </div>
+
+  <!-- REPLACE: projects chip and line (a count in the copy must match); the grid renders the first eight PROJECTS -->
+  <div class="section wrap">
+    <div class="work-head rv">
+      <h2 class="chip-label">My projects</h2>
+      <p>Eight recent posters, 2024 to 2026.</p>
+    </div>
+    <div class="poster-grid" data-home-grid></div>
+    <div class="rv" style="display:flex;justify-content:center;margin-top:clamp(48px,5vw,72px)">
+      <a class="btn btn-ghost" href="#/work">All projects <svg class="ic ic-go" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow-right"/></svg></a>
+    </div>
+  </div>
+
+  <!-- REPLACE: one project shown in place (PROJECTS[].insitu) with a two-line story -->
+  <div class="section wrap feature">
+    <figure class="photo rv">
+      <img data-insitu="harbour-lights" width="1700" height="1133" loading="lazy" decoding="async" alt="">
+    </figure>
+    <div class="feature-copy rv" style="--i:1">
+      <h2 class="chip-label is-sm">On the wall</h2>
+      <p class="h2">Made for the street, then cropped for the feed.</p>
+      <p class="body">Every poster is designed at full size and proofed on paper first. Harbour Lights went up along the river a week before the market opened.</p>
+      <a class="link" href="#/work/harbour-lights">See Harbour Lights <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
+    </div>
+  </div>
+
+  <!-- REPLACE: services intro line (a count in the copy must match SERVICES); rows render from SERVICES -->
+  <div class="section wrap">
+    <div class="svc-head rv">
+      <h2 class="chip-label">Services</h2>
+      <p>Four ways to work together, each with a fixed starting price and a written brief.</p>
+    </div>
+    <div class="svc-rows rv" data-home-services></div>
+  </div>
+
+  <div class="section wrap">
+    <!-- REPLACE: one short client quote, tied to the project it is about -->
+    <figure class="quote rv">
+      <a class="quote-poster" href="#/work/low-tide-sessions" aria-label="Open Low Tide Sessions" data-poster-mini="low-tide-sessions"></a>
+      <div>
+        <blockquote><p>&ldquo;We reprint it every month with new names and it still looks like the first one. People photograph the frame by the bar before they order.&rdquo;</p></blockquote>
+        <figcaption><b>In&ecirc;s Calado</b><span>Owner, Salt Room</span><a class="link" href="#/work/low-tide-sessions">Low Tide Sessions <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a></figcaption>
+      </div>
+    </figure>
+  </div>
+
+  <div data-cta></div>
+</section>
+
+<!-- =====================================================================
+     ABOUT
+     ===================================================================== -->
+<section class="page" data-page="about" data-title="About | Jonas Ferreira" aria-labelledby="about-h" hidden>
+  <!-- REPLACE: about headline, lead, studio photo, bio paragraphs, facts, path (PATH), values and colophon -->
+  <div class="wrap page-head">
+    <h2 class="chip-label rv">About</h2>
+    <h1 class="h1 rv" style="--i:1" id="about-h">I design posters that people keep.</h1>
+    <p class="lead rv" style="--i:2">Ten years of turning pencil sketches into printed work, first at a print shop, then a theatre, and since 2022 from my own studio in Lisbon.</p>
+  </div>
+
+  <div class="wrap about-cols">
+    <figure class="framed rv">
+      <img src="images/studio.webp" width="1500" height="1000" loading="lazy" decoding="async" alt="The studio: a long worktable with stacks of prints, a steel plan chest and test prints pinned to the wall">
+      <figcaption>The studio on Rua da Prensa, where proofs dry on the wall.</figcaption>
+    </figure>
+    <div class="about-text rv" style="--i:1">
+      <p class="body">I learned print production as an artwork technician at <strong>Grafica Ribeira</strong>, preparing files for two offset lines and standing at a lot of press checks. Then I designed three seasons of posters for <strong>Teatro do Cais</strong>.</p>
+      <p class="body">Since 2022 my independent studio has worked with venues, roasters, shelters and record labels. Most of the work ends up on a wall: the street, a bar, a shop window, someone&rsquo;s kitchen.</p>
+      <p class="body">Outside the studio I teach an evening course in screen printing, collect risograph ephemera and run slowly along the river.</p>
+      <dl class="facts">
+        <div><dt>Based in</dt><dd>Lisbon, Portugal</dd></div>
+        <div><dt>Focus</dt><dd>Posters, sleeves, editions</dd></div>
+        <div><dt>Working since</dt><dd>2016</dd></div>
+        <div><dt>Next opening</dt><dd>January 2027</dd></div>
+      </dl>
+    </div>
+  </div>
+
+  <div class="section wrap">
+    <h2 class="chip-label rv">Path</h2>
+    <div class="timeline rv" data-path></div>
+  </div>
+
+  <div class="section wrap two-col">
+    <div class="rv">
+      <h2 class="chip-label">Toolkit</h2>
+      <ul class="tool-tiles" data-tools></ul>
+      <p class="body small" style="margin-top:28px">Software is whatever the printer needs. The work starts in a sketchbook and usually ends on a drum, a screen or a block.</p>
+    </div>
+    <div class="rv" style="--i:1">
+      <h2 class="chip-label">How I work</h2>
+      <ul class="checks">
+        <li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-check"/></svg><span>Every job starts with a written brief we both sign off, even if it is four lines long.</span></li>
+        <li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-check"/></svg><span>Three sketched directions first, then one idea pushed hard. No twelve-option decks.</span></li>
+        <li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-check"/></svg><span>Colour is approved on a printed proof on the real stock, never on a screen.</span></li>
+        <li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-check"/></svg><span>I attend the press check. If the run looks wrong, it stops.</span></li>
+        <li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-check"/></svg><span>Source files and a one-page usage note are always part of the handover.</span></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="section wrap">
+    <h2 class="chip-label rv">What I care about</h2>
+    <div class="values">
+      <article class="value rv">
+        <div class="vi"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-pen-tool"/></svg></div>
+        <h3 class="h3">One idea per poster</h3>
+        <p>A poster has about two seconds across a street. It gets one image, one hierarchy and nothing that needs explaining.</p>
+      </article>
+      <article class="value rv" style="--i:1">
+        <div class="vi"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-printer"/></svg></div>
+        <h3 class="h3">Made for the wall</h3>
+        <p>Stock, ink and finish shape the design from the first sketch, not after it.</p>
+      </article>
+      <article class="value rv" style="--i:2">
+        <div class="vi"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-clock"/></svg></div>
+        <h3 class="h3">On time</h3>
+        <p>Every schedule includes a printed proof and a day of slack before the press.</p>
+      </article>
+    </div>
+  </div>
+
+  <div class="section wrap" id="colophon">
+    <div class="colophon rv">
+      <h2 class="chip-label is-sm" style="align-self:start;justify-self:start">Colophon</h2>
+      <div>
+        <p class="spec">Schibsted Grotesk</p>
+        <p class="spec mono-spec">Geist Mono for numbers and specs</p>
+        <p class="body small" style="margin-top:16px">Both typefaces are open-source and self-hosted. Photography of the studio and the posters in place was made for this site. Everything you see in colour is client work.</p>
+      </div>
+    </div>
+  </div>
+
+  <div data-cta></div>
+</section>
+
+<!-- =====================================================================
+     WORK INDEX
+     ===================================================================== -->
+<section class="page" data-page="work" data-title="Work | Jonas Ferreira" aria-labelledby="work-h" hidden>
+  <!-- REPLACE: work headline and lead (counts in the copy must match PROJECTS), search placeholder, empty-state hint and archive note. Renaming this route: change data-page here, data-nav and href="#/work" in the header, sheet and footer, and WORK in the script -->
+  <div class="wrap page-head">
+    <h2 class="chip-label rv">Selected work</h2>
+    <h1 class="h1 rv" style="--i:1" id="work-h">Eight posters, eight briefs.</h1>
+    <p class="lead rv" style="--i:2">Events, music, print editions and identity work from 2024 to 2026. Each project opens with the brief, the decisions and the printed result.</p>
+  </div>
+  <div class="wrap">
+    <div class="toolbar" role="search">
+      <div class="filters" role="group" aria-label="Filter by category" data-filters></div>
+      <div class="tool-right">
+        <label class="search">
+          <span class="sr-only">Search projects</span>
+          <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-search"/></svg>
+          <input class="field-input" type="search" placeholder="Client or medium" autocomplete="off" data-search>
+        </label>
+        <div class="viewtog" role="group" aria-label="View">
+          <button type="button" aria-pressed="true" aria-label="Grid view" data-view="grid"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-grid"/></svg></button>
+          <button type="button" aria-pressed="false" aria-label="Index view" data-view="index"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-list"/></svg></button>
+        </div>
+      </div>
+    </div>
+    <p class="count" aria-live="polite" data-count style="margin:-28px 0 28px">Showing 8 of 8 projects</p>
+
+    <div class="poster-grid" data-work-grid></div>
+    <div class="index-view" data-work-index hidden>
+      <div class="index-list" data-index-list></div>
+      <aside class="ix-preview" aria-hidden="true" data-ix-preview></aside>
+    </div>
+    <div class="empty" data-empty hidden>
+      <p class="h3">No projects match that search.</p>
+      <p>Try a client name, a medium such as &ldquo;risograph&rdquo;, or clear the filters to see all eight.</p>
+      <button class="btn btn-ghost btn-sm" type="button" data-clear>Clear filters</button>
+    </div>
+
+    <div class="archive-note rv">
+      <p>Looking for packaging, books or motion pieces? The full archive has forty more projects.</p>
+      <a class="btn btn-ghost" href="#/contact" data-prefill="archive">Request the archive <svg class="ic ic-go" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow-right"/></svg></a>
+    </div>
+  </div>
+  <div class="section" style="padding-bottom:0"></div>
+  <div data-cta></div>
+</section>
+
+<!-- =====================================================================
+     PROJECT DETAIL (one template, rendered from PROJECTS for #/work/<slug>)
+     ===================================================================== -->
+<section class="page" data-page="project" data-title="Project | Jonas Ferreira" aria-label="Project" hidden>
+  <div data-project></div>
+  <div data-cta></div>
+</section>
+
+<!-- =====================================================================
+     SERVICES
+     ===================================================================== -->
+<section class="page" data-page="services" data-title="Services | Jonas Ferreira" aria-labelledby="services-h" hidden>
+  <!-- REPLACE: services headline, lead and price note, questions intro; cards render from SERVICES, steps from PROCESS, questions from FAQ; the process photo is the insitu image of the project named in data-insitu -->
+  <div class="wrap page-head">
+    <h2 class="chip-label rv">Services</h2>
+    <h1 class="h1 rv" style="--i:1" id="services-h">Four ways to work together.</h1>
+    <p class="lead rv" style="--i:2">Fixed starting prices, a written brief and printed proofs on every job. Prices exclude VAT and printing unless noted.</p>
+  </div>
+  <div class="wrap svc-cards" data-svc-cards></div>
+
+  <div class="section wrap process" id="process">
+    <figure class="photo rv">
+      <img data-insitu="field-notes" width="1500" height="1000" loading="lazy" decoding="async" alt="">
+    </figure>
+    <div>
+      <h2 class="chip-label rv" style="margin-bottom:28px">Process</h2>
+      <ol class="steps" data-steps></ol>
+    </div>
+  </div>
+
+  <div class="section wrap faq-grid">
+    <div class="rv">
+      <h2 class="chip-label">Questions</h2>
+      <p class="body">The short answers. Anything else, ask in the brief form and I will reply within two working days.</p>
+      <p style="margin-top:22px"><a class="link" href="#/contact">Ask a question <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a></p>
+    </div>
+    <div class="acc rv" style="--i:1" data-faq></div>
+  </div>
+
+  <div data-cta></div>
+</section>
+
+<!-- =====================================================================
+     CONTACT
+     ===================================================================== -->
+<section class="page" data-page="contact" data-title="Contact | Jonas Ferreira" aria-labelledby="contact-h" hidden>
+  <!-- REPLACE: contact headline and lead -->
+  <div class="wrap page-head">
+    <h2 class="chip-label rv">Contact</h2>
+    <h1 class="h1 rv" style="--i:1" id="contact-h">Tell me about the wall.</h1>
+    <p class="lead rv" style="--i:2">Send a short brief. I reply within two working days, usually sooner, with questions or a first estimate.</p>
+  </div>
+
+  <!-- REPLACE: form placeholders, project types (match SERVICES names), budget bands in the local currency and the studio card details -->
+  <div class="wrap contact-grid" style="padding-bottom:var(--section)">
+    <div class="form-card rv">
+      <form novalidate data-brief-form aria-describedby="form-note">
+        <div class="form-summary" role="alert" data-form-summary><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-alert"/></svg><span>Please check the highlighted fields.</span></div>
+        <div class="form-grid">
+          <div class="field" data-field="name">
+            <label for="f-name">Your name</label>
+            <input class="field-input" id="f-name" name="name" type="text" autocomplete="name" placeholder="Ana Morais">
+            <p class="err" id="e-name"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-alert"/></svg>Tell me who I am writing back to.</p>
+          </div>
+          <div class="field" data-field="email">
+            <label for="f-email">Email</label>
+            <input class="field-input" id="f-email" name="email" type="email" autocomplete="email" placeholder="ana@venue.example" inputmode="email">
+            <p class="err" id="e-email"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-alert"/></svg>Enter an email address like name@studio.example.</p>
+          </div>
+          <div class="field full" data-field="type">
+            <span class="label" id="l-type">Project type</span>
+            <div class="seg" role="radiogroup" aria-labelledby="l-type" data-seg="type">
+              <button type="button" role="radio" aria-checked="false" data-value="Poster and print">Poster</button>
+              <button type="button" role="radio" aria-checked="false" data-value="Event campaign">Event campaign</button>
+              <button type="button" role="radio" aria-checked="false" data-value="Record sleeve">Record sleeve</button>
+              <button type="button" role="radio" aria-checked="false" data-value="Print edition">Print edition</button>
+              <button type="button" role="radio" aria-checked="false" data-value="Something else">Something else</button>
+            </div>
+            <p class="err"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-alert"/></svg>Pick the closest match; you can explain below.</p>
+          </div>
+          <div class="field" data-field="budget">
+            <label for="f-budget">Budget <span class="opt">(optional)</span></label>
+            <select class="field-input" id="f-budget" name="budget">
+              <option value="">Not sure yet</option>
+              <option>Under &euro;1,000</option>
+              <option>&euro;1,000 to &euro;2,500</option>
+              <option>&euro;2,500 to &euro;5,000</option>
+              <option>Over &euro;5,000</option>
+            </select>
+          </div>
+          <div class="field" data-field="date">
+            <label for="f-date">Needed by <span class="opt">(optional)</span></label>
+            <input class="field-input" id="f-date" name="date" type="date">
+            <p class="err"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-alert"/></svg>Choose a date at least two weeks from today.</p>
+          </div>
+          <div class="field full" data-field="message">
+            <label for="f-msg">The brief</label>
+            <textarea class="field-input" id="f-msg" name="message" placeholder="What is it for, where will it hang, what sizes do you need?"></textarea>
+            <p class="help"><span>A few sentences is plenty.</span><span class="num" data-chars>0 / 1200</span></p>
+            <p class="err"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-alert"/></svg>Add at least 20 characters so I can answer properly.</p>
+          </div>
+        </div>
+        <div class="form-foot">
+          <button class="btn" type="button" data-submit><span data-submit-label>Send brief</span> <svg class="ic ic-go" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-send"/></svg></button>
+          <p id="form-note">This is a demo form. Nothing is sent; your brief is only shown back to you.</p>
+        </div>
+      </form>
+      <div class="success" data-success hidden tabindex="-1">
+        <div class="tick"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-check"/></svg></div>
+        <h2 class="h2" style="font-size:clamp(28px,3vw,40px)">Brief received.</h2>
+        <p class="body">In the live site this goes straight to the studio inbox. Here is what you wrote; nothing has left this page.</p>
+        <dl data-summary></dl>
+        <button class="btn btn-ghost btn-sm" type="button" data-reset><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-rotate"/></svg> Write another brief</button>
+      </div>
+    </div>
+
+    <aside class="contact-card on-ink rv" style="--i:1" aria-labelledby="cc-h">
+      <h2 id="cc-h">Studio</h2>
+      <p>Visits by appointment, Tuesday to Friday.</p>
+      <div class="c-rows">
+        <div class="c-row"><span class="ci"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-mail"/></svg></span><span><small>Email</small><b>studio@jonasferreira.example</b></span><button class="copy-btn" type="button" data-copy="studio@jonasferreira.example" aria-label="Copy email address"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-copy"/></svg>Copy</button></div>
+        <div class="c-row"><span class="ci"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-phone"/></svg></span><span><small>Phone</small><b class="num">+351 21 000 4187</b></span><button class="copy-btn" type="button" data-copy="+351 21 000 4187" aria-label="Copy phone number"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-copy"/></svg>Copy</button></div>
+        <div class="c-row"><span class="ci"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-map-pin"/></svg></span><span><small>Studio</small><b>Rua da Prensa 14, 2nd floor<br>1170-301 Lisbon</b></span><span></span></div>
+        <div class="c-row"><span class="ci"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-calendar"/></svg></span><span><small>Availability</small><b>Booking from January 2027</b></span><span></span></div>
+      </div>
+      <ol class="next-steps" aria-label="What happens next">
+        <li><span>01</span>I reply within two working days.</li>
+        <li><span>02</span>A twenty-minute call to fill the gaps.</li>
+        <li><span>03</span>A written quote and schedule.</li>
+      </ol>
+    </aside>
+  </div>
+</section>
+
+<!-- =====================================================================
+     NOT FOUND
+     ===================================================================== -->
+<section class="page" data-page="not-found" data-title="Not found | Jonas Ferreira" aria-labelledby="nf-h" hidden>
+  <!-- REPLACE: 404 headline and line in the site's voice -->
+  <div class="wrap nf">
+    <div>
+      <h2 class="chip-label">404</h2>
+      <h1 class="h1" id="nf-h">Nothing pinned here.</h1>
+      <p class="lead">This address has no page. It may have moved when the archive was reorganised, or there may be a typo in the link.</p>
+      <div class="btn-row">
+        <a class="btn" href="#/">Back home <svg class="ic ic-go" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow-right"/></svg></a>
+        <a class="btn btn-ghost" href="#/work">See the work</a>
+      </div>
+    </div>
+    <div class="blank-poster" aria-hidden="true"><div><b>This wall is free.</b><span class="mono">420 x 594 mm, unprinted</span></div></div>
+  </div>
+</section>
+
+</main>
+
+<!-- =====================================================================
+     FOOTER
+     ===================================================================== -->
+<!-- REPLACE: footer blurb, contact lines and handle; recent work renders from PROJECTS -->
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-cols">
+      <div class="footer-brand">
+        <b>Jonas Ferreira</b>
+        <p>Graphic designer in Lisbon. Posters, record sleeves and print editions for venues, festivals and independent labels.</p>
+        <div class="news">
+          <label for="f-news">Print drops, twice a year</label>
+          <div class="news-row">
+            <input class="field-input" id="f-news" type="email" placeholder="you@studio.example" autocomplete="email" aria-describedby="news-hint">
+            <button class="btn btn-sm" type="button" data-news>Join</button>
+          </div>
+          <p class="hint" id="news-hint" aria-live="polite" data-news-hint>One email when a new edition goes on sale.</p>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h3>Pages</h3>
+        <ul>
+          <li><a href="#/">Home</a></li>
+          <li><a href="#/about">About</a></li>
+          <li><a href="#/work">Work</a></li>
+          <li><a href="#/services">Services</a></li>
+          <li><a href="#/contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>Recent work</h3>
+        <ul data-footer-work></ul>
+      </div>
+      <div class="footer-col contact-col">
+        <h3>Contact</h3>
+        <ul>
+          <li><button type="button" class="footer-copy" data-copy="studio@jonasferreira.example" aria-label="Copy email address studio@jonasferreira.example"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-mail"/></svg>studio@jonasferreira.example</button></li>
+          <li><span class="fc num"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-phone"/></svg>+351 21 000 4187</span></li>
+          <li><button type="button" class="footer-copy" data-copy="@jonasferreira.print" aria-label="Copy Instagram handle @jonasferreira.print"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-at-sign"/></svg>jonasferreira.print</button></li>
+          <li><span class="fc"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-map-pin"/></svg>Rua da Prensa 14, Lisbon</span></li>
+          <li><a class="fc" href="#/contact"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-calendar"/></svg>Booking from January 2027</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-base">
+      <span>&copy; 2026 Jonas Ferreira. Client work shown with permission.</span>
+      <nav aria-label="Footer">
+        <a href="#/about" data-anchor="colophon">Colophon</a>
+        <a href="#/services" data-anchor="process">Process</a>
+        <button class="to-top" type="button" data-top>Back to top <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow-up"/></svg></button>
+      </nav>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" role="status" aria-live="polite" data-toast><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-check"/></svg><span data-toast-text>Copied</span></div>
+<script>
+"use strict";
+/* =========================================================================
+   DATA
+   Every collection on the site is rendered from these arrays. To add a
+   project: append one object to PROJECTS (unique slug), drop its artwork
+   into images/, and the Home grid, Work index, filters, detail page,
+   previous/next links and footer list all pick it up.
+   ========================================================================= */
+
+/* REPLACE: SITE, PROJECTS, CATEGORIES, SERVICES, PROCESS, FAQ, TOOLS and PATH hold every collection on the site. */
+const SITE = {
+  name: 'Jonas Ferreira',
+  discipline: 'Graphic Design',
+  email: 'studio@jonasferreira.example',
+  phone: '+351 21 000 4187',
+  address: ['Rua da Prensa 14, 2nd floor', '1170-301 Lisbon, Portugal'],
+  booking: 'Booking from January 2027',
+};
+
+/* Route of the project collection: the index is #/<WORK>, each project #/<WORK>/<slug>.
+   Rename it here and in the index section's data-page, the nav data-nav and every href="#/work". */
+const WORK = 'work';
+
+/* Poster type layer: each poster carries live HTML type over generated
+   artwork. pos: where the type block sits (top | bottom). ink: type colour.
+   lines: the title, one string per line. meta: two short columns. */
+const PROJECTS = [
+  {
+    slug: 'harbour-lights', title: 'Harbour Lights', cat: 'Event', year: 2025,
+    client: 'Cais Night Market', role: 'Illustration, art direction',
+    img: 'images/poster-harbour-lights.webp',
+    alt: 'Harbour Lights poster: a paper-cut night harbour with a lighthouse, fishing boats and a string of amber lanterns',
+    focus: '50% 62%', detail: '64% 44%', bg: '#0f2033',
+    type: { pos: 'top', align: 'right', ink: '#f3e8cf', lines: ['Harbour', 'Lights'], meta: ['Cais Night Market', '12-14 Sept 2025'] },
+    summary: 'A paper-cut night harbour for a three-night lantern market on the river.',
+    brief: 'The market needed one image that could work as an A1 street poster, a six-metre pier banner and a stack of social tiles, printed on a volunteer budget.',
+    approach: [
+      'I cut the harbour in eleven paper layers and photographed it under a single raking light, so every format could be re-framed from the same artwork without redrawing.',
+      'The sky is left almost empty on purpose. It holds the type at every crop, and the amber lanterns become the only warm colour on the wall.',
+    ],
+    outcome: 'The artwork is now the market’s identity. The 2026 edition reused the paper set with a new lantern colour.',
+    deliverables: ['A1 and A3 street posters', 'Six-metre pier banner', 'Programme cover and site map', 'Social suite in four formats'],
+    specs: [['Size', 'A1, 594 x 841 mm'], ['Process', 'Offset, 4 colours'], ['Stock', 'Munken Pure 150 g'], ['Run', '400 posters']],
+    palette: ['#0F2033', '#1B5E66', '#F2A33A', '#F3E8CF'],
+    insitu: { img: 'images/scene-harbour-lights.webp', alt: 'Three Harbour Lights posters pasted side by side on a sunlit limestone wall in a narrow Lisbon street', caption: 'Pasted up along the riverside streets the week before the market opened.' },
+  },
+  {
+    slug: 'low-tide-sessions', title: 'Low Tide Sessions', cat: 'Music', year: 2025,
+    client: 'Salt Room', role: 'Poster series, screen print',
+    img: 'images/poster-low-tide.webp',
+    alt: 'Low Tide Sessions poster: a large cobalt circle over blue and orange wave bands on off-white paper',
+    focus: '50% 40%', detail: '50% 58%', bg: '#efeae0',
+    type: { pos: 'bottom', ink: '#1f3fa8', lines: ['Low Tide', 'Sessions'], meta: ['Thursdays, 21:30<br>Oct 2025 - Mar 2026', 'Salt Room<br>Live jazz, free entry'] },
+    summary: 'A winter season of Thursday jazz nights, told with one circle and five waves.',
+    brief: 'A small jazz bar wanted a season poster it could reprint monthly with new names, without paying for a new design each time.',
+    approach: [
+      'Two inks, one system. The circle and wave bands stay fixed; the lower third is a typographic slot that changes each month.',
+      'Cobalt and orange overprint where the waves cross the circle, so the third colour comes free from the press.',
+    ],
+    outcome: 'Six monthly editions printed from the same two screens, plus a frame-sized version the bar sells at the counter.',
+    deliverables: ['Monthly A2 screen print', 'Frame edition, 50 x 70 cm', 'Story and square templates', 'Table card for line-ups'],
+    specs: [['Size', 'A2, 420 x 594 mm'], ['Process', 'Screen print, 2 inks'], ['Stock', 'Colorplan Natural 175 g'], ['Run', '6 x 60 prints']],
+    palette: ['#1F3FA8', '#F07C2B', '#EFEAE0', '#1B1B1A'],
+    insitu: { img: 'images/scene-low-tide-sessions.webp', alt: 'The Low Tide Sessions poster framed on the dark green wall of a small jazz bar beside a brass lamp', caption: 'The frame edition, hanging where the series is played.' },
+  },
+  {
+    slug: 'field-notes', title: 'Field Notes', cat: 'Print', year: 2024,
+    client: 'Jardim Alto Greenhouse', role: 'Drawing, risograph production',
+    img: 'images/poster-field-notes.webp',
+    alt: 'Field Notes print: fern fronds, a dandelion clock and poppy seed pods in fluorescent pink and green risograph ink',
+    focus: '50% 55%', detail: '38% 62%', bg: '#f2ead8',
+    type: { pos: 'top', ink: '#1d5a3a', lines: ['Field', 'Notes'], meta: ['Edition of 150', 'Jardim Alto<br>Greenhouse fund'] },
+    summary: 'A two-colour risograph edition that paid for a community greenhouse roof.',
+    brief: 'Make a print people would actually frame, cheap enough to sell for €25 and still fund the repair.',
+    approach: [
+      'Ink drawings of what was growing that month, split into two layers and printed in fluorescent pink and deep green.',
+      'I kept the misregistration instead of fighting it. It is the part people point at.',
+    ],
+    outcome: 'All 150 prints sold over two open days. The greenhouse roof was replaced that spring.',
+    deliverables: ['A3 risograph print, numbered', 'Colophon card', 'Tote bag artwork', 'Market table signage'],
+    specs: [['Size', 'A3, 297 x 420 mm'], ['Process', 'Risograph, 2 drums'], ['Stock', 'Fedrigoni Arena 120 g'], ['Run', '150, numbered']],
+    palette: ['#FF4FA3', '#1D5A3A', '#F2EAD8'],
+    insitu: { img: 'images/scene-field-notes.webp', alt: 'A freshly printed Field Notes sheet lying on a stack of paper next to a steel ruler and an ink tin', caption: 'Off the drum and onto the stack. Every sheet is checked and numbered by hand.' },
+  },
+  {
+    slug: 'ridge-run', title: 'Ridge Run', cat: 'Event', year: 2024,
+    client: 'Serra Trail Series', role: 'Identity, poster, print',
+    img: 'images/poster-ridge-run.webp',
+    alt: 'Ridge Run poster: brick red and black mountain ridges under a rising sun with a lone runner on a winding path',
+    focus: '50% 60%', detail: '46% 78%', bg: '#efe2c8',
+    type: { pos: 'top', ink: '#1b1b1a', lines: ['Ridge Run'], meta: ['Serra Trail Series', '9 Nov 2024, 42 km'] },
+    summary: 'A three-colour identity for a volunteer-run mountain race series.',
+    brief: 'Four races, one look, and a print budget that only covered three screen colours.',
+    approach: [
+      'Stacked ridges set the system: each race gets its own skyline from the real elevation profile of the course.',
+      'Brick red, cream and black only. The grain comes from the screen, not a filter.',
+    ],
+    outcome: 'The series kept the system for its 2025 calendar and printed the posters as finisher prints.',
+    deliverables: ['Four race posters', 'Bib and medal ribbon artwork', 'Course map style', 'Finisher print edition'],
+    specs: [['Size', '50 x 70 cm'], ['Process', 'Screen print, 3 inks'], ['Stock', 'Cream board 250 g'], ['Run', '4 x 120 prints']],
+    palette: ['#B5432E', '#1B1B1A', '#EFE2C8'],
+  },
+  {
+    slug: 'cine-claro', title: 'Cine Claro', cat: 'Identity', year: 2026,
+    client: 'Cine Claro Film Club', role: 'Season identity, poster',
+    img: 'images/poster-cine-claro.webp',
+    alt: 'Cine Claro poster: a black circle crossed by a diagonal lemon-yellow beam with a small vermilion square on grey paper',
+    focus: '50% 40%', detail: '42% 34%', bg: '#d9d6cf', sq: '50% 18%',
+    type: { pos: 'bottom', ink: '#1b1b1a', lines: ['Cine', 'Claro'], meta: ['Spring season 2026<br>12 films, 12 Tuesdays', 'Free for members<br>Doors 20:45'] },
+    summary: 'A season identity for a film club that screens in a school gym.',
+    brief: 'One mark and one poster for twelve screenings, readable from the back of a dark room and on a phone.',
+    approach: [
+      'A black circle for the reel, a yellow beam for the projector. Cut from paper and scanned, so the edges stay soft.',
+      'Each film gets the same composition with the square moved, a small system volunteers can update in a layout file.',
+    ],
+    outcome: 'Twelve weekly posters and a membership card, all produced by club volunteers from one template.',
+    deliverables: ['Season poster', 'Weekly film poster template', 'Membership card', 'Screen slide and social set'],
+    specs: [['Size', 'A2, 420 x 594 mm'], ['Process', 'Digital print'], ['Stock', 'Grey board 200 g'], ['Run', '80 + weekly']],
+    palette: ['#1B1B1A', '#F2D33C', '#E2462B', '#D9D6CF'],
+  },
+  {
+    slug: 'typewriter-bloom', title: 'Typewriter Bloom', cat: 'Print', year: 2025,
+    client: 'Livraria Ninho', role: 'Collage, window artwork',
+    img: 'images/poster-typewriter-bloom.webp',
+    alt: 'Typewriter Bloom collage: wildflowers, ferns and an orange butterfly bursting out of a black vintage typewriter',
+    focus: '50% 60%', detail: '52% 46%', bg: '#e9e2d3',
+    type: { pos: 'top', ink: '#2a2620', size: '9.4cqw', lines: ['Typewriter Bloom'], meta: ['Small Press Weekend', 'Livraria Ninho, 3-4 May'] },
+    summary: 'An analogue collage for a bookshop’s small press weekend.',
+    brief: 'Make the shop window stop people on a narrow street, using only printed matter.',
+    approach: [
+      'Everything came from secondhand books and seed catalogues bought from the shop itself. Nothing was drawn.',
+      'The collage was built at A2, scanned at 600 dpi and printed as a giclee so the paper edges survive.',
+    ],
+    outcome: 'Window artwork, a postcard set the shop still sells, and a cover for the weekend’s zine.',
+    deliverables: ['A2 giclee print', 'Window poster', 'Postcard set of four', 'Zine cover and spread'],
+    specs: [['Size', 'A2, 420 x 594 mm'], ['Process', 'Giclee, 8 inks'], ['Stock', 'Cotton rag 310 g'], ['Run', '30 + window']],
+    palette: ['#2A2620', '#8A6F4D', '#E07A3F', '#E9E2D3'],
+    insitu: { img: 'images/scene-typewriter-bloom.webp', alt: 'The Typewriter Bloom poster taped inside a bookshop window above stacks of cloth-bound books', caption: 'Taped inside the shop window for the small press weekend.' },
+  },
+  {
+    slug: 'santo-bairro', title: 'Santo Bairro', cat: 'Illustration', year: 2025,
+    client: 'Bairro Novo Residents’ Association', role: 'Linocut, poster',
+    img: 'images/poster-santo-bairro.webp',
+    alt: 'Santo Bairro poster: three sardines with lemon slices and basil as a blue and coral linocut',
+    focus: '50% 60%', detail: '58% 54%', bg: '#f3ece1',
+    type: { pos: 'top', ink: '#2238a0', lines: ['Santo', 'Bairro'], meta: ['Street festival<br>12-13 June 2025', ''] },
+    summary: 'A hand-pulled linocut for a neighbourhood summer festival.',
+    brief: 'The residents wanted a poster that looked made by hand, because the festival is.',
+    approach: [
+      'Two blocks carved at A3 and printed by hand in ultramarine and coral. The uneven ink is the brief.',
+      'The type was set separately and printed in blue, so the same blocks can carry next year’s dates.',
+    ],
+    outcome: 'Shop windows across the neighbourhood, and a run of tea towels that funded the next year’s sound system.',
+    deliverables: ['A3 linocut poster', 'Shop window version', 'Tea towel print', 'Bunting pattern'],
+    specs: [['Size', 'A3, 297 x 420 mm'], ['Process', 'Linocut, 2 blocks'], ['Stock', 'Japanese kozo 70 g'], ['Run', '90, hand-pulled']],
+    palette: ['#2238A0', '#EF6A57', '#F3ECE1'],
+  },
+  {
+    slug: 'open-kennel', title: 'Open Kennel', cat: 'Illustration', year: 2026,
+    client: 'Casa Patas Animal Shelter', role: 'Campaign illustration',
+    img: 'images/poster-open-kennel.webp',
+    alt: 'Open Kennel poster: a geometric coral and charcoal greyhound sitting on a pale mint background',
+    focus: '50% 40%', detail: '40% 36%', bg: '#cfe6da', mount: '#e2a3a0',
+    type: { pos: 'bottom', ink: '#26302b', lines: ['Open', 'Kennel'], meta: ['Adoption weekend<br>21-22 Mar 2026', 'Casa Patas<br>Meet the dogs'] },
+    summary: 'A warm, unsentimental campaign for a shelter’s adoption weekend.',
+    brief: 'Bring families in without the sad-eyes photography every shelter poster uses.',
+    approach: [
+      'One greyhound built from circles and arcs. Greyhounds wait longest at the shelter, so the poster puts one first.',
+      'Real photographs of each dog stay on the shelter’s own pages, where they help people choose.',
+    ],
+    outcome: 'Posters, a sticker sheet and wayfinding for the weekend. Fourteen dogs went home.',
+    deliverables: ['A3 campaign poster', 'Sticker sheet', 'Wayfinding signs', 'Social and story frames'],
+    specs: [['Size', 'A3, 297 x 420 mm'], ['Process', 'Risograph, 3 drums'], ['Stock', 'Munken Print 130 g'], ['Run', '220 posters']],
+    palette: ['#EF6F5E', '#26302B', '#CFE6DA', '#E9A6A6'],
+  },
+];
+
+const CATEGORIES = ['All', 'Event', 'Music', 'Print', 'Identity', 'Illustration'];
+
+const SERVICES = [
+  {
+    id: 'poster', name: 'Poster and print', price: 'From €900', time: '2-3 weeks',
+    line: 'One poster, from three sketches to a press-ready file.',
+    includes: ['Three sketched directions, one developed', 'A1 to A3 artwork and print files', 'Two proofs on your chosen stock', 'Square and story crops'],
+  },
+  {
+    id: 'campaign', name: 'Event campaign', price: 'From €2,400', time: '4-6 weeks',
+    line: 'A key visual and everything an event pins to a wall.',
+    includes: ['Key visual and poster series', 'Programme cover and site map', 'Banner and wayfinding signs', 'Social suite in four formats'],
+  },
+  {
+    id: 'sleeve', name: 'Record sleeve', price: 'From €1,200', time: '3 weeks',
+    line: 'Sleeve artwork that still works at streaming-thumbnail size.',
+    includes: ['12-inch sleeve, front and back', 'Label artwork and inner sleeve', 'Streaming cover set', 'Tour poster adaptation'],
+  },
+  {
+    id: 'edition', name: 'Print edition', price: 'From €650 + print', time: '2 weeks',
+    line: 'Risograph or screen editions, separated and press-checked.',
+    includes: ['Artwork separated for 2-3 inks', 'Press check at a partner printer', 'Numbered edition up to 200', 'Colophon card'],
+  },
+];
+
+const PROCESS = [
+  ['Brief', 'Half a day', 'A written brief we both sign off, even if it is four lines long. Size, stock, budget and deadline are fixed here.'],
+  ['Sketch', 'Week one', 'Three pencil directions on paper. You pick one; I push it hard. No twelve-option decks.'],
+  ['Proof', 'Week two', 'Printed proofs on the real stock, checked in daylight. Colour is approved on paper, never on screen.'],
+  ['Press', 'Final days', 'Press check at the printer, delivery, and a handover folder with source files and a one-page usage note.'],
+];
+
+const FAQ = [
+  ['Do you work with clients outside Portugal?', 'Yes. About a third of my work ships abroad. Briefs and reviews happen on video calls, and I send printed proofs by courier before anything goes to press.'],
+  ['What do you need from me to start?', 'The event or release details, the sizes you need, a budget range and a deadline. Reference images help, but a clear sentence about the audience helps more.'],
+  ['How many rounds of changes are included?', 'Two rounds on the chosen direction, plus one round on the printed proof. Further rounds are billed at a half-day rate of €240.'],
+  ['Can you manage the printing?', 'Yes. I work with two offset printers, a risograph studio and a screen-print workshop in Lisbon and Porto, and I attend the press check myself.'],
+  ['Who owns the artwork afterwards?', 'You get a perpetual licence for the agreed uses. I keep the right to show the work in my portfolio and to sell a small signed edition if we agree on it.'],
+];
+
+const TOOLS = [
+  ['pencil', 'Sketchbook'], ['pen-tool', 'Vector'], ['layout', 'Layout'], ['type', 'Typesetting'],
+  ['printer', 'Risograph'], ['layers', 'Screen print'], ['scissors', 'Paper cut'], ['scan', 'Scanning'],
+];
+
+const PATH = [
+  ['2025', 'Evening course lead', 'Escola Livre de Artes Graficas', 'Ten-week course from sketch to screen print, twice a year.'],
+  ['2022', 'Independent studio', 'Rua da Prensa 14, Lisbon', 'Posters, record sleeves and small identities for venues, festivals and labels.'],
+  ['2019', 'Designer', 'Teatro do Cais', 'Three seasons of posters, programmes and foyer wayfinding.'],
+  ['2016', 'Artwork technician', 'Grafica Ribeira print shop', 'File preparation, colour separation and press checks on two offset lines.'],
+];
+/* =========================================================================
+   HELPERS
+   ========================================================================= */
+const $ = (s, r = document) => r.querySelector(s);
+const $$ = (s, r = document) => Array.from(r.querySelectorAll(s));
+const reduced = () => window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+const ic = (name, cls = '') => `<svg class="ic ${cls}" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-${name}"/></svg>`;
+const pad = (n) => String(n).padStart(2, '0');
+const bySlug = (slug) => PROJECTS.find((p) => p.slug === slug);
+const workLabel = () => { const a = $(`.nav [data-nav="${WORK}"]`); return a ? a.textContent.trim() : 'Work'; };
+const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+
+/* In-memory fallback for any preference storage (sandboxed iframes throw) */
+const store = (() => {
+  const mem = {};
+  return {
+    get(k) { try { return window.localStorage.getItem(k); } catch (e) { return mem[k] ?? null; } },
+    set(k, v) { try { window.localStorage.setItem(k, v); } catch (e) { mem[k] = v; } },
+  };
+})();
+
+/* =========================================================================
+   COMPONENTS
+   ========================================================================= */
+/* Live poster type set over the artwork */
+function posterType(p) {
+  const t = p.type;
+  if (!t) return '';
+  return `<div class="pt pt--${t.pos}${t.align === 'right' ? ' pt--right' : ''}" style="--pt-ink:${t.ink}${t.size ? ';--pt-size:' + t.size : ''}" aria-hidden="true">
+    <p class="pt-title">${t.lines.map((l) => `<span>${l}</span>`).join('')}</p>
+    <div class="pt-meta"><span>${t.meta[0]}</span><span>${t.meta[1]}</span></div>
+  </div>`;
+}
+
+/* Poster card. o: { link, cap, shape: 'square'|'story', eager, i, rv, alt } */
+function posterHTML(p, o = {}) {
+  const link = o.link !== false;
+  const tag = link ? 'a' : 'div';
+  const n = PROJECTS.indexOf(p) + 1;
+  let pos = p.focus;
+  /* Square post for art that cannot be cropped: the whole poster, mounted on a tinted square */
+  if (o.shape === 'square' && p.mount) {
+    return `<div class="poster" data-slug="${p.slug}"><div class="poster-frame is-square is-mount" style="--pbg:${p.mount}">${posterHTML(p, { link: false, alt: false })}</div></div>`;
+  }
+  if (o.shape) pos = (o.shape === 'square' && p.sq) || (p.type && p.type.pos === 'top' ? '50% 0%' : '50% 100%');
+  return `<${tag} class="poster${o.rv ? ' rv' : ''}"${link ? ` href="#/${WORK}/${p.slug}"` : ''} data-cat="${p.cat}" data-slug="${p.slug}" style="--i:${o.i || 0}">
+    <div class="poster-frame${o.shape ? ' is-' + o.shape : ''}" style="--pbg:${p.bg}">
+      <img src="${p.img}" width="1100" height="1650" alt="${o.alt === false ? '' : esc(p.alt)}"${o.eager ? '' : ' loading="lazy"'} decoding="async" style="object-position:${pos}">
+      ${posterType(p)}
+    </div>
+    ${o.cap ? `<div class="poster-cap"><span class="idx">${pad(n)}</span><span class="t">${p.title}</span>${ic('arrow-up-right', 'go')}<span class="c">${p.cat}, ${p.year}</span></div>` : ''}
+  </${tag}>`;
+}
+
+/* REPLACE: CTA band heading and line (shown on most pages) */
+function ctaHTML() {
+  return `<section class="cta-band on-ink" aria-label="Start a project">
+    <div class="wrap">
+      <div>
+        <h2 class="rv">Have a poster in mind?</h2>
+        <p class="rv" style="--i:1">Send a short brief. I reply within two working days with questions or a first estimate.</p>
+      </div>
+      <div class="btn-row rv" style="--i:2">
+        <a class="btn btn-light" href="#/contact">Start a project ${ic('arrow-right', 'ic-go')}</a>
+        <button class="btn btn-ghost-light" type="button" data-copy="${SITE.email}">${ic('copy')} Copy email</button>
+      </div>
+    </div>
+  </section>`;
+}
+
+/* =========================================================================
+   STATIC COLLECTIONS
+   ========================================================================= */
+function renderCollections() {
+  $$('[data-tools]').forEach((ul) => {
+    ul.innerHTML = TOOLS.map(([icon, label]) => `<li class="tool"><span class="tool-ic">${ic(icon)}</span><span class="tool-label">${label}</span></li>`).join('');
+  });
+  $('[data-home-grid]').innerHTML = PROJECTS.slice(0, 8).map((p, i) => posterHTML(p, { cap: true, rv: true, i: i % 4 })).join('');
+  $('[data-work-grid]').innerHTML = PROJECTS.map((p, i) => posterHTML(p, { cap: true, rv: true, i: i % 4 })).join('');
+  $('[data-index-list]').innerHTML = PROJECTS.map((p, i) => `<a class="ix-row" href="#/${WORK}/${p.slug}" data-slug="${p.slug}" data-cat="${p.cat}">
+      <span class="n">${pad(i + 1)}</span><span class="t">${p.title}</span><span class="cl">${p.client}</span><span class="ct">${p.cat}</span><span class="y num">${p.year}</span>${ic('arrow-up-right')}
+    </a>`).join('');
+  $('[data-footer-work]').innerHTML = PROJECTS.slice(0, 4).map((p) => `<li><a href="#/${WORK}/${p.slug}">${p.title}</a></li>`).join('') + `<li><a href="#/${WORK}">All projects</a></li>`;
+  $('[data-home-services]').innerHTML = SERVICES.map((s, i) => `<a class="svc-row" href="#/services" data-anchor="svc-${s.id}">
+      <span class="n">${pad(i + 1)}</span><span class="h3">${s.name}</span><span class="d">${s.line}</span><span class="p">${s.price}</span>${ic('arrow-right')}
+    </a>`).join('');
+  $('[data-svc-cards]').innerHTML = SERVICES.map((s, i) => `<article class="svc-card rv" id="svc-${s.id}" style="--i:${i % 2}">
+      <div class="top"><span class="n">${pad(i + 1)}</span><span class="meta">${s.time}</span></div>
+      <h2>${s.name}</h2>
+      <p>${s.line}</p>
+      <ul class="checks">${s.includes.map((x) => `<li>${ic('check')}<span>${x}</span></li>`).join('')}</ul>
+      <div class="price"><div><b>${s.price}</b><span>Typical timeline ${s.time}</span></div><a class="btn btn-sm" href="#/contact" data-prefill="svc:${s.id}">Request this ${ic('arrow-right', 'ic-go')}</a></div>
+    </article>`).join('');
+  $('[data-steps]').innerHTML = PROCESS.map(([h, t, d], i) => `<li class="step rv" style="--i:${i}"><span class="k">${pad(i + 1)}</span><div><h3 class="h3">${h} <small>${t}</small></h3><p>${d}</p></div></li>`).join('');
+  $('[data-faq]').innerHTML = FAQ.map(([q, a], i) => `<div class="acc-item${i === 0 ? ' is-open' : ''}">
+      <h3><button class="acc-trigger" type="button" aria-expanded="${i === 0}" aria-controls="faq-${i}" id="faq-t-${i}">${q}<span class="pm">${ic('plus')}</span></button></h3>
+      <div class="acc-panel" id="faq-${i}" role="region" aria-labelledby="faq-t-${i}"><div><p>${a}</p></div></div>
+    </div>`).join('');
+  $('[data-path]').innerHTML = PATH.map(([y, r, o, d]) => `<div class="tl-row"><span class="y">${y}</span><span class="r"><b>${r}</b><span>${o}</span></span><p>${d}</p></div>`).join('');
+  $$('[data-cta]').forEach((el) => { el.innerHTML = ctaHTML(); });
+  $$('[data-poster-mini]').forEach((el) => {
+    const p = bySlug(el.dataset.posterMini);
+    if (p) el.innerHTML = posterHTML(p, { link: false, alt: false });
+  });
+  $$('img[data-insitu]').forEach((img) => {
+    const p = bySlug(img.dataset.insitu);
+    if (!p || !p.insitu) { console.warn('data-insitu names no project with an insitu image:', img.dataset.insitu); return; }
+    img.src = p.insitu.img;
+    img.alt = p.insitu.alt;
+  });
+  /* Split the hero title into letters for the staggered rise */
+  $$('[data-letters]').forEach((el) => {
+    el.innerHTML = el.textContent.split('').map((c, i) => `<span class="ch" style="--i:${i}">${c}</span>`).join('');
+  });
+}
+
+/* =========================================================================
+   PROJECT DETAIL
+   ========================================================================= */
+function renderProject(p) {
+  const n = PROJECTS.indexOf(p);
+  const prev = PROJECTS[(n - 1 + PROJECTS.length) % PROJECTS.length];
+  const next = PROJECTS[(n + 1) % PROJECTS.length];
+  const size = p.specs[0][1];
+  const insitu = p.insitu ? `
+      <figure>
+        <div class="photo insitu rv"><img src="${p.insitu.img}" width="1500" height="1000" loading="lazy" decoding="async" alt="${esc(p.insitu.alt)}"></div>
+        <figcaption class="gal-caption rv"><span>${p.insitu.caption}</span><span class="mono">${p.client}, ${p.year}</span></figcaption>
+      </figure>` : '';
+  $('[data-project]').innerHTML = `
+  <article class="wrap case">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="#/${WORK}">${ic('arrow-left')} ${workLabel()}</a><span class="sep" aria-hidden="true"></span><span aria-current="page">${p.title}</span></nav>
+    <div class="case-grid">
+      <div class="case-poster rv">
+        ${posterHTML(p, { link: false, eager: true })}
+        <p class="zoom-hint"><span>${size}</span><span>Project ${n + 1} of ${PROJECTS.length}</span></p>
+      </div>
+      <div class="case-info">
+        <ul class="chips rv" aria-label="Category and year"><li class="chip">${p.cat}</li><li class="chip num">${p.year}</li></ul>
+        <h1 class="h1 rv" style="--i:1">${p.title}</h1>
+        <p class="lead rv" style="--i:2">${p.summary}</p>
+        <dl class="case-meta rv" style="--i:3">
+          <div><dt>Client</dt><dd>${p.client}</dd></div>
+          <div><dt>Year</dt><dd class="num">${p.year}</dd></div>
+          <div><dt>Role</dt><dd>${p.role}</dd></div>
+          <div><dt>Category</dt><dd>${p.cat}</dd></div>
+        </dl>
+        <section class="case-block rv"><h2>Brief</h2><p class="body">${p.brief}</p></section>
+        <section class="case-block rv"><h2>Approach</h2>${p.approach.map((a) => `<p class="body">${a}</p>`).join('')}</section>
+        <section class="case-block rv"><h2>Outcome</h2><p class="body">${p.outcome}</p></section>
+        <section class="case-block rv"><h2>Deliverables</h2><ul class="deliv">${p.deliverables.map((d) => `<li>${ic('check')}<span>${d}</span></li>`).join('')}</ul></section>
+        <section class="case-block rv"><h2>Print specification</h2><dl class="specs">${p.specs.map(([k, v]) => `<div><dt>${k}</dt><dd>${v.replace(/ (mm|cm|g|inks?|drums?|colours)\b/g, '\u00a0$1')}</dd></div>`).join('')}</dl></section>
+        <section class="case-block rv"><h2>Palette</h2><div class="swatches">${p.palette.map((c) => `<button class="swatch" type="button" data-copy="${c}" aria-label="Copy colour ${c}"><i style="--c:${c}"></i><span>${c}${ic('copy')}</span></button>`).join('')}</div></section>
+        <div class="btn-row rv" style="margin-top:44px">
+          <a class="btn" href="#/contact" data-prefill="like:${p.slug}">Start a similar project ${ic('arrow-right', 'ic-go')}</a>
+          <a class="btn btn-ghost" href="#/${WORK}">All projects</a>
+        </div>
+      </div>
+    </div>
+
+    <section class="case-gallery" aria-label="Images">
+      <h2 class="chip-label rv">${p.insitu ? 'In place' : 'Up close'}</h2>
+      ${p.insitu ? insitu : `
+      <figure>
+        <div class="detail-crop is-wide rv" style="--pbg:${p.bg}"><img src="${p.img}" width="1100" height="1650" loading="lazy" decoding="async" alt="Close-up of the ${esc(p.title)} artwork showing the print texture" style="transform-origin:${p.detail}"></div>
+        <figcaption class="gal-caption rv"><span>Detail at roughly print size. ${p.specs[1][1]} on ${p.specs[2][1]}.</span><span class="mono">${p.client}, ${p.year}</span></figcaption>
+      </figure>`}
+      <figure class="formats-wrap">
+        <div class="formats${p.insitu ? ' has-detail' : ''} rv">
+          <figure>${posterHTML(p, { link: false, alt: false })}<figcaption>Poster, ${p.specs[0][1].split(',')[0]}</figcaption></figure>
+          <figure>${posterHTML(p, { link: false, alt: false, shape: 'square' })}<figcaption>Square post</figcaption></figure>
+          <figure>${posterHTML(p, { link: false, alt: false, shape: 'story' })}<figcaption>Story</figcaption></figure>
+          ${p.insitu ? `<figure><div class="detail-crop" style="--pbg:${p.bg}"><img src="${p.img}" width="1100" height="1650" loading="lazy" decoding="async" alt="Close-up of the ${esc(p.title)} artwork showing the print texture" style="transform-origin:${p.detail}"></div><figcaption>Detail, ${p.specs[1][1].toLowerCase()}</figcaption></figure>` : ''}
+        </div>
+        <figcaption class="gal-caption"><span>One artwork, re-set for every format the ${p.cat === 'Music' ? 'venue' : 'client'} needed.</span></figcaption>
+      </figure>
+    </section>
+
+    <nav class="case-nav" aria-label="More projects">
+      <a href="#/${WORK}/${prev.slug}" class="prev">${posterHTML(prev, { link: false, alt: false })}<span><small>${ic('arrow-left')} Previous</small><b>${prev.title}</b></span></a>
+      <a href="#/${WORK}/${next.slug}" class="next"><span><small>Next ${ic('arrow-right')}</small><b>${next.title}</b></span>${posterHTML(next, { link: false, alt: false })}</a>
+    </nav>
+  </article>`;
+}
+
+/* =========================================================================
+   ROUTER
+   Route state lives in JS (sandboxed iframes can block hash navigation).
+   The URL is synced with pushState inside try/catch.
+   ========================================================================= */
+const pages = {};
+$$('[data-page]').forEach((el) => { pages[el.dataset.page] = el; el.tabIndex = -1; /* focus target after a route change */ });
+let current = null;
+let routeToken = 0;
+
+function parse(hash) {
+  const path = (hash || '').replace(/^#/, '').replace(/\/+$/, '') || '/';
+  if (path === '/' || path === '') return { page: 'home', path: '/' };
+  const m = path.match(/^\/([a-z0-9-]+)\/([a-z0-9-]+)$/);
+  if (m && m[1] === WORK) return bySlug(m[2]) ? { page: 'project', slug: m[2], path } : { page: 'not-found', path };
+  const key = path.slice(1);
+  if (pages[key] && !['home', 'project', 'not-found'].includes(key)) return { page: key, path };
+  return { page: 'not-found', path };
+}
+
+function setNav(page) {
+  const navKey = page === 'project' ? WORK : page;
+  $$('[data-nav]').forEach((a) => {
+    if (a.dataset.nav === navKey) a.setAttribute('aria-current', 'page');
+    else a.removeAttribute('aria-current');
+  });
+}
+
+function navigate(path, opts = {}) {
+  const route = parse('#' + path);
+  if (opts.push !== false) {
+    try { history.pushState({ path }, '', '#' + path); } catch (e) { /* sandbox: keep JS state only */ }
+  }
+  show(route, opts);
+}
+
+function show(route, opts = {}) {
+  const token = ++routeToken;
+  const next = pages[route.page];
+  const same = current && current.el === next && current.slug === route.slug;
+  closeMenu(false);
+  if (same) {
+    afterShow(next, route, opts, false);
+    return;
+  }
+  const swap = () => {
+    if (token !== routeToken) return;
+    if (current) { current.el.hidden = true; current.el.classList.remove('is-leaving', 'is-entered', 'is-entering'); }
+    else Object.values(pages).forEach((pg) => { if (pg !== next) pg.hidden = true; });
+    if (route.page === 'project') renderProject(bySlug(route.slug));
+    next.hidden = false;
+    next.classList.remove('is-entered');
+    next.classList.add('is-entering');
+    window.scrollTo(0, 0);
+    void next.offsetWidth;
+    requestAnimationFrame(() => {
+      next.classList.remove('is-entering');
+      next.classList.add('is-entered');
+    });
+    current = { el: next, slug: route.slug };
+    afterShow(next, route, opts, true);
+  };
+  if (current && !opts.initial && !reduced()) {
+    current.el.classList.add('is-leaving');
+    setTimeout(swap, 170);
+  } else swap();
+}
+
+function afterShow(el, route, opts, changed) {
+  const p = route.page === 'project' ? bySlug(route.slug) : null;
+  document.title = p ? `${p.title} | ${SITE.name}` : el.dataset.title;
+  setNav(route.page);
+  if (changed) observeReveals(el);
+  if (route.page === 'contact' && opts.prefill) applyPrefill(opts.prefill);
+  if (opts.anchor) {
+    const target = document.getElementById(opts.anchor);
+    if (target) {
+      setTimeout(() => {
+        target.scrollIntoView({ behavior: reduced() ? 'auto' : 'smooth', block: 'start' });
+        if (target.classList.contains('svc-card')) { target.classList.add('is-flash'); setTimeout(() => target.classList.remove('is-flash'), 1400); }
+      }, changed ? 120 : 0);
+    }
+  } else if (!changed) {
+    window.scrollTo({ top: 0, behavior: reduced() ? 'auto' : 'smooth' });
+  }
+  if (!opts.initial && changed) el.focus({ preventScroll: true });
+}
+
+/* All internal links run through the router; in-page anchors scroll by script */
+document.addEventListener('click', (e) => {
+  const a = e.target.closest('a[href^="#"]');
+  if (!a) return;
+  const href = a.getAttribute('href');
+  e.preventDefault();
+  if (a.hasAttribute('data-skip')) { const m = $('#main'); m.focus({ preventScroll: true }); m.scrollIntoView(); return; }
+  if (href.startsWith('#/')) {
+    navigate(href.slice(1), { anchor: a.dataset.anchor, prefill: a.dataset.prefill });
+  } else {
+    const t = document.getElementById(href.slice(1));
+    if (t) t.scrollIntoView({ behavior: reduced() ? 'auto' : 'smooth', block: 'start' });
+  }
+});
+window.addEventListener('popstate', () => show(parse(location.hash)));
+window.addEventListener('hashchange', () => {
+  const r = parse(location.hash);
+  if (!current || current.el !== pages[r.page] || current.slug !== r.slug) show(r);
+});
+
+/* =========================================================================
+   REVEAL ON SCROLL (content is visible without JS; reveals only under .js)
+   ========================================================================= */
+const io = 'IntersectionObserver' in window ? new IntersectionObserver((entries) => {
+  entries.forEach((en) => { if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); } });
+}, { rootMargin: '0px 0px -6% 0px', threshold: 0.06 }) : null;
+
+function observeReveals(root) {
+  const items = $$('.rv:not(.in)', root);
+  if (!io || reduced()) { items.forEach((el) => el.classList.add('in')); return; }
+  requestAnimationFrame(() => {
+    items.forEach((el) => {
+      const r = el.getBoundingClientRect();
+      if (r.top < window.innerHeight * 0.96) el.classList.add('in');
+      else io.observe(el);
+    });
+  });
+}
+/* Safety net: anything still hidden after a long scroll pause is shown */
+let revealTimer;
+window.addEventListener('scroll', () => {
+  clearTimeout(revealTimer);
+  revealTimer = setTimeout(() => {
+    $$('.page:not([hidden]) .rv:not(.in)').forEach((el) => { if (el.getBoundingClientRect().top < window.innerHeight) el.classList.add('in'); });
+  }, 400);
+}, { passive: true });
+
+/* Header gains its paper backdrop once the page moves */
+const header = $('.site-header');
+const onScroll = () => header.classList.toggle('is-stuck', window.scrollY > 8);
+window.addEventListener('scroll', onScroll, { passive: true });
+
+/* =========================================================================
+   MOBILE MENU (focus-trapped sheet, Esc to close)
+   ========================================================================= */
+const sheet = $('#sheet');
+const openBtn = $('[data-menu-open]');
+function openMenu() {
+  sheet.hidden = false;
+  requestAnimationFrame(() => sheet.classList.add('is-open'));
+  openBtn.setAttribute('aria-expanded', 'true');
+  document.body.style.overflow = 'hidden';
+  setTimeout(() => { const a = $('.sheet-nav a', sheet); if (a) a.focus(); }, 60);
+}
+function closeMenu(returnFocus = true) {
+  if (sheet.hidden) return;
+  sheet.classList.remove('is-open');
+  openBtn.setAttribute('aria-expanded', 'false');
+  document.body.style.overflow = '';
+  setTimeout(() => { if (!sheet.classList.contains('is-open')) sheet.hidden = true; }, 300);
+  if (returnFocus) openBtn.focus();
+}
+openBtn.addEventListener('click', openMenu);
+$('[data-menu-close]').addEventListener('click', () => closeMenu());
+document.addEventListener('keydown', (e) => {
+  if (e.key === 'Escape' && !sheet.hidden) closeMenu();
+  if (e.key === 'Tab' && !sheet.hidden) {
+    const f = $$('a, button', sheet).filter((x) => x.offsetParent);
+    const first = f[0], last = f[f.length - 1];
+    if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+    else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+  }
+});
+window.addEventListener('resize', () => { if (window.innerWidth > 1023) closeMenu(false); });
+
+/* =========================================================================
+   TOAST + COPY (clipboard API is blocked in sandboxed iframes)
+   ========================================================================= */
+const toast = $('[data-toast]');
+let toastTimer;
+function showToast(msg) {
+  $('[data-toast-text]').textContent = msg;
+  toast.classList.add('is-on');
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => toast.classList.remove('is-on'), 2200);
+}
+function fallbackCopy(text) {
+  try {
+    const ta = document.createElement('textarea');
+    ta.value = text; ta.setAttribute('readonly', ''); ta.style.position = 'fixed'; ta.style.opacity = '0';
+    document.body.appendChild(ta); ta.select(); document.execCommand('copy'); ta.remove();
+  } catch (e) { /* nothing else to try */ }
+}
+function copyText(text) {
+  if (window.origin === 'null' || !navigator.clipboard || !window.isSecureContext) { fallbackCopy(text); return; }
+  try { navigator.clipboard.writeText(text).catch(() => fallbackCopy(text)); } catch (e) { fallbackCopy(text); }
+}
+document.addEventListener('click', (e) => {
+  const b = e.target.closest('[data-copy]');
+  if (!b) return;
+  const v = b.dataset.copy;
+  copyText(v);
+  showToast(v.startsWith('#') ? `Copied ${v}` : v.startsWith('@') ? `Copied ${v}` : v.includes('@') ? 'Email address copied' : 'Copied to clipboard');
+});
+$('[data-top]').addEventListener('click', () => window.scrollTo({ top: 0, behavior: reduced() ? 'auto' : 'smooth' }));
+
+/* =========================================================================
+   WORK INDEX: filters, search, view switch, empty state
+   ========================================================================= */
+const work = { cat: 'All', q: '', view: store.get('work-view') === 'index' ? 'index' : 'grid' };
+function renderFilters() {
+  $('[data-filters]').innerHTML = CATEGORIES.map((c) => {
+    const n = c === 'All' ? PROJECTS.length : PROJECTS.filter((p) => p.cat === c).length;
+    return `<button type="button" aria-pressed="${work.cat === c}" data-cat="${c}">${c}<sup>${n}</sup></button>`;
+  }).join('');
+}
+function matches(p) {
+  if (work.cat !== 'All' && p.cat !== work.cat) return false;
+  if (!work.q) return true;
+  const hay = [p.title, p.client, p.cat, p.role, p.year, p.summary, ...p.specs.map((s) => s[1])].join(' ').toLowerCase();
+  return work.q.split(/\s+/).every((w) => hay.includes(w));
+}
+function applyWork() {
+  const shown = PROJECTS.filter(matches);
+  const set = new Set(shown.map((p) => p.slug));
+  $$('[data-work-grid] .poster').forEach((el) => { el.hidden = !set.has(el.dataset.slug); if (!el.hidden) el.classList.add('in'); });
+  $$('[data-index-list] .ix-row').forEach((el) => { el.hidden = !set.has(el.dataset.slug); });
+  const none = shown.length === 0;
+  $('[data-empty]').hidden = !none;
+  $('[data-work-grid]').hidden = none || work.view !== 'grid';
+  $('[data-work-index]').hidden = none || work.view !== 'index';
+  $('[data-count]').textContent = `Showing ${shown.length} of ${PROJECTS.length} projects${work.cat !== 'All' ? ` in ${work.cat}` : ''}${work.q ? ` matching “${work.q}”` : ''}`;
+  $$('[data-view]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.view === work.view)));
+  if (shown.length) setPreview(shown[0]);
+}
+function setPreview(p) {
+  const box = $('[data-ix-preview]');
+  if (box.dataset.slug === p.slug) return;
+  box.dataset.slug = p.slug;
+  box.innerHTML = posterHTML(p, { link: false, alt: false, eager: true }) + `<p>${p.summary}</p>`;
+  $$('.ix-row').forEach((r) => r.classList.toggle('is-hot', r.dataset.slug === p.slug));
+}
+$('[data-filters]').addEventListener('click', (e) => {
+  const b = e.target.closest('button[data-cat]');
+  if (!b) return;
+  work.cat = b.dataset.cat;
+  $$('[data-filters] button').forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
+  applyWork();
+});
+const search = $('[data-search]');
+search.addEventListener('input', () => { work.q = search.value.trim().toLowerCase(); applyWork(); });
+search.addEventListener('keydown', (e) => { if (e.key === 'Escape') { search.value = ''; work.q = ''; applyWork(); } });
+$$('[data-view]').forEach((b) => b.addEventListener('click', () => { work.view = b.dataset.view; store.set('work-view', work.view); applyWork(); }));
+$('[data-clear]').addEventListener('click', () => {
+  work.cat = 'All'; work.q = ''; search.value = '';
+  renderFilters(); applyWork(); search.focus();
+});
+$('[data-index-list]').addEventListener('mouseover', (e) => { const r = e.target.closest('.ix-row'); if (r) setPreview(bySlug(r.dataset.slug)); });
+$('[data-index-list]').addEventListener('focusin', (e) => { const r = e.target.closest('.ix-row'); if (r) setPreview(bySlug(r.dataset.slug)); });
+
+/* =========================================================================
+   ACCORDION (plus icon rotates to a cross; height via grid rows)
+   ========================================================================= */
+$('[data-faq]').addEventListener('click', (e) => {
+  const t = e.target.closest('.acc-trigger');
+  if (!t) return;
+  const item = t.closest('.acc-item');
+  const open = !item.classList.contains('is-open');
+  item.classList.toggle('is-open', open);
+  t.setAttribute('aria-expanded', String(open));
+});
+
+/* =========================================================================
+   BRIEF FORM (demo: validates, shows a loading state, then echoes the brief)
+   The sandbox has no allow-forms, so the button is type="button".
+   ========================================================================= */
+const form = $('[data-brief-form]');
+const success = $('[data-success]');
+const submitBtn = $('[data-submit]');
+let tried = false;
+const msg = $('#f-msg');
+msg.addEventListener('input', () => { $('[data-chars]').textContent = `${Math.min(msg.value.length, 1200)} / 1200`; if (msg.value.length > 1200) msg.value = msg.value.slice(0, 1200); });
+
+$$('[data-seg]').forEach((group) => {
+  const radios = $$('[role="radio"]', group);
+  const select = (b, focus) => {
+    radios.forEach((r) => { r.setAttribute('aria-checked', String(r === b)); r.tabIndex = r === b ? 0 : -1; });
+    if (focus) b.focus();
+    if (tried) validate();
+  };
+  radios.forEach((r, i) => { r.tabIndex = i === 0 ? 0 : -1; });
+  group.addEventListener('click', (e) => { const b = e.target.closest('[role="radio"]'); if (b) select(b); });
+  group.addEventListener('keydown', (e) => {
+    const i = radios.indexOf(document.activeElement);
+    if (i < 0) return;
+    if (e.key === 'ArrowRight' || e.key === 'ArrowDown') { e.preventDefault(); select(radios[(i + 1) % radios.length], true); }
+    if (e.key === 'ArrowLeft' || e.key === 'ArrowUp') { e.preventDefault(); select(radios[(i - 1 + radios.length) % radios.length], true); }
+  });
+  group.selectValue = (v) => { const b = radios.find((r) => r.dataset.value === v); if (b) select(b); };
+});
+const typeValue = () => { const b = $('[data-seg="type"] [aria-checked="true"]'); return b ? b.dataset.value : ''; };
+
+function setError(name, bad) {
+  const field = $(`[data-field="${name}"]`);
+  field.classList.toggle('has-error', bad);
+  const input = $('input, textarea, select', field);
+  const err = $('.err', field);
+  if (err && !err.id) err.id = `err-${name}`;
+  if (input) {
+    input.setAttribute('aria-invalid', String(bad));
+    if (bad) input.setAttribute('aria-describedby', err.id); else input.removeAttribute('aria-describedby');
+  }
+  return bad;
+}
+function validate() {
+  const v = (id) => $(id).value.trim();
+  const bad = [];
+  if (setError('name', v('#f-name').length < 2)) bad.push('#f-name');
+  if (setError('email', !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v('#f-email')))) bad.push('#f-email');
+  if (setError('type', !typeValue())) bad.push('[data-seg="type"] [role="radio"]');
+  const d = v('#f-date');
+  let dateBad = false;
+  if (d) { const min = new Date(); min.setHours(0, 0, 0, 0); min.setDate(min.getDate() + 14); dateBad = new Date(d + 'T00:00:00') < min; }
+  if (setError('date', dateBad)) bad.push('#f-date');
+  if (setError('message', v('#f-msg').length < 20)) bad.push('#f-msg');
+  $('[data-form-summary]').classList.toggle('is-on', bad.length > 0);
+  return bad;
+}
+function submitBrief() {
+  tried = true;
+  const bad = validate();
+  if (bad.length) { $(bad[0]).focus(); return; }
+  submitBtn.classList.add('is-loading');
+  submitBtn.setAttribute('aria-disabled', 'true');
+  $('[data-submit-label]').textContent = 'Sending';
+  setTimeout(() => {
+    const rows = [['Name', $('#f-name').value], ['Email', $('#f-email').value], ['Project', typeValue()], ['Budget', $('#f-budget').value || 'Not sure yet'], ['Needed by', $('#f-date').value || 'Flexible'], ['Brief', $('#f-msg').value]];
+    $('[data-summary]').innerHTML = rows.map(([k, v]) => `<dt>${k}</dt><dd>${esc(v.trim())}</dd>`).join('');
+    form.hidden = true;
+    success.hidden = false;
+    requestAnimationFrame(() => success.classList.add('is-on'));
+    success.focus({ preventScroll: true });
+    success.scrollIntoView({ behavior: reduced() ? 'auto' : 'smooth', block: 'center' });
+    submitBtn.classList.remove('is-loading');
+    submitBtn.removeAttribute('aria-disabled');
+    $('[data-submit-label]').textContent = 'Send brief';
+    showToast('Brief kept on this page. Nothing was sent.');
+  }, 950);
+}
+submitBtn.addEventListener('click', submitBrief);
+form.addEventListener('keydown', (e) => {
+  if ((e.key === 'Enter' && !e.isComposing) && e.target.matches('input')) { e.preventDefault(); submitBrief(); }
+});
+form.addEventListener('input', () => { if (tried) validate(); });
+form.addEventListener('change', () => { if (tried) validate(); });
+$('[data-reset]').addEventListener('click', () => {
+  ['#f-name', '#f-email', '#f-date', '#f-msg'].forEach((s) => { $(s).value = ''; });
+  $('#f-budget').value = '';
+  $$('[data-seg="type"] [role="radio"]').forEach((r) => r.setAttribute('aria-checked', 'false'));
+  $('[data-chars]').textContent = '0 / 1200';
+  tried = false;
+  ['name', 'email', 'type', 'date', 'message'].forEach((n) => setError(n, false));
+  $('[data-form-summary]').classList.remove('is-on');
+  success.classList.remove('is-on');
+  success.hidden = true;
+  form.hidden = false;
+  $('#f-name').focus();
+});
+
+/* REPLACE: one entry per category: which project type "Start a similar project" selects in the brief form */
+const PREFILL_TYPE = { Event: 'Event campaign', Music: 'Poster and print', Print: 'Print edition', Identity: 'Something else', Illustration: 'Poster and print' };
+function applyPrefill(key) {
+  if (form.hidden) $('[data-reset]').click();
+  const seg = $('[data-seg="type"]');
+  let text = '';
+  if (key === 'archive') { seg.selectValue('Something else'); text = 'Could you send me a link to the full archive? I am especially interested in '; }
+  else if (key.startsWith('svc:')) { const s = SERVICES.find((x) => x.id === key.slice(4)); if (s) seg.selectValue(s.name); }
+  else if (key.startsWith('like:')) { const p = bySlug(key.slice(5)); if (p) { seg.selectValue(PREFILL_TYPE[p.cat]); text = `Something in the spirit of ${p.title}: `; } }
+  if (text && !msg.value.trim()) { msg.value = text; msg.dispatchEvent(new Event('input')); }
+}
+
+/* Newsletter (demo) */
+$('[data-news]').addEventListener('click', newsSubmit);
+$('#f-news').addEventListener('keydown', (e) => { if ((e.key === 'Enter' && !e.isComposing)) { e.preventDefault(); newsSubmit(); } });
+function newsSubmit() {
+  const input = $('#f-news');
+  const hint = $('[data-news-hint]');
+  const ok = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(input.value.trim());
+  input.setAttribute('aria-invalid', String(!ok));
+  hint.classList.toggle('is-error', !ok);
+  hint.textContent = ok ? 'Thanks. In the live site you would now be on the list.' : 'That email looks incomplete. Try name@studio.example.';
+  if (ok) { input.value = ''; showToast('Subscribed (demo only)'); }
+}
+
+/* =========================================================================
+   BOOT
+   ========================================================================= */
+renderCollections();
+renderFilters();
+applyWork();
+onScroll();
+show(parse(location.hash), { initial: true });
+</script>
+</body>
+</html>

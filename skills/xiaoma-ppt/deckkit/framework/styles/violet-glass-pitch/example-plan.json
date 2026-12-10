@@ -1,0 +1,8 @@
+{"id":"violet-demo","title":"合板 · 种子轮路演","contentLocale":"zh","contentDirection":"ltr","slides":[
+ {"recipe":"cover","text":{"m-cover-8":"合板","m-cover-10":"种子轮 · 2400 万","m-cover-11":"把协作\n变简单。","m-cover-12":"小团队共用的一块计划板。"}},
+ {"recipe":"problem","text":{"m-problem-28":"合板","m-problem-33":"找到下一步\n该做什么。","m-problem-34":"团队不缺努力，缺的是一处看全的上下文。","m-problem-37":"现在","m-problem-38":"6.5 小时","m-problem-39":"每人每周浪费在找信息上"}},
+ {"recipe":"solution","text":{"m-solution-48":"合板","m-solution-50":"让上下文\n随手可得。","m-solution-51":"一个活的项目页，把简报、任务和决定放在一起。","m-solution-54":"收集","m-solution-55":"简报、任务与问题都在一处","m-solution-57":"决定"}},
+ {"recipe":"evidence","text":{"m-evidence-69":"合板","m-evidence-71":"试点信号","m-evidence-72":"十二个团队，六周试点。","m-evidence-74":"32%","m-evidence-75":"找决定的时间更少","m-evidence-76":"示例数据"}},
+ {"recipe":"model","text":{"m-model-99":"合板","m-model-101":"从小开始，一起长大。","m-model-102":"按工作区计费，不按人头。","m-model-104":"小团队","m-model-105":"¥168 / 月","m-model-106":"最多五位协作成员。"}},
+ {"recipe":"closing","text":{"m-closing-167":"合板","m-closing-168":"换一种更安静的工作方式。","m-closing-173":"十个试点席位开放中","m-closing-174":"本期 11 月 2 日开始。","m-closing-178":"pilot@heban.example","m-closing-181":"heban.example/pilot"}}
+]}

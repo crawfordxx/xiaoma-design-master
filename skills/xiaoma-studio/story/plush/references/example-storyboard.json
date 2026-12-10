@@ -1,0 +1,342 @@
+{
+  "lang": "zh",
+  "style": "felt",
+  "product": {
+    "name": "合板",
+    "url": "heban.example",
+    "mark": "assets/heban-mark.svg",
+    "markBg": "#0E7C66",
+    "markFill": true
+  },
+  "palette": {
+    "brand": "#0E7C66",
+    "accents": [
+      "#F4B942"
+    ],
+    "highlight": "#F4B942"
+  },
+  "fonts": {
+    "display": "Noto Sans SC",
+    "ui": "Noto Sans SC"
+  },
+  "human": {
+    "name": "小马",
+    "role": "合板团队"
+  },
+  "workspace": {
+    "projectTitle": "合板 · 40 秒",
+    "channel": "#讲清合板",
+    "conceptLabel": "概念片",
+    "sticker": "真的能省一半时间！！！"
+  },
+  "chat": {
+    "open": {
+      "text": "谁能用 40 秒讲清合板？",
+      "icon": "message-circle"
+    },
+    "hero_joke": {
+      "text": "合板？是拼图吗？",
+      "icon": "puzzle"
+    },
+    "wall_q": {
+      "text": "这些是真实界面吗？",
+      "icon": "images"
+    },
+    "wall_a": {
+      "text": "都是真实界面，每块都在说话。",
+      "icon": "badge-check"
+    },
+    "slot_q": {
+      "text": "我是智能体，也能用吗？",
+      "icon": "bot"
+    },
+    "slot_a": {
+      "text": "能，一句话就能开工。",
+      "icon": "check"
+    },
+    "proof_q": {
+      "text": "数据是编的吗？",
+      "icon": "search"
+    },
+    "proof_a": {
+      "text": "来自公开的试点报告。",
+      "icon": "file-text"
+    },
+    "how_q": {
+      "text": "小白也能直接上手吗？",
+      "icon": "help-circle"
+    },
+    "how_a": {
+      "text": "能，一句话就能新建项目。",
+      "icon": "book-open"
+    },
+    "proof_joke": {
+      "text": "实测？不会是测了一个人吧？",
+      "icon": "flask-conical"
+    },
+    "bite": {
+      "text": "哎呀，咬到拍了。",
+      "icon": "music"
+    },
+    "sticker": {
+      "text": "贴一张小贴纸。",
+      "icon": "sticker"
+    },
+    "source": {
+      "text": "出处呢？",
+      "icon": "search"
+    },
+    "fair": {
+      "text": "行吧。",
+      "icon": "thumbs-up"
+    },
+    "tagline": {
+      "text": "这就是宣传语本身。",
+      "icon": "type"
+    },
+    "taste": {
+      "text": "尝了一口渲染，真香。",
+      "icon": "sparkles"
+    },
+    "close": {
+      "text": "好，现在我能讲清楚了。",
+      "icon": "check"
+    }
+  },
+  "scenes": {
+    "brand": {
+      "label": "合板",
+      "headline": [
+        "协作，",
+        "像拼图一样。"
+      ],
+      "highlight": "拼图",
+      "sub": "一块板看全任务、文档和讨论。",
+      "peeks": [
+        "assets/media/peek-1.png",
+        "assets/media/peek-2.png",
+        "assets/media/peek-3.png",
+        "assets/media/peek-4.png"
+      ]
+    },
+    "what": {
+      "label": "它是什么",
+      "kind": "工具",
+      "headline": [
+        "一块板。",
+        "全都在。"
+      ],
+      "highlight": [
+        "一块板",
+        "全都在"
+      ],
+      "sub": "任务、文档、讨论、进度，不再分散在三处。",
+      "chips": [
+        {
+          "icon": "kanban",
+          "text": "看板"
+        },
+        {
+          "icon": "file-text",
+          "text": "文档"
+        },
+        {
+          "icon": "message-square",
+          "text": "讨论"
+        }
+      ],
+      "categories": [
+        "市场",
+        "产品",
+        "设计",
+        "研发"
+      ],
+      "wall": [
+        {
+          "src": "assets/media/wall-1.png",
+          "cat": 0,
+          "video": false
+        },
+        {
+          "src": "assets/media/wall-2.png",
+          "cat": 1,
+          "video": false
+        },
+        {
+          "src": "assets/media/wall-3.png",
+          "cat": 2,
+          "video": false
+        },
+        {
+          "src": "assets/media/wall-4.png",
+          "cat": 3,
+          "video": false
+        },
+        {
+          "src": "assets/media/wall-5.png",
+          "cat": 0,
+          "video": false
+        },
+        {
+          "src": "assets/media/wall-6.png",
+          "cat": 1,
+          "video": false
+        },
+        {
+          "src": "assets/media/wall-7.png",
+          "cat": 2,
+          "video": false
+        },
+        {
+          "src": "assets/media/wall-8.png",
+          "cat": 3,
+          "video": false
+        }
+      ]
+    },
+    "fit": {
+      "label": "和谁一起用",
+      "headline": [
+        "你的团队，",
+        "你的工具。"
+      ],
+      "items": [
+        {
+          "name": "日历",
+          "icon": "calendar"
+        },
+        {
+          "name": "代码仓",
+          "icon": "git-branch"
+        },
+        {
+          "name": "邮件",
+          "icon": "mail"
+        }
+      ],
+      "chip": "已接入",
+      "more": "+ 更多集成",
+      "finePrint": ""
+    },
+    "how": {
+      "label": "怎么用",
+      "steps": [
+        "新建。",
+        "拖入。",
+        "完成。"
+      ],
+      "button": "新建项目",
+      "buttonDone": "已新建",
+      "buttonIcon": "mouse-pointer-click",
+      "cardTitle": "合板",
+      "input": "把本周的三件事拆成任务，分给小周和小李，周五前完成。",
+      "inputHighlight": "周五前完成",
+      "dialog": {
+        "title": "确认分配",
+        "label": "负责人",
+        "value": "小周 · 小李",
+        "approve": "确认",
+        "deny": "取消"
+      },
+      "resultLine": "已创建 {x}",
+      "resultValues": [
+        "三张任务卡",
+        "两位负责人",
+        "一个截止日"
+      ],
+      "sub": "一句话拆完一周的活。",
+      "results": [
+        "assets/media/result-1.png",
+        "assets/media/result-2.png",
+        "assets/media/result-3.png"
+      ]
+    },
+    "proof": {
+      "label": "为什么信",
+      "headline": [
+        "实测。",
+        "不是估计。"
+      ],
+      "sub": "六个团队、六周试点。",
+      "stamp": "实测",
+      "stampIcon": "badge-check",
+      "cards": [
+        "assets/media/card-1.png",
+        "assets/media/card-2.png",
+        "assets/media/card-3.png",
+        "assets/media/card-4.png",
+        "assets/media/card-5.png",
+        "assets/media/card-6.png"
+      ]
+    }
+  },
+  "end": {
+    "headline": [
+      "换一种",
+      "更安静的协作。"
+    ],
+    "highlight": "更安静",
+    "sub": "免费试用 14 天。",
+    "url": "heban.example"
+  },
+  "sources": [
+    {
+      "fact": "试点团队每周少开一次周会",
+      "url": "heban.example/pilot"
+    },
+    {
+      "fact": "上手时间中位数三分钟",
+      "url": "heban.example/pilot"
+    }
+  ],
+  "ui": {
+    "share": "分享",
+    "render": "导出",
+    "play": "播放",
+    "preview": "预览",
+    "timeline": "时间线",
+    "online": "5 人在线",
+    "composer": "写一句回复…",
+    "dropZone": "把镜头拖到这里",
+    "tracks": [
+      "镜头",
+      "字幕",
+      "动效",
+      "配乐",
+      "音效"
+    ],
+    "clips": {
+      "logo_rise": "标志升起",
+      "logo_strip": "标志条",
+      "music": "配乐 · {bpm} BPM",
+      "sfx": "界面音"
+    }
+  },
+  "crew": [
+    {
+      "id": "c1",
+      "name": "豆豆",
+      "role": "导演"
+    },
+    {
+      "id": "c2",
+      "name": "查查",
+      "role": "事实核查"
+    },
+    {
+      "id": "c3",
+      "name": "板板",
+      "role": "版式"
+    },
+    {
+      "id": "c4",
+      "name": "蹦蹦",
+      "role": "动画"
+    },
+    {
+      "id": "c5",
+      "name": "咚咚",
+      "role": "声音"
+    }
+  ]
+}
