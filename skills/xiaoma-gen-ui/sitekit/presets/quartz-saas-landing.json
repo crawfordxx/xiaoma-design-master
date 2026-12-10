@@ -5,12 +5,12 @@
  "en": "Quartz SaaS Landing",
  "note": "A complete AI SaaS marketing site in a quiet monochrome style with one restrained blue. A calm centred hero sits over a double-framed product dashboard, followe",
  "tokens": {
-  "bg": "#FFFFFF",
+  "bg": "#ffffff",
   "surface": "#F2F2F4",
   "ink": "#111114",
   "muted": "#55565E",
   "accent": "#9a5b0b",
-  "accentInk": "#ffffff",
+  "accentInk": "rgb(255, 255, 255)",
   "accent2": "#e1a04a",
   "radius": "16px",
   "font": "sans",
@@ -217,5 +217,43 @@
    ]
   }
  ],
- "sectionsCount": 14
+ "sectionsCount": 14,
+ "metrics": {
+  "bodyFont": "Onest",
+  "bodySize": 16,
+  "bodyColor": "rgb(17, 17, 20)",
+  "bg": "rgb(255, 255, 255)",
+  "h1": {
+   "size": 92,
+   "weight": "570",
+   "ls": "-2.3px",
+   "lh": "96.6px",
+   "family": "Onest",
+   "transform": "none"
+  },
+  "h2": {
+   "size": 52,
+   "weight": "500",
+   "ls": "-1.976px",
+   "family": "Onest"
+  },
+  "p": {
+   "size": 20,
+   "lh": "27px",
+   "color": "rgb(85, 86, 94)"
+  },
+  "btn": {
+   "padX": 16,
+   "padY": 10,
+   "radius": 999,
+   "size": 14,
+   "weight": "600",
+   "bg": "rgb(17, 17, 20)",
+   "color": "rgb(255, 255, 255)"
+  },
+  "navH": 60.000003814697266,
+  "secPad": 160,
+  "wrap": 1240,
+  "cardRadius": 16
+ }
 }

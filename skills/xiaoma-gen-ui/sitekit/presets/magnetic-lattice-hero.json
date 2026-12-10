@@ -5,12 +5,12 @@
  "en": "Magnetic Lattice Hero",
  "note": "Create a cursor-reactive hero with a shifting lattice of lines and nodes, readable messaging, and click-triggered ripples. It gives product and startup pages an",
  "tokens": {
-  "bg": "#ffffff",
+  "bg": "#000000",
   "surface": "#f6f6f7",
-  "ink": "#111111",
+  "ink": "#000000",
   "muted": "#5b6b7a",
   "accent": "#2563eb",
-  "accentInk": "#ffffff",
+  "accentInk": "rgba(243, 244, 248, 0.75)",
   "accent2": "#0f766e",
   "radius": "16px",
   "font": "sans",
@@ -199,5 +199,38 @@
    ]
   }
  ],
- "sectionsCount": 1
+ "sectionsCount": 1,
+ "metrics": {
+  "bodyFont": "Inter",
+  "bodySize": 16,
+  "bodyColor": "rgb(0, 0, 0)",
+  "bg": "rgba(0, 0, 0, 0)",
+  "h1": {
+   "size": 64,
+   "weight": "650",
+   "ls": "-1.28px",
+   "lh": "69.12px",
+   "family": "Inter",
+   "transform": "none"
+  },
+  "h2": null,
+  "p": {
+   "size": 17.6,
+   "lh": "27.28px",
+   "color": "rgba(243, 244, 248, 0.55)"
+  },
+  "btn": {
+   "padX": 14,
+   "padY": 7,
+   "radius": 8,
+   "size": 12,
+   "weight": "400",
+   "bg": "rgba(255, 255, 255, 0.05)",
+   "color": "rgba(243, 244, 248, 0.75)"
+  },
+  "navH": null,
+  "secPad": 0,
+  "wrap": 1440,
+  "cardRadius": 10
+ }
 }

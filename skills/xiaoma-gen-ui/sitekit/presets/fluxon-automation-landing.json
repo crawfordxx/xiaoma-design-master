@@ -7,10 +7,10 @@
  "tokens": {
   "bg": "#09090b",
   "surface": "#131316",
-  "ink": "#03171b",
+  "ink": "#f4f4f5",
   "muted": "#9aa3ad",
   "accent": "#a86d07",
-  "accentInk": "#ffffff",
+  "accentInk": "rgb(15, 15, 18)",
   "accent2": "#e9b451",
   "radius": "16px",
   "font": "sans",
@@ -217,5 +217,43 @@
    ]
   }
  ],
- "sectionsCount": 14
+ "sectionsCount": 14,
+ "metrics": {
+  "bodyFont": "Hanken Grotesk",
+  "bodySize": 16,
+  "bodyColor": "rgb(244, 244, 245)",
+  "bg": "rgb(9, 9, 11)",
+  "h1": {
+   "size": 68,
+   "weight": "500",
+   "ls": "-2.38px",
+   "lh": "69.36px",
+   "family": "Hanken Grotesk",
+   "transform": "none"
+  },
+  "h2": {
+   "size": 44,
+   "weight": "540",
+   "ls": "-1.408px",
+   "family": "Hanken Grotesk"
+  },
+  "p": {
+   "size": 18,
+   "lh": "25.56px",
+   "color": "rgb(177, 177, 186)"
+  },
+  "btn": {
+   "padX": 14,
+   "padY": 10,
+   "radius": 9,
+   "size": 16,
+   "weight": "600",
+   "bg": "rgb(244, 244, 245)",
+   "color": "rgb(15, 15, 18)"
+  },
+  "navH": 65,
+  "secPad": 124,
+  "wrap": 1196,
+  "cardRadius": 8
+ }
 }

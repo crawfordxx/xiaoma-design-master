@@ -5,12 +5,12 @@
  "en": "Gradient Juice Brand Site",
  "note": "Build a joyful brand and shop website for a drinks or food brand: a full-bleed gradient campaign photo of someone drinking from your bottle, cream text ribbons ",
  "tokens": {
-  "bg": "#FFFCF6",
+  "bg": "#fff7e8",
   "surface": "#f6f6f7",
-  "ink": "#2A1F33",
+  "ink": "#2a1f33",
   "muted": "#5b6b7a",
   "accent": "#ffc814",
-  "accentInk": "#0a0a0a",
+  "accentInk": "rgb(255, 247, 232)",
   "accent2": "#b42345",
   "radius": "28px",
   "font": "serif",
@@ -162,5 +162,43 @@
    ]
   }
  ],
- "sectionsCount": 14
+ "sectionsCount": 14,
+ "metrics": {
+  "bodyFont": "Figtree",
+  "bodySize": 17,
+  "bodyColor": "rgb(42, 31, 51)",
+  "bg": "rgb(255, 247, 232)",
+  "h1": {
+   "size": 21,
+   "weight": "550",
+   "ls": "-0.63px",
+   "lh": "23.1px",
+   "family": "Bricolage Grotesque",
+   "transform": "none"
+  },
+  "h2": {
+   "size": 38.88,
+   "weight": "650",
+   "ls": "-1.1664px",
+   "family": "Bricolage Grotesque"
+  },
+  "p": {
+   "size": 13.5,
+   "lh": "19.17px",
+   "color": "rgb(63, 52, 40)"
+  },
+  "btn": {
+   "padX": 18,
+   "padY": 12,
+   "radius": 999,
+   "size": 17,
+   "weight": "600",
+   "bg": "rgb(42, 31, 51)",
+   "color": "rgb(255, 247, 232)"
+  },
+  "navH": 82,
+  "secPad": 0,
+  "wrap": 1416,
+  "cardRadius": 50
+ }
 }

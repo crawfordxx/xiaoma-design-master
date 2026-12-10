@@ -10,7 +10,7 @@
   "ink": "#151515",
   "muted": "#5b6b7a",
   "accent": "#dd5c0d",
-  "accentInk": "#ffffff",
+  "accentInk": "rgb(251, 250, 246)",
   "accent2": "#b42318",
   "radius": "16px",
   "font": "sans",
@@ -162,5 +162,43 @@
    ]
   }
  ],
- "sectionsCount": 14
+ "sectionsCount": 14,
+ "metrics": {
+  "bodyFont": "Archivo",
+  "bodySize": 17,
+  "bodyColor": "rgb(21, 21, 21)",
+  "bg": "rgb(232, 230, 224)",
+  "h1": {
+   "size": 44,
+   "weight": "400",
+   "ls": "0.528px",
+   "lh": "39.6px",
+   "family": "Anton",
+   "transform": "uppercase"
+  },
+  "h2": {
+   "size": 52,
+   "weight": "780",
+   "ls": "-1.976px",
+   "family": "Archivo"
+  },
+  "p": {
+   "size": 18,
+   "lh": "22.5px",
+   "color": "rgb(21, 21, 21)"
+  },
+  "btn": {
+   "padX": 18,
+   "padY": 12,
+   "radius": 6,
+   "size": 17,
+   "weight": "400",
+   "bg": "rgb(21, 21, 21)",
+   "color": "rgb(251, 250, 246)"
+  },
+  "navH": 72,
+  "secPad": 0,
+  "wrap": 1320,
+  "cardRadius": 2
+ }
 }

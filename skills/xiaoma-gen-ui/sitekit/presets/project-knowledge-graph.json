@@ -199,5 +199,30 @@
    ]
   }
  ],
- "sectionsCount": 5
+ "sectionsCount": 5,
+ "metrics": {
+  "bodyFont": "ui-sans-serif",
+  "bodySize": 16,
+  "bodyColor": "rgb(237, 240, 247)",
+  "bg": "rgb(8, 10, 16)",
+  "h1": {
+   "size": 16,
+   "weight": "700",
+   "ls": "normal",
+   "lh": "normal",
+   "family": "ui-sans-serif",
+   "transform": "none"
+  },
+  "h2": null,
+  "p": {
+   "size": 11,
+   "lh": "normal",
+   "color": "rgb(133, 142, 161)"
+  },
+  "btn": null,
+  "navH": 30,
+  "secPad": 0,
+  "wrap": 1440,
+  "cardRadius": 20
+ }
 }

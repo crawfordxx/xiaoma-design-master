@@ -5,12 +5,12 @@
  "en": "Taskmuse AI Landing",
  "note": "A warm, structured marketing site for a task-management, productivity or AI-assistant product: a sand-neutral ground, hairline grid frames and diagonal-hatch ac",
  "tokens": {
-  "bg": "#F6F5F1",
+  "bg": "#f6f5f1",
   "surface": "#FFFFFF",
   "ink": "#191917",
   "muted": "#69655C",
   "accent": "#9a6412",
-  "accentInk": "#ffffff",
+  "accentInk": "rgb(246, 245, 241)",
   "accent2": "#d49155",
   "radius": "16px",
   "font": "sans",
@@ -217,5 +217,43 @@
    ]
   }
  ],
- "sectionsCount": 14
+ "sectionsCount": 14,
+ "metrics": {
+  "bodyFont": "Instrument Sans",
+  "bodySize": 16,
+  "bodyColor": "rgb(25, 25, 23)",
+  "bg": "rgb(246, 245, 241)",
+  "h1": {
+   "size": 70.4,
+   "weight": "600",
+   "ls": "-3.168px",
+   "lh": "78.848px",
+   "family": "Instrument Sans",
+   "transform": "none"
+  },
+  "h2": {
+   "size": 53.6,
+   "weight": "600",
+   "ls": "-1.876px",
+   "family": "Instrument Sans"
+  },
+  "p": {
+   "size": 16,
+   "lh": "24px",
+   "color": "rgb(105, 101, 92)"
+  },
+  "btn": {
+   "padX": 14,
+   "padY": 10,
+   "radius": 8,
+   "size": 16,
+   "weight": "500",
+   "bg": "rgb(25, 25, 23)",
+   "color": "rgb(246, 245, 241)"
+  },
+  "navH": 64,
+  "secPad": 0,
+  "wrap": 1240,
+  "cardRadius": 9
+ }
 }

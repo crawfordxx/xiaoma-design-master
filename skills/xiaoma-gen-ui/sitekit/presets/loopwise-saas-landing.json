@@ -10,7 +10,7 @@
   "ink": "#1e2939",
   "muted": "#68717f",
   "accent": "#9a6a07",
-  "accentInk": "#ffffff",
+  "accentInk": "rgb(255, 255, 255)",
   "accent2": "#e8b54a",
   "radius": "16px",
   "font": "serif",
@@ -217,5 +217,43 @@
    ]
   }
  ],
- "sectionsCount": 14
+ "sectionsCount": 14,
+ "metrics": {
+  "bodyFont": "Hanken Grotesk",
+  "bodySize": 17,
+  "bodyColor": "rgb(30, 41, 57)",
+  "bg": "rgb(255, 255, 255)",
+  "h1": {
+   "size": 55,
+   "weight": "600",
+   "ls": "-1.925px",
+   "lh": "59.4px",
+   "family": "Bricolage Grotesque",
+   "transform": "none"
+  },
+  "h2": {
+   "size": 38.4,
+   "weight": "600",
+   "ls": "-1.344px",
+   "family": "Bricolage Grotesque"
+  },
+  "p": {
+   "size": 20,
+   "lh": "31px",
+   "color": "rgb(104, 113, 127)"
+  },
+  "btn": {
+   "padX": 16,
+   "padY": 10,
+   "radius": 999,
+   "size": 17,
+   "weight": "600",
+   "bg": "rgb(30, 41, 57)",
+   "color": "rgb(255, 255, 255)"
+  },
+  "navH": 72,
+  "secPad": 84,
+  "wrap": 1304,
+  "cardRadius": 10
+ }
 }

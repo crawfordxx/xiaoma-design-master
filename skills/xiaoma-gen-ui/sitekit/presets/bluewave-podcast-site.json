@@ -5,12 +5,12 @@
  "en": "Bluewave Podcast Site",
  "note": "Build a premium home for an interview podcast: a dark rounded hero card lit by soft cobalt and cyan blooms, a working audio card, duotone cover art for every ep",
  "tokens": {
-  "bg": "#F3F5F9",
+  "bg": "#f3f5f9",
   "surface": "#FFFFFF",
-  "ink": "#0B1430",
+  "ink": "#0b1430",
   "muted": "#5b6b7a",
   "accent": "#10794a",
-  "accentInk": "#ffffff",
+  "accentInk": "rgb(255, 255, 255)",
   "accent2": "#0b1d5c",
   "radius": "16px",
   "font": "serif",
@@ -199,5 +199,43 @@
    "button": "免费试用"
   }
  ],
- "sectionsCount": 14
+ "sectionsCount": 14,
+ "metrics": {
+  "bodyFont": "Schibsted Grotesk",
+  "bodySize": 17,
+  "bodyColor": "rgb(11, 20, 48)",
+  "bg": "rgb(243, 245, 249)",
+  "h1": {
+   "size": 56,
+   "weight": "800",
+   "ls": "-1.12px",
+   "lh": "56px",
+   "family": "Schibsted Grotesk",
+   "transform": "none"
+  },
+  "h2": {
+   "size": 16.32,
+   "weight": "500",
+   "ls": "-0.1632px",
+   "family": "Newsreader"
+  },
+  "p": {
+   "size": 18,
+   "lh": "27px",
+   "color": "rgb(157, 171, 200)"
+  },
+  "btn": {
+   "padX": 16,
+   "padY": 10,
+   "radius": 999,
+   "size": 17,
+   "weight": "600",
+   "bg": "rgb(11, 20, 48)",
+   "color": "rgb(255, 255, 255)"
+  },
+  "navH": 68,
+  "secPad": 92,
+  "wrap": 1240,
+  "cardRadius": 50
+ }
 }

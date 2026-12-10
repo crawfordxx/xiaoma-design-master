@@ -5,12 +5,12 @@
  "en": "Editorial Personal Brand Landing",
  "note": "Build a calm personal-brand website for a consultant, designer or advisor who sells on trust. The hero arranges thin and bold statements around a feathered stud",
  "tokens": {
-  "bg": "#F2EFE9",
+  "bg": "#f2efe9",
   "surface": "#f6f6f7",
-  "ink": "#151412",
+  "ink": "#34312c",
   "muted": "#5E5A53",
   "accent": "#a9472a",
-  "accentInk": "#ffffff",
+  "accentInk": "rgb(242, 239, 233)",
   "accent2": "#3f6b4c",
   "radius": "16px",
   "font": "sans",
@@ -173,5 +173,43 @@
    ]
   }
  ],
- "sectionsCount": 14
+ "sectionsCount": 14,
+ "metrics": {
+  "bodyFont": "Hanken Grotesk",
+  "bodySize": 17,
+  "bodyColor": "rgb(52, 49, 44)",
+  "bg": "rgb(242, 239, 233)",
+  "h1": {
+   "size": 64,
+   "weight": "300",
+   "ls": "-2.56px",
+   "lh": "62.72px",
+   "family": "Hanken Grotesk",
+   "transform": "none"
+  },
+  "h2": {
+   "size": 56,
+   "weight": "270",
+   "ls": "-1.96px",
+   "family": "Hanken Grotesk"
+  },
+  "p": {
+   "size": 36,
+   "lh": "37.44px",
+   "color": "rgb(21, 20, 18)"
+  },
+  "btn": {
+   "padX": 16,
+   "padY": 10,
+   "radius": 999,
+   "size": 17,
+   "weight": "400",
+   "bg": "rgb(21, 20, 18)",
+   "color": "rgb(242, 239, 233)"
+  },
+  "navH": 72,
+  "secPad": 0,
+  "wrap": 1280,
+  "cardRadius": 3
+ }
 }

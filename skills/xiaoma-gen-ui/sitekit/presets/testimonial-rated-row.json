@@ -5,9 +5,9 @@
  "en": "Rated Testimonial Row",
  "note": "Rated Testimonial Row is a ready-to-paste testimonial section, delivered as editable source with its usage example. It ships with portraits and photography alre",
  "tokens": {
-  "bg": "#ffffff",
+  "bg": "#fcfaf8",
   "surface": "#f6f6f7",
-  "ink": "#111111",
+  "ink": "#241d19",
   "muted": "#5b6b7a",
   "accent": "#2563eb",
   "accentInk": "#ffffff",
@@ -199,5 +199,23 @@
    ]
   }
  ],
- "sectionsCount": 0
+ "sectionsCount": 0,
+ "metrics": {
+  "bodyFont": "Outfit",
+  "bodySize": 16,
+  "bodyColor": "rgb(36, 29, 25)",
+  "bg": "rgb(252, 250, 248)",
+  "h1": null,
+  "h2": null,
+  "p": {
+   "size": 16,
+   "lh": "24px",
+   "color": "rgb(115, 103, 94)"
+  },
+  "btn": null,
+  "navH": null,
+  "secPad": null,
+  "wrap": 1440,
+  "cardRadius": 16
+ }
 }

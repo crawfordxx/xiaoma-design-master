@@ -5,12 +5,12 @@
  "en": "Paired Column Chart",
  "note": "Paired Column Chart is a ready-to-paste data visualization, delivered as editable source with its usage example. It ships with charts drawn through one charting",
  "tokens": {
-  "bg": "#ffffff",
+  "bg": "#fcfaf8",
   "surface": "#f6f6f7",
-  "ink": "#111111",
+  "ink": "#241d19",
   "muted": "#5b6b7a",
   "accent": "#2563eb",
-  "accentInk": "#ffffff",
+  "accentInk": "rgb(36, 29, 25)",
   "accent2": "#0f766e",
   "radius": "0px",
   "font": "sans",
@@ -199,5 +199,31 @@
    ]
   }
  ],
- "sectionsCount": 0
+ "sectionsCount": 0,
+ "metrics": {
+  "bodyFont": "Outfit",
+  "bodySize": 16,
+  "bodyColor": "rgb(36, 29, 25)",
+  "bg": "rgb(252, 250, 248)",
+  "h1": null,
+  "h2": null,
+  "p": {
+   "size": 14,
+   "lh": "20px",
+   "color": "rgb(115, 103, 94)"
+  },
+  "btn": {
+   "padX": 12,
+   "padY": 8,
+   "radius": 12,
+   "size": 14,
+   "weight": "400",
+   "bg": "rgb(252, 250, 248)",
+   "color": "rgb(36, 29, 25)"
+  },
+  "navH": null,
+  "secPad": null,
+  "wrap": 1440,
+  "cardRadius": 14
+ }
 }

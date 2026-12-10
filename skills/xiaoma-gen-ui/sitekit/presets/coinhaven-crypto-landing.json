@@ -7,10 +7,10 @@
  "tokens": {
   "bg": "#ffffff",
   "surface": "#ffffff",
-  "ink": "#0d0d12",
+  "ink": "#24262e",
   "muted": "#666a75",
   "accent": "#9a5b00",
-  "accentInk": "#ffffff",
+  "accentInk": "rgb(255, 255, 255)",
   "accent2": "#cf8420",
   "radius": "16px",
   "font": "sans",
@@ -217,5 +217,43 @@
    ]
   }
  ],
- "sectionsCount": 14
+ "sectionsCount": 14,
+ "metrics": {
+  "bodyFont": "Instrument Sans",
+  "bodySize": 16,
+  "bodyColor": "rgb(36, 38, 46)",
+  "bg": "rgb(255, 255, 255)",
+  "h1": {
+   "size": 64,
+   "weight": "500",
+   "ls": "-1.408px",
+   "lh": "71.68px",
+   "family": "Instrument Sans",
+   "transform": "none"
+  },
+  "h2": {
+   "size": 44,
+   "weight": "500",
+   "ls": "-0.968px",
+   "family": "Instrument Sans"
+  },
+  "p": {
+   "size": 17,
+   "lh": "26.35px",
+   "color": "rgb(102, 106, 117)"
+  },
+  "btn": {
+   "padX": 16,
+   "padY": 10,
+   "radius": 0,
+   "size": 13.5,
+   "weight": "400",
+   "bg": "rgb(13, 13, 18)",
+   "color": "rgb(255, 255, 255)"
+  },
+  "navH": 68,
+  "secPad": 90,
+  "wrap": 1240,
+  "cardRadius": 10
+ }
 }

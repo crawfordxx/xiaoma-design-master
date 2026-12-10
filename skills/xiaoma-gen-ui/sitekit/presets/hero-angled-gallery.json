@@ -5,12 +5,12 @@
  "en": "Angled Gallery Hero",
  "note": "Angled Gallery Hero is a ready-to-paste hero section, delivered as editable source with its usage example. It ships with a scroll or step interaction the visito",
  "tokens": {
-  "bg": "#ffffff",
+  "bg": "#f7f6f3",
   "surface": "#f6f6f7",
-  "ink": "#111111",
+  "ink": "#241d19",
   "muted": "#5b6b7a",
-  "accent": "#2563eb",
-  "accentInk": "#ffffff",
+  "accent": "#17706a",
+  "accentInk": "rgb(252, 251, 248)",
   "accent2": "#0f766e",
   "radius": "16px",
   "font": "sans",
@@ -199,5 +199,38 @@
    ]
   }
  ],
- "sectionsCount": 0
+ "sectionsCount": 0,
+ "metrics": {
+  "bodyFont": "Outfit",
+  "bodySize": 16,
+  "bodyColor": "rgb(36, 29, 25)",
+  "bg": "rgb(247, 246, 243)",
+  "h1": {
+   "size": 48,
+   "weight": "200",
+   "ls": "-1.2px",
+   "lh": "48px",
+   "family": "Sora",
+   "transform": "none"
+  },
+  "h2": null,
+  "p": {
+   "size": 16,
+   "lh": "24px",
+   "color": "rgb(115, 103, 94)"
+  },
+  "btn": {
+   "padX": 16,
+   "padY": 8,
+   "radius": 12,
+   "size": 14,
+   "weight": "500",
+   "bg": "rgb(23, 112, 106)",
+   "color": "rgb(252, 251, 248)"
+  },
+  "navH": null,
+  "secPad": null,
+  "wrap": 1440,
+  "cardRadius": 12
+ }
 }

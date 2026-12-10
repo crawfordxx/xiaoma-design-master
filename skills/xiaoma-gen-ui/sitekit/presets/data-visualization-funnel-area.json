@@ -199,5 +199,27 @@
    ]
   }
  ],
- "sectionsCount": 0
+ "sectionsCount": 0,
+ "metrics": {
+  "bodyFont": "Outfit",
+  "bodySize": 16,
+  "bodyColor": "oklch(0.239 0.013 55.7)",
+  "bg": "oklch(0.983 0.004 81.5)",
+  "h1": null,
+  "h2": null,
+  "p": null,
+  "btn": {
+   "padX": 12,
+   "padY": 8,
+   "radius": 12,
+   "size": 14,
+   "weight": "400",
+   "bg": "oklch(0.983 0.004 81.5)",
+   "color": "oklch(0.239 0.013 55.7)"
+  },
+  "navH": null,
+  "secPad": null,
+  "wrap": 958,
+  "cardRadius": 18
+ }
 }

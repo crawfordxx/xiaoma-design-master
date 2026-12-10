@@ -5,12 +5,12 @@
  "en": "Indigo Ledger Landing",
  "note": "Build a calm, launch-ready product site where one statement does the selling: warm off-white paper, a large headline with a deep-indigo clause, a handwritten lo",
  "tokens": {
-  "bg": "#FCFCFA",
+  "bg": "#fcfcfa",
   "surface": "#FFFFFF",
   "ink": "#141615",
   "muted": "#525A57",
   "accent": "#8e520c",
-  "accentInk": "#ffffff",
+  "accentInk": "rgb(252, 252, 250)",
   "accent2": "#182b66",
   "radius": "16px",
   "font": "sans",
@@ -149,5 +149,43 @@
    "button": "免费试用"
   }
  ],
- "sectionsCount": 14
+ "sectionsCount": 14,
+ "metrics": {
+  "bodyFont": "Instrument Sans",
+  "bodySize": 16.5,
+  "bodyColor": "rgb(20, 22, 21)",
+  "bg": "rgb(252, 252, 250)",
+  "h1": {
+   "size": 80,
+   "weight": "500",
+   "ls": "-4.16px",
+   "lh": "78.4px",
+   "family": "Instrument Sans",
+   "transform": "none"
+  },
+  "h2": {
+   "size": 41,
+   "weight": "500",
+   "ls": "-1.435px",
+   "family": "Outfit"
+  },
+  "p": {
+   "size": 16,
+   "lh": "24px",
+   "color": "rgb(102, 110, 107)"
+  },
+  "btn": {
+   "padX": 16,
+   "padY": 12,
+   "radius": 0,
+   "size": 13,
+   "weight": "400",
+   "bg": "rgb(20, 22, 21)",
+   "color": "rgb(252, 252, 250)"
+  },
+  "navH": 69,
+  "secPad": 107,
+  "wrap": 1320,
+  "cardRadius": null
+ }
 }

@@ -10,7 +10,7 @@
   "ink": "#0f1724",
   "muted": "#536074",
   "accent": "#a35c00",
-  "accentInk": "#ffffff",
+  "accentInk": "rgb(250, 251, 252)",
   "accent2": "#f0a44b",
   "radius": "16px",
   "font": "sans",
@@ -137,5 +137,43 @@
    ]
   }
  ],
- "sectionsCount": 14
+ "sectionsCount": 14,
+ "metrics": {
+  "bodyFont": "Geist",
+  "bodySize": 16,
+  "bodyColor": "rgb(15, 23, 36)",
+  "bg": "rgb(250, 251, 252)",
+  "h1": {
+   "size": 48,
+   "weight": "650",
+   "ls": "-1.248px",
+   "lh": "49.92px",
+   "family": "Geist",
+   "transform": "none"
+  },
+  "h2": {
+   "size": 20,
+   "weight": "620",
+   "ls": "-0.3px",
+   "family": "Geist"
+  },
+  "p": {
+   "size": 13,
+   "lh": "19.5px",
+   "color": "rgb(83, 96, 116)"
+  },
+  "btn": {
+   "padX": 16,
+   "padY": 10,
+   "radius": 12,
+   "size": 16,
+   "weight": "600",
+   "bg": "rgb(15, 23, 36)",
+   "color": "rgb(250, 251, 252)"
+  },
+  "navH": 208,
+  "secPad": 0,
+  "wrap": 1176,
+  "cardRadius": 9.27995
+ }
 }

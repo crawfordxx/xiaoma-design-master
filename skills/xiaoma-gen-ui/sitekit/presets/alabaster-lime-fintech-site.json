@@ -5,12 +5,12 @@
  "en": "Alabaster Lime Fintech Landing Page",
  "note": "Build a crisp modern fintech and treasury landing page combining cool ice-alabaster surfaces, deep charcoal typography, acid-lime highlights, an interactive cas",
  "tokens": {
-  "bg": "#e5eaf3",
+  "bg": "#ffffff",
   "surface": "#f6f6f7",
   "ink": "#242426",
   "muted": "#5b6b7a",
   "accent": "#d9ff5c",
-  "accentInk": "#0a0a0a",
+  "accentInk": "rgb(36, 36, 38)",
   "accent2": "#0f766e",
   "radius": "16px",
   "font": "sans",
@@ -178,5 +178,43 @@
    "button": "免费试用"
   }
  ],
- "sectionsCount": 14
+ "sectionsCount": 14,
+ "metrics": {
+  "bodyFont": "Inter",
+  "bodySize": 16,
+  "bodyColor": "rgb(36, 36, 38)",
+  "bg": "rgb(255, 255, 255)",
+  "h1": {
+   "size": 80,
+   "weight": "400",
+   "ls": "-3.52px",
+   "lh": "85.6px",
+   "family": "Inter",
+   "transform": "none"
+  },
+  "h2": {
+   "size": 34,
+   "weight": "400",
+   "ls": "-1.02px",
+   "family": "Inter"
+  },
+  "p": {
+   "size": 18,
+   "lh": "27.72px",
+   "color": "rgba(36, 36, 38, 0.68)"
+  },
+  "btn": {
+   "padX": 42,
+   "padY": 11,
+   "radius": 16,
+   "size": 14,
+   "weight": "500",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(36, 36, 38)"
+  },
+  "navH": 56,
+  "secPad": 0,
+  "wrap": 1200,
+  "cardRadius": 16
+ }
 }

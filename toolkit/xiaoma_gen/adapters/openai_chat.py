@@ -103,7 +103,11 @@ class OpenaiChatAdapter(Adapter):
         messages = []
         if req.system:
             messages.append({"role": "system", "content": req.system})
-        messages.append({"role": "user", "content": req.prompt})
+        if req.images:
+            content = [{"type": "text", "text": req.prompt}] + [_ref_to_part(i) for i in req.images]
+            messages.append({"role": "user", "content": content})
+        else:
+            messages.append({"role": "user", "content": req.prompt})
         body = {"model": req.model, "messages": messages}
         if req.json_mode:
             body["response_format"] = {"type": "json_object"}

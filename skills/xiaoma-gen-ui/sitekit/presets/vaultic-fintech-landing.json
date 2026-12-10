@@ -5,12 +5,12 @@
  "en": "Vaultic Fintech Landing",
  "note": "Build a polished, light-first fintech marketing site: a calm centered hero with one deep navy button above a working product shot with four views (transfers, ac",
  "tokens": {
-  "bg": "#FFFFFF",
+  "bg": "#ffffff",
   "surface": "#FFFFFF",
-  "ink": "#09090B",
+  "ink": "#3f3f46",
   "muted": "#6B6B74",
   "accent": "#a15c00",
-  "accentInk": "#ffffff",
+  "accentInk": "rgb(255, 255, 255)",
   "accent2": "#0b1f8f",
   "radius": "16px",
   "font": "sans",
@@ -199,5 +199,43 @@
    ]
   }
  ],
- "sectionsCount": 14
+ "sectionsCount": 14,
+ "metrics": {
+  "bodyFont": "Manrope",
+  "bodySize": 16,
+  "bodyColor": "rgb(63, 63, 70)",
+  "bg": "rgb(255, 255, 255)",
+  "h1": {
+   "size": 58,
+   "weight": "650",
+   "ls": "-2.03px",
+   "lh": "60.9px",
+   "family": "Manrope",
+   "transform": "none"
+  },
+  "h2": {
+   "size": 43.04,
+   "weight": "660",
+   "ls": "-1.37728px",
+   "family": "Manrope"
+  },
+  "p": {
+   "size": 26,
+   "lh": "39px",
+   "color": "rgb(107, 107, 116)"
+  },
+  "btn": {
+   "padX": 16,
+   "padY": 10,
+   "radius": 10,
+   "size": 16,
+   "weight": "600",
+   "bg": "rgb(9, 9, 11)",
+   "color": "rgb(255, 255, 255)"
+  },
+  "navH": 68,
+  "secPad": 90,
+  "wrap": 1320,
+  "cardRadius": 8
+ }
 }

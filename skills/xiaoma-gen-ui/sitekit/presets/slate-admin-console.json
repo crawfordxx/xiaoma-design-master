@@ -227,5 +227,43 @@
    ]
   }
  ],
- "sectionsCount": 14
+ "sectionsCount": 14,
+ "metrics": {
+  "bodyFont": "Geist",
+  "bodySize": 14,
+  "bodyColor": "oklch(0.2 0.018 264)",
+  "bg": "oklch(0.968 0.005 262)",
+  "h1": {
+   "size": 25.6,
+   "weight": "600",
+   "ls": "-0.7168px",
+   "lh": "29.44px",
+   "family": "Geist",
+   "transform": "none"
+  },
+  "h2": {
+   "size": 14.5,
+   "weight": "600",
+   "ls": "-0.174px",
+   "family": "Geist"
+  },
+  "p": {
+   "size": 14,
+   "lh": "21px",
+   "color": "oklch(0.5 0.016 262)"
+  },
+  "btn": {
+   "padX": 14,
+   "padY": 8,
+   "radius": 8,
+   "size": 14,
+   "weight": "500",
+   "bg": "oklch(0.235 0.02 264)",
+   "color": "oklch(0.985 0.002 262)"
+  },
+  "navH": 651.5,
+  "secPad": 0,
+  "wrap": 1168,
+  "cardRadius": 8
+ }
 }

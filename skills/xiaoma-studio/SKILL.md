@@ -115,6 +115,7 @@ node <skill>/broll/scripts/create.mjs --shot <镜头id> --out <项目>/01 --data
 | 按风格卡直接开工的完整提示词（17 份，可整段发给模型或子 agent） | `references/mg-prompts/` |
 | 故事片 / 品牌开场 / 发布片风格（30 张卡，卡 18–47，各带完整提示词） | `references/story-styles-1.md`、`story-styles-2.md`、`story-styles-3.md` |
 | 纸片剪贴 / 毛绒剧组两套故事片引擎（分镜 JSON → 预览 → 逐帧确定性渲染） | `story/README.md` |
+| 只有参考视频，要拆片再复刻：拆片包怎么读、接到镜头 / 拍点 / 风格卡 | `references/remake.md` |
 | 纸片 / 牛皮纸 / 黏土 / 毛毡 / 半调网点 / 剪刀白边的 SVG 滤镜链、阴影分层、纸面覆盖层、`--t` 局部循环 | `references/textures.md` |
 | 独立评委：评审提示词、7 维刻度、修改提示词、过线规则 | `references/jury.md` |
 | 写分镜、排节奏、选叙事结构（纪录片 / 闯关 / showreel / 发布片 / MV / 角色科普） | `references/storyboard.md` |

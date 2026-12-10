@@ -199,5 +199,30 @@
    ]
   }
  ],
- "sectionsCount": 0
+ "sectionsCount": 0,
+ "metrics": {
+  "bodyFont": "Outfit",
+  "bodySize": 16,
+  "bodyColor": "oklch(0.239 0.013 55.7)",
+  "bg": "oklch(0.983 0.004 81.5)",
+  "h1": {
+   "size": 36,
+   "weight": "600",
+   "ls": "-0.9px",
+   "lh": "40px",
+   "family": "Sora",
+   "transform": "none"
+  },
+  "h2": null,
+  "p": {
+   "size": 14,
+   "lh": "17.5px",
+   "color": "rgb(255, 255, 255)"
+  },
+  "btn": null,
+  "navH": null,
+  "secPad": null,
+  "wrap": 1440,
+  "cardRadius": 16
+ }
 }

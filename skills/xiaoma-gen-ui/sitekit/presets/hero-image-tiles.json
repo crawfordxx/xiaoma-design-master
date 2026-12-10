@@ -5,9 +5,9 @@
  "en": "Image Tiles Hero",
  "note": "Image Tiles Hero is a ready-to-paste hero section, delivered as editable source with its usage example. It ships with a responsive grid that reflows down to a p",
  "tokens": {
-  "bg": "#ffffff",
+  "bg": "#fcfaf8",
   "surface": "#f6f6f7",
-  "ink": "#111111",
+  "ink": "#241d19",
   "muted": "#5b6b7a",
   "accent": "#2563eb",
   "accentInk": "#ffffff",
@@ -199,5 +199,30 @@
    ]
   }
  ],
- "sectionsCount": 0
+ "sectionsCount": 0,
+ "metrics": {
+  "bodyFont": "Outfit",
+  "bodySize": 16,
+  "bodyColor": "rgb(36, 29, 25)",
+  "bg": "rgb(252, 250, 248)",
+  "h1": {
+   "size": 72,
+   "weight": "600",
+   "ls": "-3.6px",
+   "lh": "72px",
+   "family": "Sora",
+   "transform": "none"
+  },
+  "h2": null,
+  "p": {
+   "size": 20,
+   "lh": "32.5px",
+   "color": "rgb(115, 103, 94)"
+  },
+  "btn": null,
+  "navH": null,
+  "secPad": null,
+  "wrap": 1312,
+  "cardRadius": 12
+ }
 }

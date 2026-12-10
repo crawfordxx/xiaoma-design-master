@@ -5,12 +5,12 @@
  "en": "Doodle Developer Portfolio",
  "note": "A hand-drawn notebook portfolio for an independent developer or small studio. A giant cobalt serif headline sits on warm cream beside a portrait cut into a lila",
  "tokens": {
-  "bg": "#fffdf8",
+  "bg": "#fbf6ec",
   "surface": "#f6f6f7",
   "ink": "#17171f",
   "muted": "#5b6b7a",
   "accent": "#2443e0",
-  "accentInk": "#ffffff",
+  "accentInk": "rgb(255, 253, 248)",
   "accent2": "#a9c838",
   "radius": "16px",
   "font": "serif",
@@ -173,5 +173,43 @@
    ]
   }
  ],
- "sectionsCount": 14
+ "sectionsCount": 14,
+ "metrics": {
+  "bodyFont": "Figtree",
+  "bodySize": 17,
+  "bodyColor": "rgb(23, 23, 31)",
+  "bg": "rgb(251, 246, 236)",
+  "h1": {
+   "size": 158.4,
+   "weight": "400",
+   "ls": "-6.336px",
+   "lh": "133.056px",
+   "family": "Young Serif",
+   "transform": "none"
+  },
+  "h2": {
+   "size": 55.2,
+   "weight": "400",
+   "ls": "-1.656px",
+   "family": "Young Serif"
+  },
+  "p": {
+   "size": 19.2,
+   "lh": "23.04px",
+   "color": "rgb(23, 23, 31)"
+  },
+  "btn": {
+   "padX": 16,
+   "padY": 10,
+   "radius": 999,
+   "size": 17,
+   "weight": "600",
+   "bg": "rgb(23, 23, 31)",
+   "color": "rgb(255, 253, 248)"
+  },
+  "navH": 76,
+  "secPad": 0,
+  "wrap": 1240,
+  "cardRadius": 7.5012
+ }
 }

@@ -7,10 +7,10 @@
  "tokens": {
   "bg": "#08090b",
   "surface": "#0f1216",
-  "ink": "#031219",
+  "ink": "#eef2f5",
   "muted": "#9aa3ad",
-  "accent": "#2b6a86",
-  "accentInk": "#ffffff",
+  "accent": "#4cc4ea",
+  "accentInk": "rgb(3, 18, 25)",
   "accent2": "#4cc4ea",
   "radius": "16px",
   "font": "sans",
@@ -140,5 +140,43 @@
    "button": "免费试用"
   }
  ],
- "sectionsCount": 14
+ "sectionsCount": 14,
+ "metrics": {
+  "bodyFont": "Geist",
+  "bodySize": 16,
+  "bodyColor": "rgb(238, 242, 245)",
+  "bg": "rgb(8, 9, 11)",
+  "h1": {
+   "size": 96,
+   "weight": "600",
+   "ls": "-4.32px",
+   "lh": "100.8px",
+   "family": "Geist",
+   "transform": "none"
+  },
+  "h2": {
+   "size": 13.44,
+   "weight": "560",
+   "ls": "-0.0672px",
+   "family": "Geist"
+  },
+  "p": {
+   "size": 20,
+   "lh": "30px",
+   "color": "rgb(169, 179, 188)"
+  },
+  "btn": {
+   "padX": 16,
+   "padY": 10,
+   "radius": 10,
+   "size": 16,
+   "weight": "600",
+   "bg": "rgb(76, 196, 234)",
+   "color": "rgb(3, 18, 25)"
+  },
+  "navH": 74,
+  "secPad": 136,
+  "wrap": 1240,
+  "cardRadius": 10
+ }
 }

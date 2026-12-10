@@ -5,12 +5,12 @@
  "en": "Confetti Marketing Landing",
  "note": "Build a playful marketing site for a SaaS product: a porcelain page framed by dotted-grid panels, one emerald accent and tilted sticker cards around a calm cent",
  "tokens": {
-  "bg": "#fbfcfa",
+  "bg": "#f7f8f6",
   "surface": "#ffffff",
   "ink": "#14201b",
   "muted": "#5b6b7a",
   "accent": "#13a771",
-  "accentInk": "#ffffff",
+  "accentInk": "rgb(255, 255, 255)",
   "accent2": "#0a5f41",
   "radius": "16px",
   "font": "serif",
@@ -181,5 +181,43 @@
    "button": "免费试用"
   }
  ],
- "sectionsCount": 14
+ "sectionsCount": 14,
+ "metrics": {
+  "bodyFont": "Figtree",
+  "bodySize": 16,
+  "bodyColor": "rgb(20, 32, 27)",
+  "bg": "rgb(247, 248, 246)",
+  "h1": {
+   "size": 60,
+   "weight": "700",
+   "ls": "-1.8px",
+   "lh": "66px",
+   "family": "Bricolage Grotesque",
+   "transform": "none"
+  },
+  "h2": {
+   "size": 50.912,
+   "weight": "700",
+   "ls": "-1.42554px",
+   "family": "Bricolage Grotesque"
+  },
+  "p": {
+   "size": 11.52,
+   "lh": "18.432px",
+   "color": "rgb(95, 108, 102)"
+  },
+  "btn": {
+   "padX": 16,
+   "padY": 10,
+   "radius": 999,
+   "size": 16,
+   "weight": "600",
+   "bg": "rgb(20, 32, 27)",
+   "color": "rgb(255, 255, 255)"
+  },
+  "navH": 72,
+  "secPad": 8,
+  "wrap": 1246,
+  "cardRadius": 20
+ }
 }

@@ -5,12 +5,12 @@
  "en": "Scattered-Cards Magazine",
  "note": "Build an independent magazine website on a white editorial ground: a hero fan of five rotated paper story cards, a heavy serif headline, a ruled and numbered to",
  "tokens": {
-  "bg": "#f3f4f0",
+  "bg": "#ffffff",
   "surface": "#f6f6f7",
   "ink": "#161816",
   "muted": "#5f645d",
   "accent": "#a33a22",
-  "accentInk": "#ffffff",
+  "accentInk": "rgb(255, 255, 255)",
   "accent2": "#b48f62",
   "radius": "0px",
   "font": "serif",
@@ -144,5 +144,43 @@
    ]
   }
  ],
- "sectionsCount": 14
+ "sectionsCount": 14,
+ "metrics": {
+  "bodyFont": "Schibsted Grotesk",
+  "bodySize": 16,
+  "bodyColor": "rgb(22, 24, 22)",
+  "bg": "rgb(255, 255, 255)",
+  "h1": {
+   "size": 62,
+   "weight": "800",
+   "ls": "-1.86px",
+   "lh": "63.24px",
+   "family": "Newsreader",
+   "transform": "none"
+  },
+  "h2": {
+   "size": 41.76,
+   "weight": "400",
+   "ls": "-1.2528px",
+   "family": "Newsreader"
+  },
+  "p": {
+   "size": 11,
+   "lh": "16.5px",
+   "color": "rgb(95, 100, 93)"
+  },
+  "btn": {
+   "padX": 16,
+   "padY": 10,
+   "radius": 999,
+   "size": 14,
+   "weight": "600",
+   "bg": "rgb(22, 24, 22)",
+   "color": "rgb(255, 255, 255)"
+  },
+  "navH": 73,
+  "secPad": 0,
+  "wrap": 1288,
+  "cardRadius": 2
+ }
 }

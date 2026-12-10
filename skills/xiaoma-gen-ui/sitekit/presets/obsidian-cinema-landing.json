@@ -10,7 +10,7 @@
   "ink": "#f2efe9",
   "muted": "#9aa3ad",
   "accent": "#e8a08f",
-  "accentInk": "#0a0a0a",
+  "accentInk": "rgb(7, 7, 8)",
   "accent2": "#0f766e",
   "radius": "28px",
   "font": "sans",
@@ -181,5 +181,43 @@
    "button": "免费试用"
   }
  ],
- "sectionsCount": 14
+ "sectionsCount": 14,
+ "metrics": {
+  "bodyFont": "Instrument Sans",
+  "bodySize": 16,
+  "bodyColor": "rgb(242, 239, 233)",
+  "bg": "rgb(7, 7, 8)",
+  "h1": {
+   "size": 105.6,
+   "weight": "400",
+   "ls": "-3.696px",
+   "lh": "103.488px",
+   "family": "Bodoni Moda",
+   "transform": "none"
+  },
+  "h2": {
+   "size": 70.4,
+   "weight": "400",
+   "ls": "-2.2528px",
+   "family": "Bodoni Moda"
+  },
+  "p": {
+   "size": 18.4,
+   "lh": "29.44px",
+   "color": "rgba(242, 239, 233, 0.88)"
+  },
+  "btn": {
+   "padX": 16,
+   "padY": 10,
+   "radius": 999,
+   "size": 14,
+   "weight": "500",
+   "bg": "rgb(242, 239, 233)",
+   "color": "rgb(7, 7, 8)"
+  },
+  "navH": 77,
+  "secPad": 0,
+  "wrap": 1320,
+  "cardRadius": 50
+ }
 }

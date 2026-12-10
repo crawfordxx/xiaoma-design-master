@@ -5,7 +5,7 @@
     gen image --prompt "..." [--ref 图] [--ratio 3:4] [--tier draft|final] [--model M] [--out 路径] [--dry-run]
     gen video --prompt "..." [--ref 图] [--ref-video 视频] [--ref-mode first-frame|reference]
               [--duration 10] [--ratio 9:16] [--tier] [--model] [--out] [--dry-run]
-    gen llm   --prompt "..." [--system "..."] [--model M] [--json]
+    gen llm   --prompt "..." [--system "..."] [--model M] [--json] [--image 图 ...]   # 看图输入走多模态模型
     gen models [--cap image|video|llm]
     gen balance
 
@@ -144,7 +144,7 @@ def cmd_video(args) -> int:
 def cmd_llm(args) -> int:
     reg = load_or_die(args.config)
     req = LlmRequest(prompt=args.prompt, system=args.system,
-                     model=args.model, json_mode=args.json)
+                     model=args.model, json_mode=args.json, images=list(args.image or []))
     if not req.model:
         res = reg.resolve("llm", "final", None)
         req.model = res.model
@@ -228,6 +228,7 @@ def build_parser() -> argparse.ArgumentParser:
 
     l = sub.add_parser("llm", parents=[common], help="批量文本任务")
     l.add_argument("--prompt", required=True)
+    l.add_argument("--image", action="append", default=[], help="看图输入（可重复）：本地图片路径或 data URL，走多模态模型")
     l.add_argument("--system")
     l.add_argument("--model")
     l.add_argument("--json", action="store_true")

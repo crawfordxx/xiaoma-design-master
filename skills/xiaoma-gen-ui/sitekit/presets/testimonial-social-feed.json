@@ -5,9 +5,9 @@
  "en": "Social Feed Testimonials",
  "note": "Social Feed Testimonials is a ready-to-paste testimonial section, delivered as editable source with its usage example. It ships with a canvas-rendered backdrop ",
  "tokens": {
-  "bg": "#ffffff",
+  "bg": "#000000",
   "surface": "#f6f6f7",
-  "ink": "#111111",
+  "ink": "#000000",
   "muted": "#5b6b7a",
   "accent": "#2563eb",
   "accentInk": "#ffffff",
@@ -199,5 +199,19 @@
    ]
   }
  ],
- "sectionsCount": 0
+ "sectionsCount": 0,
+ "metrics": {
+  "bodyFont": "Times",
+  "bodySize": 16,
+  "bodyColor": "rgb(0, 0, 0)",
+  "bg": "rgba(0, 0, 0, 0)",
+  "h1": null,
+  "h2": null,
+  "p": null,
+  "btn": null,
+  "navH": null,
+  "secPad": null,
+  "wrap": null,
+  "cardRadius": null
+ }
 }

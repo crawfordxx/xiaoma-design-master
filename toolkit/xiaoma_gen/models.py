@@ -35,6 +35,7 @@ class LlmRequest:
     system: str | None = None
     model: str | None = None
     json_mode: bool = False
+    images: list[str] = field(default_factory=list)   # 看图输入：本地图片路径 / data URL（多模态模型）
 
 
 @dataclass

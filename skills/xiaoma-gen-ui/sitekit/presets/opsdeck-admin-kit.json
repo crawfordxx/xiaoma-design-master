@@ -5,12 +5,12 @@
  "en": "Opsdeck Admin Kit",
  "note": "A calm, slate-toned back-office console your team could adopt as-is: a collapsible sidebar with workspace switcher, command palette and notifications, and Overv",
  "tokens": {
-  "bg": "#F3F5F8",
+  "bg": "#f3f5f8",
   "surface": "#FFFFFF",
-  "ink": "#0E1726",
+  "ink": "#0e1726",
   "muted": "#586579",
   "accent": "#a35a07",
-  "accentInk": "#ffffff",
+  "accentInk": "rgb(255, 255, 255)",
   "accent2": "#c99a3b",
   "radius": "16px",
   "font": "sans",
@@ -227,5 +227,43 @@
    ]
   }
  ],
- "sectionsCount": 14
+ "sectionsCount": 14,
+ "metrics": {
+  "bodyFont": "Hanken Grotesk",
+  "bodySize": 14,
+  "bodyColor": "rgb(14, 23, 38)",
+  "bg": "rgb(243, 245, 248)",
+  "h1": {
+   "size": 27,
+   "weight": "680",
+   "ls": "-0.756px",
+   "lh": "31.05px",
+   "family": "Hanken Grotesk",
+   "transform": "none"
+  },
+  "h2": {
+   "size": 14.5,
+   "weight": "650",
+   "ls": "-0.145px",
+   "family": "Hanken Grotesk"
+  },
+  "p": {
+   "size": 14,
+   "lh": "21px",
+   "color": "rgb(88, 101, 121)"
+  },
+  "btn": {
+   "padX": 14,
+   "padY": 10,
+   "radius": 8,
+   "size": 14,
+   "weight": "600",
+   "bg": "rgb(15, 26, 42)",
+   "color": "rgb(255, 255, 255)"
+  },
+  "navH": 766.625,
+  "secPad": 0,
+  "wrap": 1188,
+  "cardRadius": 8
+ }
 }

@@ -181,5 +181,35 @@
    "button": "免费试用"
   }
  ],
- "sectionsCount": 10
+ "sectionsCount": 10,
+ "metrics": {
+  "bodyFont": "Hanken Grotesk",
+  "bodySize": 16,
+  "bodyColor": "rgb(14, 11, 10)",
+  "bg": "rgb(248, 250, 254)",
+  "h1": {
+   "size": 92,
+   "weight": "320",
+   "ls": "-4.14px",
+   "lh": "80.96px",
+   "family": "Hanken Grotesk",
+   "transform": "none"
+  },
+  "h2": {
+   "size": 48,
+   "weight": "460",
+   "ls": "-1.68px",
+   "family": "Hanken Grotesk"
+  },
+  "p": {
+   "size": 13,
+   "lh": "normal",
+   "color": "rgb(104, 113, 132)"
+  },
+  "btn": null,
+  "navH": 45,
+  "secPad": 0,
+  "wrap": 1238,
+  "cardRadius": 18
+ }
 }

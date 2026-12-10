@@ -5,12 +5,12 @@
  "en": "Editorial Studio SaaS",
  "note": "Build an editorial marketing site for creative production software: a restrained deep-navy split hero with a serif headline and a documentary studio photo whose",
  "tokens": {
-  "bg": "#F4F6FA",
+  "bg": "#f4f6fa",
   "surface": "#FFFFFF",
-  "ink": "#0C1830",
+  "ink": "#0c1830",
   "muted": "#5b6b7a",
   "accent": "#a86a05",
-  "accentInk": "#ffffff",
+  "accentInk": "rgb(12, 24, 48)",
   "accent2": "#0b1a33",
   "radius": "16px",
   "font": "serif",
@@ -173,5 +173,43 @@
    ]
   }
  ],
- "sectionsCount": 14
+ "sectionsCount": 14,
+ "metrics": {
+  "bodyFont": "Instrument Sans",
+  "bodySize": 17,
+  "bodyColor": "rgb(12, 24, 48)",
+  "bg": "rgb(244, 246, 250)",
+  "h1": {
+   "size": 64,
+   "weight": "400",
+   "ls": "-0.768px",
+   "lh": "67.84px",
+   "family": "Instrument Serif",
+   "transform": "none"
+  },
+  "h2": {
+   "size": 52,
+   "weight": "400",
+   "ls": "-0.936px",
+   "family": "Instrument Serif"
+  },
+  "p": {
+   "size": 20,
+   "lh": "30px",
+   "color": "rgb(169, 182, 206)"
+  },
+  "btn": {
+   "padX": 16,
+   "padY": 10,
+   "radius": 10,
+   "size": 17,
+   "weight": "400",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(12, 24, 48)"
+  },
+  "navH": 68,
+  "secPad": 160,
+  "wrap": 1104,
+  "cardRadius": 10
+ }
 }

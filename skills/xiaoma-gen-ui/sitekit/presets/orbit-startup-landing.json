@@ -5,12 +5,12 @@
  "en": "Orbit Startup Landing",
  "note": "Build a startup landing page with visible personality: a warm off-white page where orange-gold light beams fall through the hero and spark against a framed, liv",
  "tokens": {
-  "bg": "#F6F5F2",
+  "bg": "#f6f5f2",
   "surface": "#FFFFFF",
-  "ink": "#161513",
+  "ink": "#4f4c46",
   "muted": "#6B675F",
   "accent": "#ea6a12",
-  "accentInk": "#ffffff",
+  "accentInk": "rgb(246, 245, 242)",
   "accent2": "#facc15",
   "radius": "16px",
   "font": "sans",
@@ -217,5 +217,43 @@
    ]
   }
  ],
- "sectionsCount": 14
+ "sectionsCount": 14,
+ "metrics": {
+  "bodyFont": "Instrument Sans",
+  "bodySize": 17,
+  "bodyColor": "rgb(79, 76, 70)",
+  "bg": "rgb(246, 245, 242)",
+  "h1": {
+   "size": 72,
+   "weight": "600",
+   "ls": "-2.16px",
+   "lh": "79.2px",
+   "family": "Instrument Sans",
+   "transform": "none"
+  },
+  "h2": {
+   "size": 38,
+   "weight": "600",
+   "ls": "-1.064px",
+   "family": "Instrument Sans"
+  },
+  "p": {
+   "size": 17,
+   "lh": "26.35px",
+   "color": "rgb(79, 76, 70)"
+  },
+  "btn": {
+   "padX": 16,
+   "padY": 10,
+   "radius": 999,
+   "size": 17,
+   "weight": "600",
+   "bg": "rgb(22, 21, 19)",
+   "color": "rgb(246, 245, 242)"
+  },
+  "navH": 72,
+  "secPad": 160,
+  "wrap": 1300,
+  "cardRadius": 14
+ }
 }

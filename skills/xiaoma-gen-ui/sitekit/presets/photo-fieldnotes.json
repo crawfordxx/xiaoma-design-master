@@ -10,7 +10,7 @@
   "ink": "#171717",
   "muted": "#505050",
   "accent": "#181818",
-  "accentInk": "#ffffff",
+  "accentInk": "rgb(23, 23, 23)",
   "accent2": "#0f766e",
   "radius": "16px",
   "font": "mono",
@@ -162,5 +162,32 @@
    ]
   }
  ],
- "sectionsCount": 11
+ "sectionsCount": 11,
+ "metrics": {
+  "bodyFont": "system-ui",
+  "bodySize": 15,
+  "bodyColor": "rgb(23, 23, 23)",
+  "bg": "rgb(255, 255, 255)",
+  "h1": null,
+  "h2": {
+   "size": 33.12,
+   "weight": "400",
+   "ls": "-0.79488px",
+   "family": "Instrument Serif"
+  },
+  "p": null,
+  "btn": {
+   "padX": 16,
+   "padY": 10,
+   "radius": 16,
+   "size": 15,
+   "weight": "400",
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(23, 23, 23)"
+  },
+  "navH": 88,
+  "secPad": null,
+  "wrap": 945,
+  "cardRadius": 13
+ }
 }

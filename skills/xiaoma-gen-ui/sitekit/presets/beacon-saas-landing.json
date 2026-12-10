@@ -5,12 +5,12 @@
  "en": "Beacon SaaS Landing",
  "note": "A calm SaaS marketing site on warm neutrals, lit by a single soft blue light beam, with gradient headlines, a quiet centered hero and your product shown as a li",
  "tokens": {
-  "bg": "#F3F2EE",
+  "bg": "#f3f2ee",
   "surface": "#FAF9F7",
   "ink": "#141416",
   "muted": "#625F59",
   "accent": "#c4860f",
-  "accentInk": "#ffffff",
+  "accentInk": "rgb(246, 245, 242)",
   "accent2": "#1a5fd0",
   "radius": "16px",
   "font": "sans",
@@ -219,5 +219,43 @@
    ]
   }
  ],
- "sectionsCount": 14
+ "sectionsCount": 14,
+ "metrics": {
+  "bodyFont": "Geist",
+  "bodySize": 16,
+  "bodyColor": "rgb(20, 20, 22)",
+  "bg": "rgb(243, 242, 238)",
+  "h1": {
+   "size": 60,
+   "weight": "500",
+   "ls": "-2.4px",
+   "lh": "64.8px",
+   "family": "Geist",
+   "transform": "none"
+  },
+  "h2": {
+   "size": 28,
+   "weight": "600",
+   "ls": "-0.616px",
+   "family": "Geist"
+  },
+  "p": {
+   "size": 18,
+   "lh": "27px",
+   "color": "rgb(98, 95, 89)"
+  },
+  "btn": {
+   "padX": 16,
+   "padY": 10,
+   "radius": 10,
+   "size": 14,
+   "weight": "500",
+   "bg": "rgb(20, 20, 22)",
+   "color": "rgb(246, 245, 242)"
+  },
+  "navH": 72,
+  "secPad": 104,
+  "wrap": 1320,
+  "cardRadius": 10
+ }
 }

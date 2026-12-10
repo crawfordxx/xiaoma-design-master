@@ -208,5 +208,19 @@
    ]
   }
  ],
- "sectionsCount": 7
+ "sectionsCount": 7,
+ "metrics": {
+  "bodyFont": "-apple-system",
+  "bodySize": 16,
+  "bodyColor": "rgb(239, 228, 206)",
+  "bg": "rgb(13, 10, 8)",
+  "h1": null,
+  "h2": null,
+  "p": null,
+  "btn": null,
+  "navH": 48,
+  "secPad": 0,
+  "wrap": 1440,
+  "cardRadius": 5
+ }
 }

@@ -5,12 +5,12 @@
  "en": "Sage Sneaker Store",
  "note": "Build a premium footwear or apparel store with a campaign feel: a sage hero with oversized white uppercase type, an editorial model photograph and a small white",
  "tokens": {
-  "bg": "#F1F3EE",
+  "bg": "#f1f3ee",
   "surface": "#f6f6f7",
-  "ink": "#1F2A20",
+  "ink": "#2a322c",
   "muted": "#566058",
   "accent": "#a23b2a",
-  "accentInk": "#ffffff",
+  "accentInk": "rgb(255, 255, 255)",
   "accent2": "#0f766e",
   "radius": "16px",
   "font": "sans",
@@ -208,5 +208,43 @@
    ]
   }
  ],
- "sectionsCount": 14
+ "sectionsCount": 14,
+ "metrics": {
+  "bodyFont": "Geist",
+  "bodySize": 16,
+  "bodyColor": "rgb(42, 50, 44)",
+  "bg": "rgb(241, 243, 238)",
+  "h1": {
+   "size": 88,
+   "weight": "800",
+   "ls": "-3.08px",
+   "lh": "89.76px",
+   "family": "Archivo",
+   "transform": "uppercase"
+  },
+  "h2": {
+   "size": 46,
+   "weight": "800",
+   "ls": "-1.61px",
+   "family": "Archivo"
+  },
+  "p": {
+   "size": 10.5,
+   "lh": "15.75px",
+   "color": "rgb(17, 23, 19)"
+  },
+  "btn": {
+   "padX": 18,
+   "padY": 12,
+   "radius": 999,
+   "size": 16,
+   "weight": "600",
+   "bg": "rgb(17, 23, 19)",
+   "color": "rgb(255, 255, 255)"
+  },
+  "navH": 72,
+  "secPad": 0,
+  "wrap": 1400,
+  "cardRadius": 28
+ }
 }

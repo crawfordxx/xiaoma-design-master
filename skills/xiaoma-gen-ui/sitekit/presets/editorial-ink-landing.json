@@ -5,12 +5,12 @@
  "en": "Editorial Ink Landing",
  "note": "Build a calm, typography-led launch site for a software product: serif headlines on warm paper, a pale painted sky and a working product window visitors can cli",
  "tokens": {
-  "bg": "#F6F4EE",
+  "bg": "#f6f4ee",
   "surface": "#FFFFFF",
-  "ink": "#15171B",
+  "ink": "#15171b",
   "muted": "#5b6b7a",
   "accent": "#9a4f28",
-  "accentInk": "#ffffff",
+  "accentInk": "rgb(246, 244, 238)",
   "accent2": "#ee9282",
   "radius": "16px",
   "font": "serif",
@@ -144,5 +144,38 @@
    "button": "免费试用"
   }
  ],
- "sectionsCount": 14
+ "sectionsCount": 14,
+ "metrics": {
+  "bodyFont": "Geist",
+  "bodySize": 17,
+  "bodyColor": "rgb(21, 23, 27)",
+  "bg": "rgb(246, 244, 238)",
+  "h1": {
+   "size": 68.8,
+   "weight": "640",
+   "ls": "-1.376px",
+   "lh": "74.304px",
+   "family": "Newsreader",
+   "transform": "none"
+  },
+  "h2": null,
+  "p": {
+   "size": 17,
+   "lh": "27.2px",
+   "color": "color(srgb 0.344314 0.36 0.391373)"
+  },
+  "btn": {
+   "padX": 16,
+   "padY": 10,
+   "radius": 999,
+   "size": 15,
+   "weight": "400",
+   "bg": "rgb(21, 23, 27)",
+   "color": "rgb(246, 244, 238)"
+  },
+  "navH": 68,
+  "secPad": 154,
+  "wrap": 1320,
+  "cardRadius": 16
+ }
 }

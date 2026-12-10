@@ -10,7 +10,7 @@
   "ink": "#141518",
   "muted": "#5b6b7a",
   "accent": "#ff5f03",
-  "accentInk": "#ffffff",
+  "accentInk": "rgb(255, 255, 255)",
   "accent2": "#0f766e",
   "radius": "28px",
   "font": "sans",
@@ -176,5 +176,43 @@
    "button": "免费试用"
   }
  ],
- "sectionsCount": 14
+ "sectionsCount": 14,
+ "metrics": {
+  "bodyFont": "Hanken Grotesk",
+  "bodySize": 17,
+  "bodyColor": "rgb(20, 21, 24)",
+  "bg": "rgb(255, 255, 255)",
+  "h1": {
+   "size": 67.2,
+   "weight": "500",
+   "ls": "-2.352px",
+   "lh": "72.576px",
+   "family": "Hanken Grotesk",
+   "transform": "none"
+  },
+  "h2": {
+   "size": 67.2,
+   "weight": "500",
+   "ls": "-2.352px",
+   "family": "Hanken Grotesk"
+  },
+  "p": {
+   "size": 14,
+   "lh": "16.8px",
+   "color": "rgb(20, 21, 24)"
+  },
+  "btn": {
+   "padX": 16,
+   "padY": 10,
+   "radius": 999,
+   "size": 15,
+   "weight": "400",
+   "bg": "rgb(20, 21, 24)",
+   "color": "rgb(255, 255, 255)"
+  },
+  "navH": 64,
+  "secPad": 0,
+  "wrap": 1335.828125,
+  "cardRadius": 16
+ }
 }

@@ -5,12 +5,12 @@
  "en": "Editorial Dev Portfolio",
  "note": "An editorial personal site for an independent software designer, developer or educator: a narrow white column on a pale ground, a small round portrait, a quiet ",
  "tokens": {
-  "bg": "#fef3f2",
+  "bg": "#f9fafb",
   "surface": "#f5f6f8",
-  "ink": "#0f172a",
+  "ink": "#2f3a4d",
   "muted": "#586274",
   "accent": "#a15c07",
-  "accentInk": "#ffffff",
+  "accentInk": "rgb(255, 255, 255)",
   "accent2": "#4ade80",
   "radius": "16px",
   "font": "sans",
@@ -173,5 +173,43 @@
    "button": "免费试用"
   }
  ],
- "sectionsCount": 14
+ "sectionsCount": 14,
+ "metrics": {
+  "bodyFont": "Geist",
+  "bodySize": 16,
+  "bodyColor": "rgb(47, 58, 77)",
+  "bg": "rgb(249, 250, 251)",
+  "h1": {
+   "size": 24,
+   "weight": "650",
+   "ls": "-0.528px",
+   "lh": "32px",
+   "family": "Geist",
+   "transform": "none"
+  },
+  "h2": {
+   "size": 13,
+   "weight": "560",
+   "ls": "normal",
+   "family": "Geist"
+  },
+  "p": {
+   "size": 15,
+   "lh": "21.75px",
+   "color": "rgb(88, 98, 116)"
+  },
+  "btn": {
+   "padX": 16,
+   "padY": 10,
+   "radius": 999,
+   "size": 15,
+   "weight": "400",
+   "bg": "rgb(15, 23, 42)",
+   "color": "rgb(255, 255, 255)"
+  },
+  "navH": 64,
+  "secPad": 8,
+  "wrap": 1440,
+  "cardRadius": 6.39706
+ }
 }

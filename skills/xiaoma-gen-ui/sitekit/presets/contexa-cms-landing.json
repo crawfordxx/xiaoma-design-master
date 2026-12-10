@@ -5,12 +5,12 @@
  "en": "Contexa CMS Landing",
  "note": "Build a marketing site for a developer product that explains itself through working UI: a light-first, bordered-grid design with one green accent, a calm centre",
  "tokens": {
-  "bg": "#FFFFFF",
+  "bg": "#ffffff",
   "surface": "#FFFFFF",
-  "ink": "#0D1411",
+  "ink": "#0d1411",
   "muted": "#59645E",
   "accent": "#00a656",
-  "accentInk": "#ffffff",
+  "accentInk": "rgb(255, 255, 255)",
   "accent2": "#2bd27f",
   "radius": "16px",
   "font": "sans",
@@ -199,5 +199,43 @@
    "button": "免费试用"
   }
  ],
- "sectionsCount": 14
+ "sectionsCount": 14,
+ "metrics": {
+  "bodyFont": "Instrument Sans",
+  "bodySize": 16,
+  "bodyColor": "rgb(13, 20, 17)",
+  "bg": "rgb(255, 255, 255)",
+  "h1": {
+   "size": 60,
+   "weight": "700",
+   "ls": "-2.04px",
+   "lh": "69.6px",
+   "family": "Instrument Sans",
+   "transform": "none"
+  },
+  "h2": {
+   "size": 41.6,
+   "weight": "600",
+   "ls": "-1.456px",
+   "family": "Instrument Sans"
+  },
+  "p": {
+   "size": 19,
+   "lh": "30.4px",
+   "color": "rgb(89, 100, 94)"
+  },
+  "btn": {
+   "padX": 16,
+   "padY": 10,
+   "radius": 10,
+   "size": 14,
+   "weight": "500",
+   "bg": "rgb(13, 20, 17)",
+   "color": "rgb(255, 255, 255)"
+  },
+  "navH": 65,
+  "secPad": 0,
+  "wrap": 1278,
+  "cardRadius": 8
+ }
 }

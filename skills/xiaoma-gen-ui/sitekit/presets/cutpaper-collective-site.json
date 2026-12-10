@@ -5,12 +5,12 @@
  "en": "Cut-Paper Collective Site",
  "note": "A multi-page design-collective site in a torn-paper collage style: a small centred hero on black above painted paper-cut hills and a torn cream edge, a warm cre",
  "tokens": {
-  "bg": "#fbf7ee",
+  "bg": "#f3ead8",
   "surface": "#f6f6f7",
   "ink": "#161412",
   "muted": "#5a5248",
-  "accent": "#28bd86",
-  "accentInk": "#ffffff",
+  "accent": "#eefc54",
+  "accentInk": "rgb(22, 20, 18)",
   "accent2": "#2a62b8",
   "radius": "16px",
   "font": "serif",
@@ -199,5 +199,43 @@
    ]
   }
  ],
- "sectionsCount": 14
+ "sectionsCount": 14,
+ "metrics": {
+  "bodyFont": "Figtree",
+  "bodySize": 17,
+  "bodyColor": "rgb(22, 20, 18)",
+  "bg": "rgb(243, 234, 216)",
+  "h1": {
+   "size": 76,
+   "weight": "500",
+   "ls": "-0.912px",
+   "lh": "79.8px",
+   "family": "Newsreader",
+   "transform": "none"
+  },
+  "h2": {
+   "size": 48,
+   "weight": "400",
+   "ls": "-1.2px",
+   "family": "Newsreader"
+  },
+  "p": {
+   "size": 12,
+   "lh": "19.2px",
+   "color": "rgb(223, 200, 255)"
+  },
+  "btn": {
+   "padX": 16,
+   "padY": 10,
+   "radius": 999,
+   "size": 17,
+   "weight": "700",
+   "bg": "rgb(238, 252, 84)",
+   "color": "rgb(22, 20, 18)"
+  },
+  "navH": 74,
+  "secPad": 0,
+  "wrap": 1240,
+  "cardRadius": 6
+ }
 }

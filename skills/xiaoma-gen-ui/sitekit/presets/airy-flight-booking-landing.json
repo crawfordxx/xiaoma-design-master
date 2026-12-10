@@ -10,7 +10,7 @@
   "ink": "#0d1b26",
   "muted": "#566a78",
   "accent": "#12658a",
-  "accentInk": "#ffffff",
+  "accentInk": "rgb(255, 255, 255)",
   "accent2": "#f3c98b",
   "radius": "16px",
   "font": "sans",
@@ -184,5 +184,43 @@
    "button": "免费试用"
   }
  ],
- "sectionsCount": 14
+ "sectionsCount": 14,
+ "metrics": {
+  "bodyFont": "Instrument Sans",
+  "bodySize": 16,
+  "bodyColor": "rgb(13, 27, 38)",
+  "bg": "rgb(205, 228, 239)",
+  "h1": {
+   "size": 64,
+   "weight": "700",
+   "ls": "-2.56px",
+   "lh": "64px",
+   "family": "Instrument Sans",
+   "transform": "uppercase"
+  },
+  "h2": {
+   "size": 38.88,
+   "weight": "600",
+   "ls": "-1.39968px",
+   "family": "Instrument Sans"
+  },
+  "p": {
+   "size": 11,
+   "lh": "11px",
+   "color": "rgb(18, 101, 138)"
+  },
+  "btn": {
+   "padX": 16,
+   "padY": 10,
+   "radius": 999,
+   "size": 16,
+   "weight": "600",
+   "bg": "rgb(13, 27, 38)",
+   "color": "rgb(255, 255, 255)"
+  },
+  "navH": 72,
+  "secPad": 72,
+  "wrap": 1352,
+  "cardRadius": 16
+ }
 }

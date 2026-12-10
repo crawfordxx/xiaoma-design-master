@@ -7,10 +7,10 @@
  "tokens": {
   "bg": "#ffffff",
   "surface": "#1a1e2c",
-  "ink": "#18181b",
+  "ink": "#46464d",
   "muted": "#6b6b74",
   "accent": "#14b8a6",
-  "accentInk": "#ffffff",
+  "accentInk": "rgb(255, 255, 255)",
   "accent2": "#d26a8a",
   "radius": "16px",
   "font": "serif",
@@ -173,5 +173,43 @@
    "button": "免费试用"
   }
  ],
- "sectionsCount": 14
+ "sectionsCount": 14,
+ "metrics": {
+  "bodyFont": "Instrument Sans",
+  "bodySize": 17,
+  "bodyColor": "rgb(70, 70, 77)",
+  "bg": "rgb(255, 255, 255)",
+  "h1": {
+   "size": 72,
+   "weight": "680",
+   "ls": "-1.584px",
+   "lh": "79.2px",
+   "family": "Bricolage Grotesque",
+   "transform": "none"
+  },
+  "h2": {
+   "size": 38,
+   "weight": "620",
+   "ls": "-1.14px",
+   "family": "Bricolage Grotesque"
+  },
+  "p": {
+   "size": 17,
+   "lh": "28.9px",
+   "color": "rgb(107, 107, 116)"
+  },
+  "btn": {
+   "padX": 16,
+   "padY": 11.2,
+   "radius": 10,
+   "size": 17,
+   "weight": "600",
+   "bg": "rgb(24, 24, 27)",
+   "color": "rgb(255, 255, 255)"
+  },
+  "navH": 68,
+  "secPad": 96,
+  "wrap": 1280,
+  "cardRadius": 6
+ }
 }

@@ -7,10 +7,10 @@
  "tokens": {
   "bg": "#ffffff",
   "surface": "#f6f6f7",
-  "ink": "#111111",
+  "ink": "#252525",
   "muted": "#5b6b7a",
   "accent": "#2563eb",
-  "accentInk": "#ffffff",
+  "accentInk": "rgb(255, 255, 255)",
   "accent2": "#0f766e",
   "radius": "28px",
   "font": "sans",
@@ -179,5 +179,43 @@
    "button": "免费试用"
   }
  ],
- "sectionsCount": 12
+ "sectionsCount": 12,
+ "metrics": {
+  "bodyFont": "Inter Tight",
+  "bodySize": 16,
+  "bodyColor": "rgb(37, 37, 37)",
+  "bg": "rgb(255, 255, 255)",
+  "h1": {
+   "size": 60,
+   "weight": "700",
+   "ls": "-1.2px",
+   "lh": "67.2px",
+   "family": "Inter Tight",
+   "transform": "none"
+  },
+  "h2": {
+   "size": 44,
+   "weight": "700",
+   "ls": "normal",
+   "family": "Inter Tight"
+  },
+  "p": {
+   "size": 20,
+   "lh": "32px",
+   "color": "rgb(37, 37, 37)"
+  },
+  "btn": {
+   "padX": 18,
+   "padY": 10,
+   "radius": 999,
+   "size": 15,
+   "weight": "400",
+   "bg": "rgb(37, 37, 39)",
+   "color": "rgb(255, 255, 255)"
+  },
+  "navH": 72.5,
+  "secPad": 72,
+  "wrap": 1232,
+  "cardRadius": 24
+ }
 }

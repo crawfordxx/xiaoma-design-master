@@ -196,5 +196,35 @@
    "button": "免费试用"
   }
  ],
- "sectionsCount": 14
+ "sectionsCount": 14,
+ "metrics": {
+  "bodyFont": "Onest",
+  "bodySize": 16,
+  "bodyColor": "rgb(255, 255, 255)",
+  "bg": "rgb(8, 12, 18)",
+  "h1": {
+   "size": 84,
+   "weight": "400",
+   "ls": "-3.36px",
+   "lh": "82.32px",
+   "family": "Onest",
+   "transform": "none"
+  },
+  "h2": {
+   "size": 48,
+   "weight": "400",
+   "ls": "-1.92px",
+   "family": "Onest"
+  },
+  "p": {
+   "size": 18,
+   "lh": "25.2px",
+   "color": "rgba(255, 255, 255, 0.92)"
+  },
+  "btn": null,
+  "navH": 76,
+  "secPad": 0,
+  "wrap": 1120,
+  "cardRadius": 12
+ }
 }

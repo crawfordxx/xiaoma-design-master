@@ -199,5 +199,35 @@
    ]
   }
  ],
- "sectionsCount": 2
+ "sectionsCount": 2,
+ "metrics": {
+  "bodyFont": "ui-monospace",
+  "bodySize": 13,
+  "bodyColor": "rgb(230, 245, 246)",
+  "bg": "rgb(7, 19, 29)",
+  "h1": {
+   "size": 17,
+   "weight": "700",
+   "ls": "0.34px",
+   "lh": "24.65px",
+   "family": "ui-monospace",
+   "transform": "none"
+  },
+  "h2": {
+   "size": 22,
+   "weight": "700",
+   "ls": "normal",
+   "family": "ui-monospace"
+  },
+  "p": {
+   "size": 13,
+   "lh": "18.85px",
+   "color": "rgb(136, 167, 173)"
+  },
+  "btn": null,
+  "navH": 81.578125,
+  "secPad": null,
+  "wrap": 1140,
+  "cardRadius": 4
+ }
 }

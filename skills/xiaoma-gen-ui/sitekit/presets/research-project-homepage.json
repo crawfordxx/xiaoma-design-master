@@ -5,12 +5,12 @@
  "en": "Research Project Homepage",
  "note": "Turn a finished paper and its approved figures into a publishable project site: a quiet editorial masthead, an interactive Figure 1 above the fold, abstract and",
  "tokens": {
-  "bg": "#93A2A4",
+  "bg": "#f3f4ef",
   "surface": "#FBFBF8",
-  "ink": "#0F2629",
+  "ink": "#0f2629",
   "muted": "#53676A",
   "accent": "#0b6b66",
-  "accentInk": "#ffffff",
+  "accentInk": "rgb(243, 244, 239)",
   "accent2": "#d2553a",
   "radius": "16px",
   "font": "serif",
@@ -199,5 +199,43 @@
    ]
   }
  ],
- "sectionsCount": 14
+ "sectionsCount": 14,
+ "metrics": {
+  "bodyFont": "Newsreader",
+  "bodySize": 18.88,
+  "bodyColor": "rgb(15, 38, 41)",
+  "bg": "rgb(243, 244, 239)",
+  "h1": {
+   "size": 94,
+   "weight": "440",
+   "ls": "-4.23px",
+   "lh": "89.3px",
+   "family": "Newsreader",
+   "transform": "none"
+  },
+  "h2": {
+   "size": 41.6,
+   "weight": "380",
+   "ls": "-0.9984px",
+   "family": "Newsreader"
+  },
+  "p": {
+   "size": 11,
+   "lh": "16px",
+   "color": "rgb(11, 107, 102)"
+  },
+  "btn": {
+   "padX": 16,
+   "padY": 12,
+   "radius": 10,
+   "size": 15,
+   "weight": "500",
+   "bg": "rgb(15, 38, 41)",
+   "color": "rgb(243, 244, 239)"
+  },
+  "navH": 64,
+  "secPad": 64,
+  "wrap": 1320,
+  "cardRadius": 16
+ }
 }

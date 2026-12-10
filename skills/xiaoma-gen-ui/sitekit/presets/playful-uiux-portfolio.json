@@ -10,7 +10,7 @@
   "ink": "#151515",
   "muted": "#69655d",
   "accent": "#c23a2b",
-  "accentInk": "#ffffff",
+  "accentInk": "rgb(255, 255, 255)",
   "accent2": "#8292e3",
   "radius": "16px",
   "font": "sans",
@@ -162,5 +162,36 @@
    ]
   }
  ],
- "sectionsCount": 14
+ "sectionsCount": 14,
+ "metrics": {
+  "bodyFont": "Figtree",
+  "bodySize": 17,
+  "bodyColor": "rgb(21, 21, 21)",
+  "bg": "rgb(255, 255, 255)",
+  "h1": null,
+  "h2": {
+   "size": 46.4,
+   "weight": "500",
+   "ls": "-2.32px",
+   "family": "Unbounded"
+  },
+  "p": {
+   "size": 17,
+   "lh": "25.5px",
+   "color": "rgb(134, 107, 59)"
+  },
+  "btn": {
+   "padX": 18,
+   "padY": 12,
+   "radius": 999,
+   "size": 17,
+   "weight": "700",
+   "bg": "rgb(21, 21, 21)",
+   "color": "rgb(255, 255, 255)"
+  },
+  "navH": 72,
+  "secPad": 0,
+  "wrap": 1416,
+  "cardRadius": 5.95285
+ }
 }

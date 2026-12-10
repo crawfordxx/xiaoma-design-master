@@ -129,6 +129,7 @@ requires: gen
 |---|---|
 | 匹配风格（18 个结构原型 × 6 套调色板） | [`shared/ui-design-styles/README.md`](shared/ui-design-styles/README.md) |
 | 单文件落地页 / 官网：116 套预设、区块类型、生成与截图 | [`sitekit/README.md`](sitekit/README.md) |
+| 只有截图 / 录屏 / 成品页，要复刻：观察 → 生成 → 对照，提示词模板 | [`references/remake.md`](references/remake.md) |
 | 按品类选交互模式库 | [`shared/ui-interactions/README.md`](shared/ui-interactions/README.md) |
 | 定信息架构：首页区块顺序、内页类型、路由下限、数量弹性区间、区块清单 | [`references/page-library.md`](references/page-library.md) |
 | 动效令牌、reveal / 路由 / hover / 自动演示配方、减少动效、禁令 | [`references/motion-system.md`](references/motion-system.md) |

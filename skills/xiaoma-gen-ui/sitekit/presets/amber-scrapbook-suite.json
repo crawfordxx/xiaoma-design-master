@@ -5,12 +5,12 @@
  "en": "Amber Scrapbook Suite",
  "note": "Build the whole surface of a SaaS product in a warm amber scrapbook style: a marketing home page, pricing with a checkout drawer, sign-in and sign-up, a working",
  "tokens": {
-  "bg": "#FFFDF9",
+  "bg": "#fffdf9",
   "surface": "#FFFFFF",
-  "ink": "#0F1B2D",
+  "ink": "#0f1b2d",
   "muted": "#5B6474",
   "accent": "#b86100",
-  "accentInk": "#ffffff",
+  "accentInk": "rgb(255, 248, 238)",
   "accent2": "#f0973a",
   "radius": "16px",
   "font": "serif",
@@ -193,5 +193,43 @@
    "button": "免费试用"
   }
  ],
- "sectionsCount": 14
+ "sectionsCount": 14,
+ "metrics": {
+  "bodyFont": "Geist",
+  "bodySize": 16,
+  "bodyColor": "rgb(15, 27, 45)",
+  "bg": "rgb(255, 253, 249)",
+  "h1": {
+   "size": 64,
+   "weight": "780",
+   "ls": "-2.048px",
+   "lh": "69.12px",
+   "family": "Bricolage Grotesque",
+   "transform": "none"
+  },
+  "h2": {
+   "size": 39.2,
+   "weight": "730",
+   "ls": "-1.176px",
+   "family": "Bricolage Grotesque"
+  },
+  "p": {
+   "size": 14,
+   "lh": "22.4px",
+   "color": "rgb(255, 255, 255)"
+  },
+  "btn": {
+   "padX": 16,
+   "padY": 10,
+   "radius": 10,
+   "size": 16,
+   "weight": "600",
+   "bg": "rgb(11, 37, 69)",
+   "color": "rgb(255, 248, 238)"
+  },
+  "navH": 68,
+  "secPad": 0,
+  "wrap": 1240,
+  "cardRadius": 12
+ }
 }

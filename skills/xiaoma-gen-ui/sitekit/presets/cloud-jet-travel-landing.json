@@ -5,12 +5,12 @@
  "en": "Cloud Jet Travel Landing",
  "note": "Build a complete private-travel website on a soft lilac grey ground: a dark jet gliding through pale clouds, two-tone headlines with a faded first line, giant f",
  "tokens": {
-  "bg": "#E5E4EC",
+  "bg": "#e5e4ec",
   "surface": "#EEEDF3",
-  "ink": "#16171B",
+  "ink": "#16171b",
   "muted": "#565964",
   "accent": "#9e2f3a",
-  "accentInk": "#ffffff",
+  "accentInk": "rgb(244, 243, 248)",
   "accent2": "#0f766e",
   "radius": "16px",
   "font": "sans",
@@ -199,5 +199,43 @@
    ]
   }
  ],
- "sectionsCount": 14
+ "sectionsCount": 14,
+ "metrics": {
+  "bodyFont": "Inter Tight",
+  "bodySize": 17,
+  "bodyColor": "rgb(22, 23, 27)",
+  "bg": "rgb(229, 228, 236)",
+  "h1": {
+   "size": 84,
+   "weight": "450",
+   "ls": "-3.78px",
+   "lh": "85.68px",
+   "family": "Inter Tight",
+   "transform": "none"
+  },
+  "h2": {
+   "size": 53.28,
+   "weight": "480",
+   "ls": "-2.1312px",
+   "family": "Inter Tight"
+  },
+  "p": {
+   "size": 11,
+   "lh": "16.5px",
+   "color": "rgb(86, 89, 100)"
+  },
+  "btn": {
+   "padX": 18,
+   "padY": 12,
+   "radius": 999,
+   "size": 17,
+   "weight": "500",
+   "bg": "rgb(22, 23, 27)",
+   "color": "rgb(244, 243, 248)"
+  },
+  "navH": 90,
+  "secPad": 0,
+  "wrap": 1392,
+  "cardRadius": 20
+ }
 }

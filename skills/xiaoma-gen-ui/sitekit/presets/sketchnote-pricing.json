@@ -5,12 +5,12 @@
  "en": "Sketchnote Pricing",
  "note": "Create a responsive pricing section with three notebook-inspired plan cards, clear feature choices, and a highlighted recommended option. It helps SaaS teams ma",
  "tokens": {
-  "bg": "#f6f1e3",
+  "bg": "#fdfaf1",
   "surface": "#fffef8",
   "ink": "#29241b",
   "muted": "#776d5c",
   "accent": "#e78a2e",
-  "accentInk": "#0a0a0a",
+  "accentInk": "rgb(41, 36, 27)",
   "accent2": "#6cc784",
   "radius": "16px",
   "font": "sans",
@@ -199,5 +199,36 @@
    ]
   }
  ],
- "sectionsCount": 2
+ "sectionsCount": 2,
+ "metrics": {
+  "bodyFont": "Segoe Print",
+  "bodySize": 16,
+  "bodyColor": "rgb(41, 36, 27)",
+  "bg": "rgb(253, 250, 241)",
+  "h1": null,
+  "h2": {
+   "size": 49.6,
+   "weight": "700",
+   "ls": "normal",
+   "family": "Segoe Print"
+  },
+  "p": {
+   "size": 19.2,
+   "lh": "normal",
+   "color": "rgb(119, 109, 92)"
+  },
+  "btn": {
+   "padX": 14,
+   "padY": 6,
+   "radius": 999,
+   "size": 15.2,
+   "weight": "400",
+   "bg": "rgb(255, 254, 248)",
+   "color": "rgb(41, 36, 27)"
+  },
+  "navH": 102,
+  "secPad": 56,
+  "wrap": 1072,
+  "cardRadius": 14
+ }
 }

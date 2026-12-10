@@ -5,9 +5,9 @@
  "en": "Single Testimonial Card",
  "note": "Single Testimonial Card is a ready-to-paste testimonial section, delivered as editable source with its usage example. It ships with portraits and photography al",
  "tokens": {
-  "bg": "#ffffff",
+  "bg": "#fcfaf8",
   "surface": "#f6f6f7",
-  "ink": "#111111",
+  "ink": "#241d19",
   "muted": "#5b6b7a",
   "accent": "#2563eb",
   "accentInk": "#ffffff",
@@ -199,5 +199,23 @@
    ]
   }
  ],
- "sectionsCount": 0
+ "sectionsCount": 0,
+ "metrics": {
+  "bodyFont": "Outfit",
+  "bodySize": 16,
+  "bodyColor": "rgb(36, 29, 25)",
+  "bg": "rgb(252, 250, 248)",
+  "h1": null,
+  "h2": null,
+  "p": {
+   "size": 24,
+   "lh": "32px",
+   "color": "rgb(36, 29, 25)"
+  },
+  "btn": null,
+  "navH": null,
+  "secPad": null,
+  "wrap": 1440,
+  "cardRadius": null
+ }
 }

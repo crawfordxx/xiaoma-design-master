@@ -88,6 +88,26 @@ class OkCases(unittest.TestCase):
         self.assertEqual(body["messages"][0]["role"], "user")
         self.assertIn("一只猫在跳舞", body["messages"][0]["content"])
 
+    def test_llm_images_become_multipart_content(self):
+        ft = FakeTransport()
+        ad = make_adapter(ft)
+        import base64
+        png = base64.b64decode("iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNkYPhfDwAChwGA60e6kgAAAABJRU5ErkJggg==")
+        with tempfile.NamedTemporaryFile(suffix=".png", delete=False) as f:
+            f.write(png); tmp = f.name
+        try:
+            from xiaoma_gen.models import LlmRequest
+            ad.generate_llm(LlmRequest(prompt="这张图里有什么", model="m", images=[tmp]))
+            content = ft.calls[-1]["body"]["messages"][-1]["content"]
+            self.assertIsInstance(content, list)
+            self.assertEqual(content[0]["type"], "text")
+            self.assertEqual(content[1]["type"], "image_url")
+            self.assertTrue(content[1]["image_url"]["url"].startswith("data:image/png;base64,"))
+            ad.generate_llm(LlmRequest(prompt="纯文本", model="m"))
+            self.assertIsInstance(ft.calls[-1]["body"]["messages"][-1]["content"], str)
+        finally:
+            os.unlink(tmp)
+
     def test_ratio_and_duration_embedded_in_prompt(self):
         ft = FakeTransport()
         ad = make_adapter(ft)

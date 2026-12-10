@@ -5,9 +5,9 @@
  "en": "Botanical Cream Editorial Studio Website",
  "note": "Design a sun-washed warm-cream visual studio website pairing espresso editorial serif typography, an interactive prism-framed prompt composer, a before-and-afte",
  "tokens": {
-  "bg": "#FCF6EF",
+  "bg": "#fcf6ef",
   "surface": "#FFF7ED",
-  "ink": "#2A150A",
+  "ink": "#2a150a",
   "muted": "#624C41",
   "accent": "#ffc580",
   "accentInk": "#0a0a0a",
@@ -162,5 +162,35 @@
    ]
   }
  ],
- "sectionsCount": 7
+ "sectionsCount": 7,
+ "metrics": {
+  "bodyFont": "Instrument Sans",
+  "bodySize": 16,
+  "bodyColor": "rgb(42, 21, 10)",
+  "bg": "rgb(252, 246, 239)",
+  "h1": {
+   "size": 86,
+   "weight": "400",
+   "ls": "-3.44px",
+   "lh": "91.16px",
+   "family": "Halant",
+   "transform": "none"
+  },
+  "h2": {
+   "size": 66,
+   "weight": "400",
+   "ls": "-2.64px",
+   "family": "Halant"
+  },
+  "p": {
+   "size": 18,
+   "lh": "28.8px",
+   "color": "rgb(105, 86, 75)"
+  },
+  "btn": null,
+  "navH": 58,
+  "secPad": 0,
+  "wrap": 1320,
+  "cardRadius": 30
+ }
 }

@@ -5,12 +5,12 @@
  "en": "Sticker Agency Landing",
  "note": "Build a complete studio website on a warm cream ground: bold centred capitals, a pile of die-cut stickers (pink and green pills, an orange circle and a yellow s",
  "tokens": {
-  "bg": "#FAF6EC",
+  "bg": "#faf6ec",
   "surface": "#f6f6f7",
-  "ink": "#1C1D18",
+  "ink": "#1c1d18",
   "muted": "#66645A",
   "accent": "#f47b3b",
-  "accentInk": "#0a0a0a",
+  "accentInk": "rgb(255, 253, 248)",
   "accent2": "#2a52d1",
   "radius": "16px",
   "font": "serif",
@@ -173,5 +173,43 @@
    ]
   }
  ],
- "sectionsCount": 14
+ "sectionsCount": 14,
+ "metrics": {
+  "bodyFont": "Instrument Sans",
+  "bodySize": 17,
+  "bodyColor": "rgb(28, 29, 24)",
+  "bg": "rgb(250, 246, 236)",
+  "h1": {
+   "size": 78,
+   "weight": "800",
+   "ls": "-3.51px",
+   "lh": "76.44px",
+   "family": "Bricolage Grotesque",
+   "transform": "uppercase"
+  },
+  "h2": {
+   "size": 62.4,
+   "weight": "800",
+   "ls": "-3.12px",
+   "family": "Bricolage Grotesque"
+  },
+  "p": {
+   "size": 11,
+   "lh": "11px",
+   "color": "rgb(28, 29, 24)"
+  },
+  "btn": {
+   "padX": 18,
+   "padY": 12,
+   "radius": 999,
+   "size": 17,
+   "weight": "600",
+   "bg": "rgb(28, 29, 24)",
+   "color": "rgb(255, 253, 248)"
+  },
+  "navH": 82,
+  "secPad": 50,
+  "wrap": 1240,
+  "cardRadius": 32
+ }
 }

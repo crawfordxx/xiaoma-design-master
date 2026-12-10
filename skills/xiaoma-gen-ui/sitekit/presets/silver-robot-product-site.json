@@ -10,7 +10,7 @@
   "ink": "#131518",
   "muted": "#5f646b",
   "accent": "#e0531c",
-  "accentInk": "#ffffff",
+  "accentInk": "rgb(255, 255, 255)",
   "accent2": "#b42318",
   "radius": "28px",
   "font": "sans",
@@ -199,5 +199,43 @@
    ]
   }
  ],
- "sectionsCount": 14
+ "sectionsCount": 14,
+ "metrics": {
+  "bodyFont": "Inter Tight",
+  "bodySize": 16,
+  "bodyColor": "rgb(19, 21, 24)",
+  "bg": "rgb(242, 243, 244)",
+  "h1": {
+   "size": 237.6,
+   "weight": "200",
+   "ls": "-15.444px",
+   "lh": "190.08px",
+   "family": "Inter Tight",
+   "transform": "none"
+  },
+  "h2": {
+   "size": 61.92,
+   "weight": "300",
+   "ls": "-2.4768px",
+   "family": "Inter Tight"
+  },
+  "p": {
+   "size": 23,
+   "lh": "32.66px",
+   "color": "rgb(58, 62, 68)"
+  },
+  "btn": {
+   "padX": 18,
+   "padY": 12,
+   "radius": 999,
+   "size": 16,
+   "weight": "500",
+   "bg": "rgb(19, 21, 24)",
+   "color": "rgb(255, 255, 255)"
+  },
+  "navH": 68,
+  "secPad": 0,
+  "wrap": 1320,
+  "cardRadius": 20
+ }
 }

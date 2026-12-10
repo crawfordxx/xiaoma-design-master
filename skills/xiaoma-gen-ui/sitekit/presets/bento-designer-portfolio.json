@@ -5,12 +5,12 @@
  "en": "Bento Designer Portfolio",
  "note": "Build a designer portfolio with a pale grey stage, a two-line headline with a faded second line, floating bento cards around a red portrait tile, giant faded le",
  "tokens": {
-  "bg": "#FAFAF8",
+  "bg": "#f4f4f1",
   "surface": "#FFFFFF",
-  "ink": "#161616",
+  "ink": "#383836",
   "muted": "#62625E",
   "accent": "#d21f1b",
-  "accentInk": "#ffffff",
+  "accentInk": "rgb(255, 255, 255)",
   "accent2": "#0f766e",
   "radius": "16px",
   "font": "sans",
@@ -162,5 +162,43 @@
    "button": "免费试用"
   }
  ],
- "sectionsCount": 14
+ "sectionsCount": 14,
+ "metrics": {
+  "bodyFont": "Instrument Sans",
+  "bodySize": 17,
+  "bodyColor": "rgb(56, 56, 54)",
+  "bg": "rgb(244, 244, 241)",
+  "h1": {
+   "size": 62,
+   "weight": "600",
+   "ls": "-3.224px",
+   "lh": "63.86px",
+   "family": "Instrument Sans",
+   "transform": "none"
+  },
+  "h2": {
+   "size": 50.4,
+   "weight": "500",
+   "ls": "-1.6128px",
+   "family": "Instrument Sans"
+  },
+  "p": {
+   "size": 11.5,
+   "lh": "16px",
+   "color": "rgb(98, 98, 94)"
+  },
+  "btn": {
+   "padX": 18,
+   "padY": 12,
+   "radius": 999,
+   "size": 17,
+   "weight": "400",
+   "bg": "rgb(22, 22, 22)",
+   "color": "rgb(255, 255, 255)"
+  },
+  "navH": 68,
+  "secPad": 0,
+  "wrap": 1280,
+  "cardRadius": 16
+ }
 }
