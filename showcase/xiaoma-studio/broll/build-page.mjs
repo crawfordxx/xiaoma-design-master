@@ -10,7 +10,8 @@ const SHOTS = path.join(REPO, 'skills/xiaoma-studio/broll/shots');
 const CATS = ['口播叠加', '图表数据', '动态文字', '转场章节', '产品UI', '图解步骤证据'];
 const BZH = { presenter: '介绍人', list: '列举', contrast: '对比', number: '数字', chart: '图表', ranking: '排名', steps: '步骤', concept: '概念', process: '流程', timeline: '时间线', takeaway: '结论', quote: '引语', chapter: '章节', 'product-ui': '产品界面', evidence: '证据', transition: '转场' };
 const STYLES = [['black-grid-white', '黑底白格'], ['pure-bw', '黑白描边'], ['dark-yellow-grid', '暗底黄格'], ['frosted-white', '磨砂白'], ['craft-green-mat', '绿切割垫'], ['ice-blue-lab', '冰蓝实验室'], ['wallstreet-crimson-gold', '绯红鎏金'], ['sandbox-mint-stack', '炭灰薄荷'], ['pitch-neon-lime', '霓虹青柠'], ['walnut-studio-cyan', '胡桃青绿'], ['noir-crimson-spec', '黑底赤红'], ['paper-ink-orange', '暖纸墨橙'], ['grunge-vintage-sand', '做旧羊皮纸'], ['studio-silver-noir', '钛银'], ['cobalt-course', '钴蓝'], ['terracotta-desk-grid', '陶土桌面']];
-const CLIPS = [['chapter-label-stack', '章节卡 · 暗底黄格'], ['kpi-quad-strip', '四格 KPI 条 · 黑底白格'], ['ranking-top-five', '五强榜单卡 · 磨砂白'], ['diagram-funnel-absorption', '漏斗吸收图 · 钴蓝'], ['steps-numbered-pill', '编号步骤条 · 黑白描边'], ['chart-stacked-share-shift', '堆叠份额变化柱 · 磨砂白'], ['compare-feature-matrix', '功能对比矩阵 · 炭灰薄荷'], ['diagram-sequence-lanes', '泳道时序图 · 冰蓝实验室'], ['type-copy-correction', '文案改写卡 · 霓虹青柠'], ['ui-phone-coverflow-fan', '五机扇形展开 · 黑底白格']];
+const CLIPS = [['chapter-label-stack', '章节卡 · 暗底黄格'], ['kpi-quad-strip', '四格 KPI 条 · 黑底白格'], ['ranking-top-five', '五强榜单卡 · 磨砂白'], ['diagram-funnel-absorption', '漏斗吸收图 · 钴蓝'], ['steps-numbered-pill', '编号步骤条 · 黑白描边'], ['chart-stacked-share-shift', '堆叠份额变化柱 · 磨砂白'], ['compare-feature-matrix', '功能对比矩阵 · 炭灰薄荷'], ['diagram-sequence-lanes', '泳道时序图 · 冰蓝实验室'], ['type-copy-correction', '文案改写卡 · 霓虹青柠'], ['ui-phone-coverflow-fan', '五机扇形展开 · 黑底白格'],
+  ['clip2-top-highlighted-bar-leaderboard', '高亮榜首条形榜 · 黑底白格'], ['clip2-dual-curve-correlation-notes', '双线相关性 · 磨砂白'], ['clip2-waffle-grid-cost-breakdown', '华夫格占比填充 · 钴蓝'], ['clip2-roman-chapter-progressive-lit', '罗马数字章节点亮 · 暗底黄格'], ['clip2-marquee-question-chapter-card', '灯牌悬念提问 · 霓虹青柠'], ['clip2-stakeholder-chat-bubble-thread', '来信消息串 · 炭灰薄荷'], ['clip2-doc-timestamp-lower-third', '纪实日期字幕条 · 冰蓝实验室'], ['clip2-ui-phone-notification-approves', '手机一键批准 · 胡桃青绿'], ['clip2-polkadot-concept-title-card', '波点术语卡 · 黑底赤红']];
 const PORTRAITS = [['ranking-top-five', '五强榜单卡'], ['kpi-quad-strip', '四格 KPI 条'], ['steps-numbered-pill', '编号步骤条'], ['diagram-funnel-absorption', '漏斗吸收图'], ['lower-third-nameplate', '斜切名牌条'], ['compare-feature-matrix', '功能对比矩阵']];
 
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -59,14 +60,14 @@ footer{margin:80px 0 40px;padding-top:20px;border-top:1px solid var(--line);colo
 <header class="reveal">
   <div class="eyebrow">xiaoma-studio · B-roll 镜头库</div>
   <h1>每一句台词，配一个让观众<em>看见</em>它的镜头</h1>
-  <p class="lead">${shots.length} 个参数化镜头模板，按句型选（介绍人 / 列举 / 对比 / 数字 / 图表 / 排名 / 步骤 / 概念 / 流程 / 时间线 / 结论 / 章节 / 产品界面 / 证据），内容用 JSON 填，时长跟台词走；16 套视觉风格一条视频只用一套；4 种画幅底部字幕带永远留空。另附 505 种镜头词典（<a href="../../../skills/xiaoma-studio/references/broll-shots.md">broll-shots.md</a>）给没有现成模板的句子指方向。</p>
+  <p class="lead">${shots.length} 个参数化镜头模板（20 个 archetype × 选项 × 示例数据），按句型选（介绍人 / 列举 / 对比 / 数字 / 图表 / 排名 / 步骤 / 概念 / 流程 / 时间线 / 结论 / 章节 / 产品界面 / 证据），内容用 JSON 填，时长跟台词走；16 套视觉风格一条视频只用一套；4 种画幅底部字幕带永远留空。另附 505 种镜头词典（<a href="../../../skills/xiaoma-studio/references/broll-shots.md">broll-shots.md</a>）给没有现成模板的句子指方向。</p>
 <pre>node &lt;skill&gt;/broll/scripts/create.mjs --plan script.srt --out plan.json        # 逐句配镜头
 node &lt;skill&gt;/broll/scripts/create.mjs --shot kpi-quad-strip --out 01 --data 01.json --duration 6.3 --media presenter.mp4 --render --lint</pre>
 </header>
 
 <h2 class="reveal">成片 <small>无声 30 fps · 1080p · 每条 = 一句台词的时长</small></h2>
-<p class="note">每条片段在页面里循环播放（静音）。全部片段按序拼成 <a href="../docs/broll-reel.mp4">broll-reel.mp4</a>。</p>
-<div class="videos reveal">${CLIPS.filter(c => fss.existsSync(path.join(HERE, 'docs', `clip-${c[0]}.mp4`))).map(c => `<figure><video src="docs/clip-${c[0]}.mp4" autoplay muted loop playsinline controls></video><figcaption>${esc(c[1])} · ${c[0]}</figcaption></figure>`).join('')}</div>
+<p class="note">每条片段在页面里循环播放（静音）。前 10 条是镜头库的首批模板，后 9 条来自 507 个镜头里的其他 archetype；按序拼成 <a href="../docs/broll-reel.mp4">broll-reel.mp4</a> 和 <a href="../docs/broll-reel-2.mp4">broll-reel-2.mp4</a>。</p>
+<div class="videos reveal">${CLIPS.filter(c => fss.existsSync(path.join(HERE, 'docs', c[0].startsWith('clip2-') ? `${c[0]}.mp4` : `clip-${c[0]}.mp4`))).map(c => `<figure><video src="docs/${c[0].startsWith('clip2-') ? c[0] : 'clip-' + c[0]}.mp4" autoplay muted loop playsinline controls></video><figcaption>${esc(c[1])} · ${c[0].replace(/^clip2-/, '')}</figcaption></figure>`).join('')}</div>
 
 <h2 class="reveal">逐句配镜头 <small>script.txt / srt → plan.md</small></h2>
 <p class="note">下面是对一段 10 句口播自动生成的计划（<a href="script.txt">script.txt</a> → <a href="plan.json">plan.json</a>）：每句判断句型，给出首选 + 备选镜头和可直接执行的命令。</p>

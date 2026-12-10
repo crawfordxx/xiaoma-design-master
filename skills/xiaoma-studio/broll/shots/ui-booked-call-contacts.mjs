@@ -1,0 +1,12 @@
+import { build as arch } from './arch/flow-nodes.mjs';
+
+export const meta = {"zh": "联系人故事线", "category": "产品UI", "beats": ["product-ui", "process"], "description": "通讯录面板升起，预约来电提醒落下，镜头潜入某联系人展开步骤，漏斗计数。", "id": "ui-booked-call-contacts", "nameEn": "Contact Story", "group": "flow-nodes", "duration": 7};
+
+// 示例内容 = 字段说明书；生成时用 --data 换成自己的，一个示例字都不要留。
+export const defaults = {"title": "流程", "inputs": [{"label": "访谈"}, {"label": "实录"}, {"label": "截图"}], "outputs": [{"label": "长视频"}, {"label": "短视频"}, {"label": "图文"}, {"label": "直播切片"}], "center": {"label": "一条内容流水线", "note": "从素材到发布"}, "tiers": [{"label": "选题层", "note": "看数据"}, {"label": "制作层", "note": "拍与剪"}, {"label": "分发层", "note": "多平台"}]};
+
+export const OPTIONS = {"style": "funnel", "presenter": "none"};
+
+export default function build(ctx) {
+  return arch(ctx, { ...OPTIONS, data: { ...defaults, ...(ctx.data || {}) }, P: ctx.portrait });
+}

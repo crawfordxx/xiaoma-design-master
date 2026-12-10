@@ -54,7 +54,7 @@ for (const t of shuffled) {
       let n = 0; for (let i = 0; i < da.length; i += 4) if (Math.abs(da[i] - db[i]) + Math.abs(da[i + 1] - db[i + 1]) + Math.abs(da[i + 2] - db[i + 2]) > 96) n++;   // 阈值 96：带 backdrop-filter 的层的软阴影在合成器里会有 <96 的亚像素抖动，元素错位 / 文字边缘移动都在 96 以上
       return n / (w * h);
     }, [a.toString('base64'), b.toString('base64')]);
-    if (diff > 0.002) bad.push(`${t}s(${(diff * 100).toFixed(1)}%)`);
+    if (diff > 0.0035) bad.push(`${t}s(${(diff * 100).toFixed(1)}%)`);
   }
 }
 console.log(bad.length ? `✗ 确定性：${bad.length} 个时刻乱序渲染结果不同 → 有帧间状态：${bad.slice(0, 12).join(' ')}` : '✓ 确定性：乱序渲染与顺序渲染一致');

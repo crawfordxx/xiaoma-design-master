@@ -39,7 +39,7 @@ B-roll 片段是**无声的**（30 fps MP4），后期在剪辑软件里和口�
 
 ## 镜头怎么选（句型 → 镜头）
 
-先看镜头库里**现成的**（`node broll/scripts/create.mjs --list`，目前 38 个），没有合适的再到 `broll-shots.md` 的 505 种词典里找方向，按 `broll-rules.md` 第 7 节自己写一个模板（10 分钟的事，写一次以后一直有）。
+先看镜头库里**现成的**（`node broll/scripts/create.mjs --list`，507 个，按 7 类 × 句型查）。每个镜头 = 一个 archetype（构图，共 20 个）+ 一份 preset（选项 + 中文示例数据）；要微调就在生成时传 `--data`，要新构图按 `broll-rules.md` 第 7 节给 archetype 加一份 preset（10 分钟的事，写一次以后一直有）。`broll-shots.md` 的 505 种词典是镜头命名与句型的总表，用来查"这种句子该配什么镜头"。
 
 | 台词长什么样 | 句型 | 典型镜头 |
 |---|---|---|

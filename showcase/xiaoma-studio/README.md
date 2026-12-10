@@ -22,15 +22,15 @@
 
 ## 口播 B-roll 镜头库
 
-真人口播视频的逐句配镜头：逐字稿 / SRT → 每句判断句型 → 从镜头库配一个镜头 → 内容用 JSON 填 → 时长跟台词走。38 个参数化模板 × 16 套风格 × 4 种画幅，片段无声、底部字幕带留空，直接拖进剪辑软件按序号排上去。
+真人口播视频的逐句配镜头：逐字稿 / SRT → 每句判断句型 → 从镜头库配一个镜头 → 内容用 JSON 填 → 时长跟台词走。507 个参数化模板（20 个 archetype）× 16 套风格 × 4 种画幅，片段无声、底部字幕带留空，直接拖进剪辑软件按序号排上去。
 
 | | |
 |---|---|
 | <img src="broll/posters/ranking-top-five.jpg" width="400"><br>**五强榜单卡**（口播窗 + 排行榜，第一名高亮）<br>`ranking-top-five` · 磨砂白 | <img src="broll/posters/diagram-funnel-absorption.jpg" width="400"><br>**漏斗吸收图**（七条素材掉进一道工序，收成一支成片）<br>`diagram-funnel-absorption` · 钴蓝 |
 | <img src="broll/posters/chart-stacked-share-shift.jpg" width="400"><br>**堆叠份额变化柱**（逐期长出，份额转移，差值标出）<br>`chart-stacked-share-shift` · 磨砂白 | <img src="broll/posters/diagram-sequence-lanes.jpg" width="400"><br>**泳道时序图**（三条泳道，消息箭头折返画出）<br>`diagram-sequence-lanes` · 冰蓝实验室 |
 
-- [45 秒成片 `docs/broll-reel.mp4`](docs/broll-reel.mp4)（10 个镜头 × 不同风格）
-- [38 个镜头 × 16 套风格的全集页](broll/index.html)（含逐句配镜头的示例计划、竖屏样张）
+- 两条成片：[broll-reel.mp4](docs/broll-reel.mp4)（首批 10 个模板）、[broll-reel-2.mp4](docs/broll-reel-2.mp4)（archetype 库里的 9 个镜头）
+- [507 个镜头 × 16 套风格的全集页](broll/index.html)（含逐句配镜头的示例计划、竖屏样张）
 - 示例计划：[`broll/script.txt`](broll/script.txt) → [`broll/plan.md`](broll/plan.md)
 - 资产由 [`broll/build.sh`](broll/build.sh) 生成，页面由 [`broll/build-page.mjs`](broll/build-page.mjs) 生成
 

@@ -85,7 +85,7 @@
 | 技能 | 一句话能力 | 状态 |
 |---|---|---|
 | **xiaoma-replicate** 🆕 | 给一条爆款，换人/换商品/换场景/换画风，镜头切点照原片，硬切 0 帧验收 | 🌱 v0.1 |
-| **xiaoma-studio** | 用代码做爆款级动效视频、HTML 幻灯片、动效官网；给真人口播逐句配 B-roll 镜头（38 个模板 + 505 种镜头词典 + 16 套风格 × 4 画幅） | 🏆 成熟 |
+| **xiaoma-studio** | 用代码做爆款级动效视频、HTML 幻灯片、动效官网；给真人口播逐句配 B-roll 镜头（507 个模板 + 505 种镜头词典 + 16 套风格 × 4 画幅） | 🏆 成熟 |
 | **xiaoma-director** | 17 片种编导分镜表 + 分镜图 + 单文件 HTML 交付 | 🏆 成熟 |
 | **xiaoma-short-drama** | 8 片种短剧 / 漫剧：全剧单元与付费点 → 剧本 → 分镜 → 出片 → 剪辑 → 三评委自评 | 🌱 v0.4 |
 | **xiaoma-editor** | 逐镜片段拼成片：入出点、三层混音、字幕字卡、成片体检报告 | 🌱 v0.1 |
@@ -160,7 +160,7 @@
 
 每一帧都是时间 t 的纯函数，先看拼图再出片。规则提炼自 30 条高赞爆款视频的逐帧拆解，附 17 张经典动效风格卡（等轴、扁平、像素、HUD、综艺花字、纸片剪贴、毛绒几何等）、独立评委评审（不带制作上下文，7 维打分，每项 ≥ 7.5 才交付）、确定性渲染引擎（HTML→MP4）、合成配乐、多宽度截图体检。
 
-**口播 B-roll 镜头库**：把逐字稿 / SRT 逐句切成句型（介绍人 / 列举 / 对比 / 数字 / 图表 / 排名 / 步骤 / 概念 / 流程 / 时间线 / 结论 / 章节 / 产品界面 / 证据），每句从镜头库里配一个镜头，内容用 JSON 填，时长跟台词走（最多 1.6× 加速或停在结束帧），16 套视觉风格一条视频只用一套，4 种画幅底部字幕带永远留空。38 个参数化模板（五强榜单、KPI 条、堆叠柱、对比矩阵、编号步骤条、斜切名牌条、一源多支图、漏斗吸收图、泳道时序图……）开箱即用，505 种镜头词典按句型查，缺的自己 10 分钟写一个。
+**口播 B-roll 镜头库**：把逐字稿 / SRT 逐句切成句型（介绍人 / 列举 / 对比 / 数字 / 图表 / 排名 / 步骤 / 概念 / 流程 / 时间线 / 结论 / 章节 / 产品界面 / 证据），每句从镜头库里配一个镜头，内容用 JSON 填，时长跟台词走（最多 1.6× 加速或停在结束帧），16 套视觉风格一条视频只用一套，4 种画幅底部字幕带永远留空。507 个参数化模板开箱即用——20 个 archetype（大数字、条形、折线、环图、表格、清单、卡片网格、对比、步骤、时间线、节点流、动态文字、章节卡、转场卡、引语、应用窗、手机、文档证据、发布片场景、照片拼贴）× 选项 × 中文示例数据，覆盖 505 种镜头词典里的每一种句型；要新构图，给 archetype 加一份 preset 10 分钟。
 
 ```bash
 node <skill>/broll/scripts/create.mjs --plan script.srt --out plan.json      # 逐句配镜头 → plan.md
@@ -168,7 +168,7 @@ node <skill>/broll/scripts/create.mjs --shot kpi-quad-strip --out 01 --data 01.j
 ```
 
 <p><img src="docs/readme-assets/broll-1.jpg" width="100%" alt="b-roll shots"/></p>
-<p><sub>镜头库节选 · <a href="showcase/xiaoma-studio/docs/broll-reel.mp4">看 69 秒成片</a> · <a href="showcase/xiaoma-studio/broll/index.html">38 个镜头 × 16 套风格的全集页</a></sub></p>
+<p><sub>镜头库节选 · <a href="showcase/xiaoma-studio/docs/broll-reel.mp4">看 69 秒成片</a> · <a href="showcase/xiaoma-studio/broll/index.html">507 个镜头 × 16 套风格的全集页</a></sub></p>
 
 <p>
   <img src="docs/readme-assets/studio-1.jpg" width="49%" alt="swiss reel"/>

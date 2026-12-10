@@ -1,6 +1,6 @@
 ---
 name: xiaoma-studio
-description: 用代码做「Opus 5.5 爆款级」动效视频、HTML 幻灯片和有动效的官网 / 落地页 / 展厅大屏页，以及给真人口播逐句配 B-roll 动效镜头：知识科普、品牌/产品发布片、motion reel、歌词 MV、数据叙事、纪录片风短片、可演讲也可导出视频/PDF 的 HTML slides、带交互演示的产品官网。视频规则来自抖音/X/YouTube 30 条高赞 Opus 5.5 视频的逐帧拆解，网页规则来自一个真实上线官网的多轮走查反馈；附 17 张经典动效风格卡（等轴、扁平、像素、HUD、综艺花字、纸片剪贴、毛绒几何等）、独立评委评审、确定性渲染引擎（HTML→MP4）、代码合成配乐音效、网页骨架、多宽度截图体检、字体与 logo 工具，以及配图配视频的审美规则。B-roll 镜头库按句型组织（介绍人 / 列举 / 对比 / 数字 / 图表 / 排名 / 步骤 / 概念 / 流程 / 时间线 / 结论 / 章节 / 产品界面 / 证据），38 个参数化镜头模板 + 505 种镜头词典 + 16 套视觉风格 × 4 种画幅，内容用 JSON 填、时长跟台词走。当用户要做动画视频、动效、宣传片、MV、解说视频、片头、showreel、PPT/幻灯片/演示文稿、把文章或数据做成视频、做官网/落地页/产品展示页/展会大屏页、给页面或视频配图配视频、给口播视频配 B-roll / 字卡 / 信息图叠加层、逐句配镜头时使用。任何能写代码的模型或 agent 都能用。
+description: 用代码做「Opus 5.5 爆款级」动效视频、HTML 幻灯片和有动效的官网 / 落地页 / 展厅大屏页，以及给真人口播逐句配 B-roll 动效镜头：知识科普、品牌/产品发布片、motion reel、歌词 MV、数据叙事、纪录片风短片、可演讲也可导出视频/PDF 的 HTML slides、带交互演示的产品官网。视频规则来自抖音/X/YouTube 30 条高赞 Opus 5.5 视频的逐帧拆解，网页规则来自一个真实上线官网的多轮走查反馈；附 17 张经典动效风格卡（等轴、扁平、像素、HUD、综艺花字、纸片剪贴、毛绒几何等）、独立评委评审、确定性渲染引擎（HTML→MP4）、代码合成配乐音效、网页骨架、多宽度截图体检、字体与 logo 工具，以及配图配视频的审美规则。B-roll 镜头库按句型组织（介绍人 / 列举 / 对比 / 数字 / 图表 / 排名 / 步骤 / 概念 / 流程 / 时间线 / 结论 / 章节 / 产品界面 / 证据），507 个参数化镜头模板（20 个 archetype）+ 505 种镜头词典 + 16 套视觉风格 × 4 种画幅，内容用 JSON 填、时长跟台词走。当用户要做动画视频、动效、宣传片、MV、解说视频、片头、showreel、PPT/幻灯片/演示文稿、把文章或数据做成视频、做官网/落地页/产品展示页/展会大屏页、给页面或视频配图配视频、给口播视频配 B-roll / 字卡 / 信息图叠加层、逐句配镜头时使用。任何能写代码的模型或 agent 都能用。
 ---
 
 # xiaoma-studio
@@ -71,7 +71,7 @@ B-roll 镜头库（`<skill>/broll`）用的是同一个引擎，字体和 GSAP �
 
 ```bash
 node <skill>/broll/scripts/create.mjs --plan script.srt --out <项目>/plan.json          # 逐句配镜头 → plan.md / plan.json
-node <skill>/broll/scripts/create.mjs --list [--beat number]                              # 镜头库（38 个现成模板）
+node <skill>/broll/scripts/create.mjs --list [--beat number]                              # 镜头库（507 个现成模板，按句型筛）
 node <skill>/broll/scripts/create.mjs --schema <镜头id>                                   # 这个镜头要填哪些字段
 node <skill>/broll/scripts/create.mjs --shot <镜头id> --out <项目>/01 --data <项目>/01.json \
      --duration 6.3 --media presenter.mp4 --style cobalt-course --sheet <项目>/01/sheet.jpg   # 先看拼图
@@ -80,7 +80,7 @@ node <skill>/broll/scripts/create.mjs --shot <镜头id> --out <项目>/01 --data
 ```
 
 - 片段无声、30 fps、默认 1080p（`--resolution 4k`），16 套风格一条视频只用一套（`references/broll-styles.md`），底部字幕带永远留空
-- 没有现成镜头时到 505 种镜头词典里找方向（`references/broll-shots.md`），按 `broll-rules.md` 第 7 节 10 分钟写一个新模板
+- 每个镜头 = archetype（20 个构图）+ preset（选项 + 示例数据）；要新构图按 `broll-rules.md` 第 7 节给 archetype 加一份 preset，10 分钟
 - 口播是主体：有口播素材优先带口播窗的叠加镜头，全屏卡片一期不超过三分之一，相邻两句不重复镜头
 
 ## 七条硬规矩（来自 30 条样本的共性）

@@ -67,7 +67,19 @@
 
 ## 7. 写一个新镜头模板
 
-一个镜头 = `broll/shots/<id>.mjs` 一个文件，三段：
+镜头库分两层：`broll/shots/arch/*.mjs` 是 **archetype**（一类构图，20 个：大数字、条形、折线、环图、表格、清单、卡片网格、对比、步骤、时间线、节点流、动态文字、章节卡、转场卡、引语、应用窗、手机、文档证据、发布片场景、照片拼贴，数据约定见 `arch/PLAN.md`）；`broll/shots/<id>.mjs` 是 **preset**（选项 + 中文示例数据），507 个。要新镜头，先看能不能用现有 archetype 加一份 preset：
+
+```js
+import { build as arch } from './arch/bar-chart.mjs';
+export const meta = { zh: '榜单卡', category: '图表数据', beats: ['ranking'], description: '一句话画面与动法', id: 'my-shot', group: 'bar-chart', duration: 6.8, needsPresenter: true };
+export const defaults = { title: '营收前五', unit: '亿', items: [{ label: '甲', value: 120 }] };
+export const OPTIONS = { mode: 'ranked', orientation: 'h', presenter: 'rounded' };
+export default function build(ctx) { return arch(ctx, { ...OPTIONS, data: { ...defaults, ...(ctx.data || {}) }, P: ctx.portrait }); }
+```
+
+确实没有合适的 archetype 才从头写一个（按下面的合约），写完同时给它配一份 preset：
+
+一个从头写的镜头 = `broll/shots/<id>.mjs` 一个文件，三段：
 
 ```js
 import { lmCSS, lmIcon, lmWords, esc } from './_lm-kit.mjs';
