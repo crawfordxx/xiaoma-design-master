@@ -1,8 +1,8 @@
 {
  "id": "dotfield-website",
- "zh": "Skillry AI Agent",
+ "zh": "星图 AI Agent",
  "type": "landing",
- "en": "Skillry AI Agent Website Template",
+ "en": "星图 AI Agent Website Template",
  "note": "Build an AI Agent or AI product website with an interactive search bar, catalog cards, dark studio showcase, pricing, and detail pages. Adapt the brand and cont",
  "tokens": {
   "bg": "#0b0d12",
@@ -31,7 +31,7 @@
   {
    "type": "hero",
    "variant": "split",
-   "kicker": "Skillry",
+   "kicker": "星图",
    "title": "写完一篇，只要十分钟",
    "sub": "从提纲到成稿，一键完成，风格还是你的。",
    "cta": [

@@ -1,8 +1,8 @@
 {
- "id": "anthropic-report-style-hero",
- "zh": "Anthropic Report Style Hero",
+ "id": "frontier-report-style-hero",
+ "zh": "前研 Report Style Hero",
  "type": "landing",
- "en": "Anthropic Report Style Hero",
+ "en": "前研 Report Style Hero",
  "note": "A full-screen report hero that opens on a fast slideshow of captioned artwork, settles on one feature image, grows it into a dense mosaic, then scatters the mos",
  "tokens": {
   "bg": "#ffffff",
@@ -31,7 +31,7 @@
   {
    "type": "hero",
    "variant": "split",
-   "kicker": "Anthropic",
+   "kicker": "前研",
    "title": "让协作像拼图一样简单",
    "sub": "任务、文档、讨论，一块板上看全。",
    "cta": [
