@@ -5,14 +5,14 @@
  "en": "Coinhaven Crypto Landing",
  "note": "A light, precise marketing site for a digital-asset payments or treasury product, with an interactive treasury dashboard as the hero, ink and cool greys, one de",
  "tokens": {
-  "bg": "#e9e9e7",
+  "bg": "#ffffff",
   "surface": "#ffffff",
-  "ink": "#111111",
-  "muted": "#5b6b7a",
-  "accent": "#0a0a0a",
+  "ink": "#0d0d12",
+  "muted": "#666a75",
+  "accent": "#9a5b00",
   "accentInk": "#ffffff",
-  "accent2": "#2563eb",
-  "radius": "0px",
+  "accent2": "#cf8420",
+  "radius": "16px",
   "font": "sans",
   "fontDisplay": "sans",
   "dark": false
@@ -30,7 +30,7 @@
  "sections": [
   {
    "type": "hero",
-   "variant": "gallery",
+   "variant": "split",
    "kicker": "Coinhaven",
    "title": "看清每一笔现金",
    "sub": "现金流预测、对账与归集，一个面板搞定。",
@@ -48,6 +48,62 @@
     "客户 D",
     "客户 E",
     "客户 F"
+   ]
+  },
+  {
+   "type": "pricing",
+   "title": "定价",
+   "plans": [
+    {
+     "name": "免费版",
+     "price": "¥0",
+     "period": "/月",
+     "features": [
+      "基础功能",
+      "单人使用"
+     ],
+     "highlight": false
+    },
+    {
+     "name": "专业版",
+     "price": "¥49",
+     "period": "/月",
+     "features": [
+      "全部功能",
+      "5 人协作",
+      "优先支持"
+     ],
+     "highlight": true
+    },
+    {
+     "name": "团队版",
+     "price": "¥199",
+     "period": "/月",
+     "features": [
+      "不限人数",
+      "专属客户成功",
+      "私有部署"
+     ],
+     "highlight": false
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "常见问题",
+   "items": [
+    {
+     "q": "数据安全吗？",
+     "a": "传输与存储全程加密，支持随时导出与删除。"
+    },
+    {
+     "q": "可以私有部署吗？",
+     "a": "团队版支持私有化部署，两周内完成。"
+    },
+    {
+     "q": "不合适能退款吗？",
+     "a": "购买后 14 天内无理由退款。"
+    }
    ]
   },
   {
@@ -146,100 +202,6 @@
    ]
   },
   {
-   "type": "compare",
-   "title": "新旧对比",
-   "left": {
-    "title": "过去",
-    "items": [
-     "表格散落各处",
-     "手动汇总",
-     "月底才知道结果"
-    ]
-   },
-   "right": {
-    "title": "现在",
-    "items": [
-     "一处看全",
-     "自动更新",
-     "随时看趋势"
-    ]
-   }
-  },
-  {
-   "type": "testimonials",
-   "title": "用户怎么说",
-   "items": [
-    {
-     "quote": "用了两周，周会少开了一次。",
-     "by": "林某，某公司运营负责人"
-    },
-    {
-     "quote": "上手比想象中简单，数据一眼看懂。",
-     "by": "周某，某工作室主理人"
-    },
-    {
-     "quote": "客服回复很快，问题当天解决。",
-     "by": "吴某，某品牌市场经理"
-    }
-   ]
-  },
-  {
-   "type": "pricing",
-   "title": "定价",
-   "plans": [
-    {
-     "name": "免费版",
-     "price": "¥0",
-     "period": "/月",
-     "features": [
-      "基础功能",
-      "单人使用"
-     ],
-     "highlight": false
-    },
-    {
-     "name": "专业版",
-     "price": "¥49",
-     "period": "/月",
-     "features": [
-      "全部功能",
-      "5 人协作",
-      "优先支持"
-     ],
-     "highlight": true
-    },
-    {
-     "name": "团队版",
-     "price": "¥199",
-     "period": "/月",
-     "features": [
-      "不限人数",
-      "专属客户成功",
-      "私有部署"
-     ],
-     "highlight": false
-    }
-   ]
-  },
-  {
-   "type": "faq",
-   "title": "常见问题",
-   "items": [
-    {
-     "q": "数据安全吗？",
-     "a": "传输与存储全程加密，支持随时导出与删除。"
-    },
-    {
-     "q": "可以私有部署吗？",
-     "a": "团队版支持私有化部署，两周内完成。"
-    },
-    {
-     "q": "不合适能退款吗？",
-     "a": "购买后 14 天内无理由退款。"
-    }
-   ]
-  },
-  {
    "type": "cta",
    "title": "现在开始",
    "sub": "免费试用 14 天，不需要信用卡。",
@@ -254,5 +216,6 @@
     "想说的话"
    ]
   }
- ]
+ ],
+ "sectionsCount": 14
 }

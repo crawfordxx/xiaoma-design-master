@@ -5,16 +5,16 @@
  "en": "Doodle Developer Portfolio",
  "note": "A hand-drawn notebook portfolio for an independent developer or small studio. A giant cobalt serif headline sits on warm cream beside a portrait cut into a lila",
  "tokens": {
-  "bg": "#ffffff",
+  "bg": "#fffdf8",
   "surface": "#f6f6f7",
-  "ink": "#111111",
+  "ink": "#17171f",
   "muted": "#5b6b7a",
-  "accent": "#2563eb",
+  "accent": "#2443e0",
   "accentInk": "#ffffff",
-  "accent2": "#0f766e",
+  "accent2": "#a9c838",
   "radius": "16px",
-  "font": "mono",
-  "fontDisplay": "mono",
+  "font": "serif",
+  "fontDisplay": "serif",
   "dark": false
  },
  "brand": {
@@ -37,6 +37,17 @@
    "cta": [
     "免费试用",
     "看演示"
+   ]
+  },
+  {
+   "type": "logos",
+   "items": [
+    "客户 A",
+    "客户 B",
+    "客户 C",
+    "客户 D",
+    "客户 E",
+    "客户 F"
    ]
   },
   {
@@ -161,5 +172,6 @@
     "想说的话"
    ]
   }
- ]
+ ],
+ "sectionsCount": 14
 }

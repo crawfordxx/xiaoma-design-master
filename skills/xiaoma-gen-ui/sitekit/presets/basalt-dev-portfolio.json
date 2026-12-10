@@ -5,13 +5,13 @@
  "en": "Basalt Dev Portfolio",
  "note": "A complete personal developer site on a near-black ground with one cyan accent and clean Geist type. Beyond a home page with a small, self-aware headline, it in",
  "tokens": {
-  "bg": "#08090c",
-  "surface": "#12161c",
-  "ink": "#ffffff",
-  "muted": "#9aa3ad",
-  "accent": "#ffffff",
-  "accentInk": "#0a0a0a",
-  "accent2": "#38bdf8",
+  "bg": "#111114",
+  "surface": "#19191e",
+  "ink": "#fafafa",
+  "muted": "#8b8b95",
+  "accent": "#06b6d4",
+  "accentInk": "#ffffff",
+  "accent2": "#0e7490",
   "radius": "16px",
   "font": "sans",
   "fontDisplay": "sans",
@@ -40,30 +40,6 @@
    ]
   },
   {
-   "type": "gallery",
-   "title": "看看效果",
-   "items": [
-    {
-     "caption": "街角"
-    },
-    {
-     "caption": "咖啡馆"
-    },
-    {
-     "caption": "展览"
-    },
-    {
-     "caption": "夜色"
-    },
-    {
-     "caption": "书店"
-    },
-    {
-     "caption": "地铁"
-    }
-   ]
-  },
-  {
    "type": "features",
    "title": "它能替你做什么",
    "items": [
@@ -86,6 +62,30 @@
      "icon": "users",
      "title": "团队权限",
      "text": "按仓库与环境精细授权"
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "title": "看看效果",
+   "items": [
+    {
+     "caption": "街角"
+    },
+    {
+     "caption": "咖啡馆"
+    },
+    {
+     "caption": "展览"
+    },
+    {
+     "caption": "夜色"
+    },
+    {
+     "caption": "书店"
+    },
+    {
+     "caption": "地铁"
     }
    ]
   },
@@ -161,5 +161,6 @@
     "想说的话"
    ]
   }
- ]
+ ],
+ "sectionsCount": 14
 }

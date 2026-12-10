@@ -5,16 +5,16 @@
  "en": "Gradient Juice Brand Site",
  "note": "Build a joyful brand and shop website for a drinks or food brand: a full-bleed gradient campaign photo of someone drinking from your bottle, cream text ribbons ",
  "tokens": {
-  "bg": "#faf6ee",
-  "surface": "#ffffff",
-  "ink": "#1c1917",
+  "bg": "#FFFCF6",
+  "surface": "#f6f6f7",
+  "ink": "#2A1F33",
   "muted": "#5b6b7a",
-  "accent": "#b45309",
-  "accentInk": "#ffffff",
-  "accent2": "#0f766e",
-  "radius": "16px",
-  "font": "sans",
-  "fontDisplay": "sans",
+  "accent": "#ffc814",
+  "accentInk": "#0a0a0a",
+  "accent2": "#b42345",
+  "radius": "28px",
+  "font": "serif",
+  "fontDisplay": "serif",
   "dark": false
  },
  "brand": {
@@ -30,37 +30,13 @@
  "sections": [
   {
    "type": "hero",
-   "variant": "gallery",
+   "variant": "split",
    "kicker": "Gradient",
    "title": "一条内容，多平台分发",
    "sub": "脚本、字幕、封面、发布计划都在一处。",
    "cta": [
     "免费试用",
     "看演示"
-   ]
-  },
-  {
-   "type": "gallery",
-   "title": "看看效果",
-   "items": [
-    {
-     "caption": "街角"
-    },
-    {
-     "caption": "咖啡馆"
-    },
-    {
-     "caption": "展览"
-    },
-    {
-     "caption": "夜色"
-    },
-    {
-     "caption": "书店"
-    },
-    {
-     "caption": "地铁"
-    }
    ]
   },
   {
@@ -126,6 +102,30 @@
    ]
   },
   {
+   "type": "gallery",
+   "title": "看看效果",
+   "items": [
+    {
+     "caption": "街角"
+    },
+    {
+     "caption": "咖啡馆"
+    },
+    {
+     "caption": "展览"
+    },
+    {
+     "caption": "夜色"
+    },
+    {
+     "caption": "书店"
+    },
+    {
+     "caption": "地铁"
+    }
+   ]
+  },
+  {
    "type": "blog",
    "title": "最新文章",
    "items": [
@@ -161,5 +161,6 @@
     "想说的话"
    ]
   }
- ]
+ ],
+ "sectionsCount": 14
 }

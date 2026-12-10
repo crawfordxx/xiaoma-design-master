@@ -12,14 +12,14 @@
  "theme": {
   "bg": "#ffffff",
   "surface": "#f6f6f7",
-  "ink": "#0a0a0a",
-  "muted": "#5b6b7a",
-  "accent": "#0a0a0a",
+  "ink": "#262626",
+  "muted": "#737373",
+  "accent": "#171717",
   "accentInk": "#ffffff",
-  "accent2": "#2563eb",
+  "accent2": "#0f766e",
   "radius": "16px",
   "font": "sans",
-  "fontDisplay": "sans",
+  "fontDisplay": "serif",
   "dark": false,
   "band": true
  },
@@ -153,5 +153,6 @@
     "小马 · 市场"
    ]
   }
- ]
+ ],
+ "referenceSlides": 3
 }

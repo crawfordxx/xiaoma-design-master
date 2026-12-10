@@ -5,11 +5,11 @@
  "en": "Image Tiles Hero",
  "note": "Image Tiles Hero is a ready-to-paste hero section, delivered as editable source with its usage example. It ships with a responsive grid that reflows down to a p",
  "tokens": {
-  "bg": "#fff3f0",
-  "surface": "#ffffff",
-  "ink": "#1c1414",
+  "bg": "#ffffff",
+  "surface": "#f6f6f7",
+  "ink": "#111111",
   "muted": "#5b6b7a",
-  "accent": "#dc2626",
+  "accent": "#2563eb",
   "accentInk": "#ffffff",
   "accent2": "#0f766e",
   "radius": "16px",
@@ -184,62 +184,6 @@
    ]
   },
   {
-   "type": "pricing",
-   "title": "定价",
-   "plans": [
-    {
-     "name": "免费版",
-     "price": "¥0",
-     "period": "/月",
-     "features": [
-      "基础功能",
-      "单人使用"
-     ],
-     "highlight": false
-    },
-    {
-     "name": "专业版",
-     "price": "¥49",
-     "period": "/月",
-     "features": [
-      "全部功能",
-      "5 人协作",
-      "优先支持"
-     ],
-     "highlight": true
-    },
-    {
-     "name": "团队版",
-     "price": "¥199",
-     "period": "/月",
-     "features": [
-      "不限人数",
-      "专属客户成功",
-      "私有部署"
-     ],
-     "highlight": false
-    }
-   ]
-  },
-  {
-   "type": "faq",
-   "title": "常见问题",
-   "items": [
-    {
-     "q": "数据安全吗？",
-     "a": "传输与存储全程加密，支持随时导出与删除。"
-    },
-    {
-     "q": "可以私有部署吗？",
-     "a": "团队版支持私有化部署，两周内完成。"
-    },
-    {
-     "q": "不合适能退款吗？",
-     "a": "购买后 14 天内无理由退款。"
-    }
-   ]
-  },
-  {
    "type": "cta",
    "title": "现在开始",
    "sub": "免费试用 14 天，不需要信用卡。",
@@ -254,5 +198,6 @@
     "想说的话"
    ]
   }
- ]
+ ],
+ "sectionsCount": 0
 }

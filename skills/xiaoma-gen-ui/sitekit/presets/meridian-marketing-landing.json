@@ -7,12 +7,12 @@
  "tokens": {
   "bg": "#ffffff",
   "surface": "#f6f6f7",
-  "ink": "#0a0a0a",
-  "muted": "#5b6b7a",
-  "accent": "#6ee7c8",
-  "accentInk": "#0a0a0a",
-  "accent2": "#38bdf8",
-  "radius": "28px",
+  "ink": "#00747a",
+  "muted": "#f0f0f2",
+  "accent": "#00abb3",
+  "accentInk": "#ffffff",
+  "accent2": "#e0a43a",
+  "radius": "16px",
   "font": "sans",
   "fontDisplay": "sans",
   "dark": false
@@ -40,17 +40,6 @@
    ]
   },
   {
-   "type": "logos",
-   "items": [
-    "客户 A",
-    "客户 B",
-    "客户 C",
-    "客户 D",
-    "客户 E",
-    "客户 F"
-   ]
-  },
-  {
    "type": "features",
    "title": "它能替你做什么",
    "items": [
@@ -75,95 +64,6 @@
      "text": "出发前 7 天免费改期"
     }
    ]
-  },
-  {
-   "type": "bento",
-   "title": "一屏看懂",
-   "cells": [
-    {
-     "title": "精选路线",
-     "text": "30 条经过实地踩线的路线",
-     "size": "big",
-     "icon": "sparkle"
-    },
-    {
-     "title": "本地向导",
-     "text": "每一位向导都在当地生活十年以上",
-     "icon": "layers",
-     "size": "small"
-    },
-    {
-     "title": "小团出行",
-     "text": "每团不超过 12 人",
-     "icon": "search",
-     "size": "small"
-    },
-    {
-     "title": "灵活改期",
-     "text": "出发前 7 天免费改期",
-     "icon": "clock",
-     "size": "small"
-    }
-   ]
-  },
-  {
-   "type": "steps",
-   "title": "三步开始",
-   "items": [
-    {
-     "title": "注册账号",
-     "text": "邮箱或手机号，一分钟"
-    },
-    {
-     "title": "接入数据",
-     "text": "支持 CSV 与常见工具导入"
-    },
-    {
-     "title": "开始使用",
-     "text": "第一天就能看到结果"
-    }
-   ]
-  },
-  {
-   "type": "stats",
-   "title": "数字说话",
-   "items": [
-    {
-     "value": "12000",
-     "unit": "+",
-     "label": "团队在用"
-    },
-    {
-     "value": "98",
-     "unit": "%",
-     "label": "续费率"
-    },
-    {
-     "value": "3",
-     "unit": "分钟",
-     "label": "平均上手"
-    }
-   ]
-  },
-  {
-   "type": "compare",
-   "title": "新旧对比",
-   "left": {
-    "title": "过去",
-    "items": [
-     "表格散落各处",
-     "手动汇总",
-     "月底才知道结果"
-    ]
-   },
-   "right": {
-    "title": "现在",
-    "items": [
-     "一处看全",
-     "自动更新",
-     "随时看趋势"
-    ]
-   }
   },
   {
    "type": "testimonials",
@@ -240,12 +140,6 @@
    ]
   },
   {
-   "type": "cta",
-   "title": "现在开始",
-   "sub": "免费试用 14 天，不需要信用卡。",
-   "button": "免费试用"
-  },
-  {
    "type": "contact",
    "title": "联系我们",
    "fields": [
@@ -253,6 +147,13 @@
     "邮箱",
     "想说的话"
    ]
+  },
+  {
+   "type": "cta",
+   "title": "现在开始",
+   "sub": "免费试用 14 天，不需要信用卡。",
+   "button": "免费试用"
   }
- ]
+ ],
+ "sectionsCount": 14
 }

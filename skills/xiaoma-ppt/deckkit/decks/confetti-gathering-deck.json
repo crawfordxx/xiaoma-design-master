@@ -10,13 +10,13 @@
   "date": "2026-10"
  },
  "theme": {
-  "bg": "#fff1f5",
-  "surface": "#ffffff",
-  "ink": "#1f1a1a",
-  "muted": "#5b6b7a",
-  "accent": "#ffe600",
-  "accentInk": "#0a0a0a",
-  "accent2": "#1f8a4c",
+  "bg": "#ffffff",
+  "surface": "#f6f6f7",
+  "ink": "#262626",
+  "muted": "#737373",
+  "accent": "#171717",
+  "accentInk": "#ffffff",
+  "accent2": "#0f766e",
   "radius": "16px",
   "font": "sans",
   "fontDisplay": "sans",
@@ -153,5 +153,6 @@
     "小马 · 市场"
    ]
   }
- ]
+ ],
+ "referenceSlides": 3
 }

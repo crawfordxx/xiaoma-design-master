@@ -5,13 +5,13 @@
  "en": "Hairline Grid Portfolio",
  "note": "Build a personal site drawn like an engineering sheet: a centred content rail on full-width hairlines, monochrome zinc tones with complete light and dark themes",
  "tokens": {
-  "bg": "#fff3f0",
-  "surface": "#ffffff",
-  "ink": "#1c1414",
+  "bg": "#ffffff",
+  "surface": "#f6f6f7",
+  "ink": "#111111",
   "muted": "#5b6b7a",
-  "accent": "#6ee7c8",
-  "accentInk": "#0a0a0a",
-  "accent2": "#38bdf8",
+  "accent": "#2563eb",
+  "accentInk": "#ffffff",
+  "accent2": "#0f766e",
   "radius": "16px",
   "font": "sans",
   "fontDisplay": "sans",
@@ -37,30 +37,6 @@
    "cta": [
     "免费试用",
     "看演示"
-   ]
-  },
-  {
-   "type": "gallery",
-   "title": "看看效果",
-   "items": [
-    {
-     "caption": "街角"
-    },
-    {
-     "caption": "咖啡馆"
-    },
-    {
-     "caption": "展览"
-    },
-    {
-     "caption": "夜色"
-    },
-    {
-     "caption": "书店"
-    },
-    {
-     "caption": "地铁"
-    }
    ]
   },
   {
@@ -126,6 +102,30 @@
    ]
   },
   {
+   "type": "gallery",
+   "title": "看看效果",
+   "items": [
+    {
+     "caption": "街角"
+    },
+    {
+     "caption": "咖啡馆"
+    },
+    {
+     "caption": "展览"
+    },
+    {
+     "caption": "夜色"
+    },
+    {
+     "caption": "书店"
+    },
+    {
+     "caption": "地铁"
+    }
+   ]
+  },
+  {
    "type": "blog",
    "title": "最新文章",
    "items": [
@@ -161,5 +161,6 @@
     "想说的话"
    ]
   }
- ]
+ ],
+ "sectionsCount": 14
 }

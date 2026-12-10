@@ -5,14 +5,14 @@
  "en": "Dusk Horizon SaaS Landing Page",
  "note": "Create an atmospheric dark-slate product landing page featuring dusk landscape framing, crisp monochrome typography, interactive workspace tabs, a comparison ma",
  "tokens": {
-  "bg": "#0b0d12",
-  "surface": "#131820",
-  "ink": "#f4f6f8",
-  "muted": "#9aa3ad",
-  "accent": "#6ee7c8",
+  "bg": "#080c12",
+  "surface": "#0e131d",
+  "ink": "#ffffff",
+  "muted": "#798296",
+  "accent": "#ffffff",
   "accentInk": "#0a0a0a",
-  "accent2": "#38bdf8",
-  "radius": "16px",
+  "accent2": "#0f766e",
+  "radius": "28px",
   "font": "sans",
   "fontDisplay": "sans",
   "dark": true
@@ -40,17 +40,6 @@
    ]
   },
   {
-   "type": "logos",
-   "items": [
-    "客户 A",
-    "客户 B",
-    "客户 C",
-    "客户 D",
-    "客户 E",
-    "客户 F"
-   ]
-  },
-  {
    "type": "features",
    "title": "它能替你做什么",
    "items": [
@@ -73,54 +62,6 @@
      "icon": "users",
      "title": "发布日历",
      "text": "按平台排期并提醒"
-    }
-   ]
-  },
-  {
-   "type": "bento",
-   "title": "一屏看懂",
-   "cells": [
-    {
-     "title": "脚本工作台",
-     "text": "钩子、逐字稿、分镜同屏",
-     "size": "big",
-     "icon": "sparkle"
-    },
-    {
-     "title": "自动字幕",
-     "text": "逐字时间戳，可导出 SRT",
-     "icon": "layers",
-     "size": "small"
-    },
-    {
-     "title": "封面生成",
-     "text": "按平台规格一键出图",
-     "icon": "search",
-     "size": "small"
-    },
-    {
-     "title": "发布日历",
-     "text": "按平台排期并提醒",
-     "icon": "clock",
-     "size": "small"
-    }
-   ]
-  },
-  {
-   "type": "steps",
-   "title": "三步开始",
-   "items": [
-    {
-     "title": "注册账号",
-     "text": "邮箱或手机号，一分钟"
-    },
-    {
-     "title": "接入数据",
-     "text": "支持 CSV 与常见工具导入"
-    },
-    {
-     "title": "开始使用",
-     "text": "第一天就能看到结果"
     }
    ]
   },
@@ -240,12 +181,6 @@
    ]
   },
   {
-   "type": "cta",
-   "title": "现在开始",
-   "sub": "免费试用 14 天，不需要信用卡。",
-   "button": "免费试用"
-  },
-  {
    "type": "contact",
    "title": "联系我们",
    "fields": [
@@ -253,6 +188,13 @@
     "邮箱",
     "想说的话"
    ]
+  },
+  {
+   "type": "cta",
+   "title": "现在开始",
+   "sub": "免费试用 14 天，不需要信用卡。",
+   "button": "免费试用"
   }
- ]
+ ],
+ "sectionsCount": 14
 }

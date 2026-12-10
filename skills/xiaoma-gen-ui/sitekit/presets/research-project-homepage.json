@@ -5,16 +5,16 @@
  "en": "Research Project Homepage",
  "note": "Turn a finished paper and its approved figures into a publishable project site: a quiet editorial masthead, an interactive Figure 1 above the fold, abstract and",
  "tokens": {
-  "bg": "#f5ede0",
-  "surface": "#fffdf8",
-  "ink": "#1c1917",
-  "muted": "#5b6b7a",
-  "accent": "#ea580c",
+  "bg": "#93A2A4",
+  "surface": "#FBFBF8",
+  "ink": "#0F2629",
+  "muted": "#53676A",
+  "accent": "#0b6b66",
   "accentInk": "#ffffff",
-  "accent2": "#0f766e",
+  "accent2": "#d2553a",
   "radius": "16px",
-  "font": "sans",
-  "fontDisplay": "sans",
+  "font": "serif",
+  "fontDisplay": "serif",
   "dark": false
  },
  "brand": {
@@ -37,6 +37,27 @@
    "cta": [
     "免费试用",
     "看演示"
+   ]
+  },
+  {
+   "type": "stats",
+   "title": "数字说话",
+   "items": [
+    {
+     "value": "12000",
+     "unit": "+",
+     "label": "团队在用"
+    },
+    {
+     "value": "98",
+     "unit": "%",
+     "label": "续费率"
+    },
+    {
+     "value": "3",
+     "unit": "分钟",
+     "label": "平均上手"
+    }
    ]
   },
   {
@@ -125,27 +146,6 @@
    ]
   },
   {
-   "type": "stats",
-   "title": "数字说话",
-   "items": [
-    {
-     "value": "12000",
-     "unit": "+",
-     "label": "团队在用"
-    },
-    {
-     "value": "98",
-     "unit": "%",
-     "label": "续费率"
-    },
-    {
-     "value": "3",
-     "unit": "分钟",
-     "label": "平均上手"
-    }
-   ]
-  },
-  {
    "type": "compare",
    "title": "新旧对比",
    "left": {
@@ -184,62 +184,6 @@
    ]
   },
   {
-   "type": "pricing",
-   "title": "定价",
-   "plans": [
-    {
-     "name": "免费版",
-     "price": "¥0",
-     "period": "/月",
-     "features": [
-      "基础功能",
-      "单人使用"
-     ],
-     "highlight": false
-    },
-    {
-     "name": "专业版",
-     "price": "¥49",
-     "period": "/月",
-     "features": [
-      "全部功能",
-      "5 人协作",
-      "优先支持"
-     ],
-     "highlight": true
-    },
-    {
-     "name": "团队版",
-     "price": "¥199",
-     "period": "/月",
-     "features": [
-      "不限人数",
-      "专属客户成功",
-      "私有部署"
-     ],
-     "highlight": false
-    }
-   ]
-  },
-  {
-   "type": "faq",
-   "title": "常见问题",
-   "items": [
-    {
-     "q": "数据安全吗？",
-     "a": "传输与存储全程加密，支持随时导出与删除。"
-    },
-    {
-     "q": "可以私有部署吗？",
-     "a": "团队版支持私有化部署，两周内完成。"
-    },
-    {
-     "q": "不合适能退款吗？",
-     "a": "购买后 14 天内无理由退款。"
-    }
-   ]
-  },
-  {
    "type": "cta",
    "title": "现在开始",
    "sub": "免费试用 14 天，不需要信用卡。",
@@ -254,5 +198,6 @@
     "想说的话"
    ]
   }
- ]
+ ],
+ "sectionsCount": 14
 }

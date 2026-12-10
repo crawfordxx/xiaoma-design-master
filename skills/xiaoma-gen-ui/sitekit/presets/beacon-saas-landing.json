@@ -5,14 +5,14 @@
  "en": "Beacon SaaS Landing",
  "note": "A calm SaaS marketing site on warm neutrals, lit by a single soft blue light beam, with gradient headlines, a quiet centered hero and your product shown as a li",
  "tokens": {
-  "bg": "#fff3f0",
-  "surface": "#ffffff",
-  "ink": "#1c1414",
-  "muted": "#5b6b7a",
-  "accent": "#dc2626",
+  "bg": "#F3F2EE",
+  "surface": "#FAF9F7",
+  "ink": "#141416",
+  "muted": "#625F59",
+  "accent": "#c4860f",
   "accentInk": "#ffffff",
-  "accent2": "#0f766e",
-  "radius": "28px",
+  "accent2": "#1a5fd0",
+  "radius": "16px",
   "font": "sans",
   "fontDisplay": "sans",
   "dark": false
@@ -30,7 +30,7 @@
  "sections": [
   {
    "type": "hero",
-   "variant": "split",
+   "variant": "product",
    "kicker": "Beacon",
    "title": "好东西，不用挑",
    "sub": "每周上新，只选我们自己在用的。",
@@ -73,6 +73,44 @@
      "icon": "users",
      "title": "会员价",
      "text": "会员每月多省 15%"
+    }
+   ]
+  },
+  {
+   "type": "pricing",
+   "title": "定价",
+   "plans": [
+    {
+     "name": "免费版",
+     "price": "¥0",
+     "period": "/月",
+     "features": [
+      "基础功能",
+      "单人使用"
+     ],
+     "highlight": false
+    },
+    {
+     "name": "专业版",
+     "price": "¥49",
+     "period": "/月",
+     "features": [
+      "全部功能",
+      "5 人协作",
+      "优先支持"
+     ],
+     "highlight": true
+    },
+    {
+     "name": "团队版",
+     "price": "¥199",
+     "period": "/月",
+     "features": [
+      "不限人数",
+      "专属客户成功",
+      "私有部署"
+     ],
+     "highlight": false
     }
    ]
   },
@@ -166,80 +204,6 @@
    }
   },
   {
-   "type": "testimonials",
-   "title": "用户怎么说",
-   "items": [
-    {
-     "quote": "用了两周，周会少开了一次。",
-     "by": "林某，某公司运营负责人"
-    },
-    {
-     "quote": "上手比想象中简单，数据一眼看懂。",
-     "by": "周某，某工作室主理人"
-    },
-    {
-     "quote": "客服回复很快，问题当天解决。",
-     "by": "吴某，某品牌市场经理"
-    }
-   ]
-  },
-  {
-   "type": "pricing",
-   "title": "定价",
-   "plans": [
-    {
-     "name": "免费版",
-     "price": "¥0",
-     "period": "/月",
-     "features": [
-      "基础功能",
-      "单人使用"
-     ],
-     "highlight": false
-    },
-    {
-     "name": "专业版",
-     "price": "¥49",
-     "period": "/月",
-     "features": [
-      "全部功能",
-      "5 人协作",
-      "优先支持"
-     ],
-     "highlight": true
-    },
-    {
-     "name": "团队版",
-     "price": "¥199",
-     "period": "/月",
-     "features": [
-      "不限人数",
-      "专属客户成功",
-      "私有部署"
-     ],
-     "highlight": false
-    }
-   ]
-  },
-  {
-   "type": "faq",
-   "title": "常见问题",
-   "items": [
-    {
-     "q": "数据安全吗？",
-     "a": "传输与存储全程加密，支持随时导出与删除。"
-    },
-    {
-     "q": "可以私有部署吗？",
-     "a": "团队版支持私有化部署，两周内完成。"
-    },
-    {
-     "q": "不合适能退款吗？",
-     "a": "购买后 14 天内无理由退款。"
-    }
-   ]
-  },
-  {
    "type": "cta",
    "title": "现在开始",
    "sub": "免费试用 14 天，不需要信用卡。",
@@ -254,5 +218,6 @@
     "想说的话"
    ]
   }
- ]
+ ],
+ "sectionsCount": 14
 }

@@ -10,16 +10,16 @@
   "date": "2026-10"
  },
  "theme": {
-  "bg": "#0e1015",
-  "surface": "#161a21",
-  "ink": "#f8fafc",
-  "muted": "#9aa3ad",
-  "accent": "#ffe600",
-  "accentInk": "#0a0a0a",
-  "accent2": "#38bdf8",
+  "bg": "#ffffff",
+  "surface": "#f6f6f7",
+  "ink": "#262626",
+  "muted": "#737373",
+  "accent": "#171717",
+  "accentInk": "#ffffff",
+  "accent2": "#0f766e",
   "radius": "16px",
-  "font": "mono",
-  "fontDisplay": "mono",
+  "font": "sans",
+  "fontDisplay": "sans",
   "dark": true,
   "band": false
  },
@@ -126,5 +126,6 @@
     "小马 · 创意总监"
    ]
   }
- ]
+ ],
+ "referenceSlides": 3
 }

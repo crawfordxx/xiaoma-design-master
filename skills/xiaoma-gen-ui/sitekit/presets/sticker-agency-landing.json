@@ -5,16 +5,16 @@
  "en": "Sticker Agency Landing",
  "note": "Build a complete studio website on a warm cream ground: bold centred capitals, a pile of die-cut stickers (pink and green pills, an orange circle and a yellow s",
  "tokens": {
-  "bg": "#faf6ee",
-  "surface": "#ffffff",
-  "ink": "#1c1917",
-  "muted": "#5b6b7a",
-  "accent": "#dc2626",
-  "accentInk": "#ffffff",
-  "accent2": "#e11d48",
-  "radius": "0px",
-  "font": "sans",
-  "fontDisplay": "sans",
+  "bg": "#FAF6EC",
+  "surface": "#f6f6f7",
+  "ink": "#1C1D18",
+  "muted": "#66645A",
+  "accent": "#f47b3b",
+  "accentInk": "#0a0a0a",
+  "accent2": "#2a52d1",
+  "radius": "16px",
+  "font": "serif",
+  "fontDisplay": "serif",
   "dark": false
  },
  "brand": {
@@ -30,13 +30,42 @@
  "sections": [
   {
    "type": "hero",
-   "variant": "gallery",
+   "variant": "split",
    "kicker": "Sticker",
    "title": "走进山野，不走马观花",
    "sub": "12 人小团，本地向导，一路有故事。",
    "cta": [
     "免费试用",
     "看演示"
+   ]
+  },
+  {
+   "type": "logos",
+   "items": [
+    "客户 A",
+    "客户 B",
+    "客户 C",
+    "客户 D",
+    "客户 E",
+    "客户 F"
+   ]
+  },
+  {
+   "type": "steps",
+   "title": "三步开始",
+   "items": [
+    {
+     "title": "注册账号",
+     "text": "邮箱或手机号，一分钟"
+    },
+    {
+     "title": "接入数据",
+     "text": "支持 CSV 与常见工具导入"
+    },
+    {
+     "title": "开始使用",
+     "text": "第一天就能看到结果"
+    }
    ]
   },
   {
@@ -86,24 +115,6 @@
      "icon": "users",
      "title": "灵活改期",
      "text": "出发前 7 天免费改期"
-    }
-   ]
-  },
-  {
-   "type": "steps",
-   "title": "三步开始",
-   "items": [
-    {
-     "title": "注册账号",
-     "text": "邮箱或手机号，一分钟"
-    },
-    {
-     "title": "接入数据",
-     "text": "支持 CSV 与常见工具导入"
-    },
-    {
-     "title": "开始使用",
-     "text": "第一天就能看到结果"
     }
    ]
   },
@@ -161,5 +172,6 @@
     "想说的话"
    ]
   }
- ]
+ ],
+ "sectionsCount": 14
 }

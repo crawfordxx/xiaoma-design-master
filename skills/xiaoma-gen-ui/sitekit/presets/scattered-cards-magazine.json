@@ -5,14 +5,14 @@
  "en": "Scattered-Cards Magazine",
  "note": "Build an independent magazine website on a white editorial ground: a hero fan of five rotated paper story cards, a heavy serif headline, a ruled and numbered to",
  "tokens": {
-  "bg": "#fff3f0",
-  "surface": "#ffffff",
-  "ink": "#1c1414",
-  "muted": "#5b6b7a",
-  "accent": "#0a0a0a",
+  "bg": "#f3f4f0",
+  "surface": "#f6f6f7",
+  "ink": "#161816",
+  "muted": "#5f645d",
+  "accent": "#a33a22",
   "accentInk": "#ffffff",
-  "accent2": "#ea580c",
-  "radius": "16px",
+  "accent2": "#b48f62",
+  "radius": "0px",
   "font": "serif",
   "fontDisplay": "serif",
   "dark": false
@@ -30,13 +30,57 @@
  "sections": [
   {
    "type": "hero",
-   "variant": "gallery",
+   "variant": "split",
    "kicker": "Scattered-Cards",
    "title": "一条内容，多平台分发",
    "sub": "脚本、字幕、封面、发布计划都在一处。",
    "cta": [
     "免费试用",
     "看演示"
+   ]
+  },
+  {
+   "type": "features",
+   "title": "它能替你做什么",
+   "items": [
+    {
+     "icon": "zap",
+     "title": "脚本工作台",
+     "text": "钩子、逐字稿、分镜同屏"
+    },
+    {
+     "icon": "shield",
+     "title": "自动字幕",
+     "text": "逐字时间戳，可导出 SRT"
+    },
+    {
+     "icon": "chart",
+     "title": "封面生成",
+     "text": "按平台规格一键出图"
+    },
+    {
+     "icon": "users",
+     "title": "发布日历",
+     "text": "按平台排期并提醒"
+    }
+   ]
+  },
+  {
+   "type": "testimonials",
+   "title": "用户怎么说",
+   "items": [
+    {
+     "quote": "用了两周，周会少开了一次。",
+     "by": "林某，某公司运营负责人"
+    },
+    {
+     "quote": "上手比想象中简单，数据一眼看懂。",
+     "by": "周某，某工作室主理人"
+    },
+    {
+     "quote": "客服回复很快，问题当天解决。",
+     "by": "吴某，某品牌市场经理"
+    }
    ]
   },
   {
@@ -85,50 +129,6 @@
    ]
   },
   {
-   "type": "features",
-   "title": "它能替你做什么",
-   "items": [
-    {
-     "icon": "zap",
-     "title": "脚本工作台",
-     "text": "钩子、逐字稿、分镜同屏"
-    },
-    {
-     "icon": "shield",
-     "title": "自动字幕",
-     "text": "逐字时间戳，可导出 SRT"
-    },
-    {
-     "icon": "chart",
-     "title": "封面生成",
-     "text": "按平台规格一键出图"
-    },
-    {
-     "icon": "users",
-     "title": "发布日历",
-     "text": "按平台排期并提醒"
-    }
-   ]
-  },
-  {
-   "type": "testimonials",
-   "title": "用户怎么说",
-   "items": [
-    {
-     "quote": "用了两周，周会少开了一次。",
-     "by": "林某，某公司运营负责人"
-    },
-    {
-     "quote": "上手比想象中简单，数据一眼看懂。",
-     "by": "周某，某工作室主理人"
-    },
-    {
-     "quote": "客服回复很快，问题当天解决。",
-     "by": "吴某，某品牌市场经理"
-    }
-   ]
-  },
-  {
    "type": "cta",
    "title": "现在开始",
    "sub": "免费试用 14 天，不需要信用卡。",
@@ -143,5 +143,6 @@
     "想说的话"
    ]
   }
- ]
+ ],
+ "sectionsCount": 14
 }

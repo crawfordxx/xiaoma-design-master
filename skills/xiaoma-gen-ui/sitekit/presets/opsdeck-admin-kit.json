@@ -5,13 +5,13 @@
  "en": "Opsdeck Admin Kit",
  "note": "A calm, slate-toned back-office console your team could adopt as-is: a collapsible sidebar with workspace switcher, command palette and notifications, and Overv",
  "tokens": {
-  "bg": "#ffffff",
-  "surface": "#f6f6f7",
-  "ink": "#111111",
-  "muted": "#5b6b7a",
-  "accent": "#2563eb",
+  "bg": "#F3F5F8",
+  "surface": "#FFFFFF",
+  "ink": "#0E1726",
+  "muted": "#586579",
+  "accent": "#a35a07",
   "accentInk": "#ffffff",
-  "accent2": "#0f766e",
+  "accent2": "#c99a3b",
   "radius": "16px",
   "font": "sans",
   "fontDisplay": "sans",
@@ -30,37 +30,13 @@
  "sections": [
   {
    "type": "hero",
-   "variant": "product",
+   "variant": "split",
    "kicker": "Opsdeck",
    "title": "把重复的工程活交给智能体",
    "sub": "从代码审查到发布，一条流水线跑完。",
    "cta": [
     "免费试用",
     "看演示"
-   ]
-  },
-  {
-   "type": "bento",
-   "title": "产品一览",
-   "cells": [
-    {
-     "title": "工作台",
-     "text": "所有任务一处看全",
-     "size": "big",
-     "icon": "layers"
-    },
-    {
-     "title": "自动化",
-     "text": "状态变化自动派发",
-     "icon": "zap",
-     "size": "small"
-    },
-    {
-     "title": "报表",
-     "text": "进度与工时一目了然",
-     "icon": "chart",
-     "size": "small"
-    }
    ]
   },
   {
@@ -197,6 +173,24 @@
    ]
   },
   {
+   "type": "faq",
+   "title": "常见问题",
+   "items": [
+    {
+     "q": "数据安全吗？",
+     "a": "传输与存储全程加密，支持随时导出与删除。"
+    },
+    {
+     "q": "可以私有部署吗？",
+     "a": "团队版支持私有化部署，两周内完成。"
+    },
+    {
+     "q": "不合适能退款吗？",
+     "a": "购买后 14 天内无理由退款。"
+    }
+   ]
+  },
+  {
    "type": "changelog",
    "title": "更新日志",
    "items": [
@@ -218,24 +212,6 @@
    ]
   },
   {
-   "type": "faq",
-   "title": "常见问题",
-   "items": [
-    {
-     "q": "数据安全吗？",
-     "a": "传输与存储全程加密，支持随时导出与删除。"
-    },
-    {
-     "q": "可以私有部署吗？",
-     "a": "团队版支持私有化部署，两周内完成。"
-    },
-    {
-     "q": "不合适能退款吗？",
-     "a": "购买后 14 天内无理由退款。"
-    }
-   ]
-  },
-  {
    "type": "cta",
    "title": "现在开始",
    "sub": "免费试用 14 天，不需要信用卡。",
@@ -250,5 +226,6 @@
     "想说的话"
    ]
   }
- ]
+ ],
+ "sectionsCount": 14
 }

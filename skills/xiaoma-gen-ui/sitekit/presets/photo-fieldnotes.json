@@ -7,14 +7,14 @@
  "tokens": {
   "bg": "#ffffff",
   "surface": "#f6f6f7",
-  "ink": "#111111",
-  "muted": "#5b6b7a",
-  "accent": "#2563eb",
+  "ink": "#171717",
+  "muted": "#505050",
+  "accent": "#181818",
   "accentInk": "#ffffff",
   "accent2": "#0f766e",
   "radius": "16px",
-  "font": "sans",
-  "fontDisplay": "sans",
+  "font": "mono",
+  "fontDisplay": "serif",
   "dark": false
  },
  "brand": {
@@ -60,6 +60,27 @@
     },
     {
      "caption": "地铁"
+    }
+   ]
+  },
+  {
+   "type": "blog",
+   "title": "最新文章",
+   "items": [
+    {
+     "title": "我们如何把上手时间压到三分钟",
+     "date": "05-12",
+     "tag": "方法"
+    },
+    {
+     "title": "客户案例：一家工作室的协作改造",
+     "date": "04-28",
+     "tag": "案例"
+    },
+    {
+     "title": "下个版本会做什么",
+     "date": "04-10",
+     "tag": "产品"
     }
    ]
   },
@@ -126,27 +147,6 @@
    ]
   },
   {
-   "type": "blog",
-   "title": "最新文章",
-   "items": [
-    {
-     "title": "我们如何把上手时间压到三分钟",
-     "date": "05-12",
-     "tag": "方法"
-    },
-    {
-     "title": "客户案例：一家工作室的协作改造",
-     "date": "04-28",
-     "tag": "案例"
-    },
-    {
-     "title": "下个版本会做什么",
-     "date": "04-10",
-     "tag": "产品"
-    }
-   ]
-  },
-  {
    "type": "cta",
    "title": "现在开始",
    "sub": "免费试用 14 天，不需要信用卡。",
@@ -161,5 +161,6 @@
     "想说的话"
    ]
   }
- ]
+ ],
+ "sectionsCount": 11
 }

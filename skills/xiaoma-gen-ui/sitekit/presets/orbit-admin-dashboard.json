@@ -5,17 +5,17 @@
  "en": "Orbit Admin Dashboard",
  "note": "Build a working operations console for revenue, customers, campaigns and team workflows: dense modular panels on a cool slate theme with one operations-blue acc",
  "tokens": {
-  "bg": "#0b0d12",
-  "surface": "#131820",
-  "ink": "#f4f6f8",
-  "muted": "#9aa3ad",
-  "accent": "#6ee7c8",
-  "accentInk": "#0a0a0a",
-  "accent2": "#38bdf8",
+  "bg": "#f3f5f8",
+  "surface": "#ffffff",
+  "ink": "#111827",
+  "muted": "#5b6b7a",
+  "accent": "#9a5a06",
+  "accentInk": "#ffffff",
+  "accent2": "#e09a1b",
   "radius": "16px",
   "font": "sans",
   "fontDisplay": "sans",
-  "dark": true
+  "dark": false
  },
  "brand": {
   "name": "合板",
@@ -40,26 +40,40 @@
    ]
   },
   {
-   "type": "bento",
-   "title": "产品一览",
-   "cells": [
+   "type": "pricing",
+   "title": "定价",
+   "plans": [
     {
-     "title": "工作台",
-     "text": "所有任务一处看全",
-     "size": "big",
-     "icon": "layers"
+     "name": "免费版",
+     "price": "¥0",
+     "period": "/月",
+     "features": [
+      "基础功能",
+      "单人使用"
+     ],
+     "highlight": false
     },
     {
-     "title": "自动化",
-     "text": "状态变化自动派发",
-     "icon": "zap",
-     "size": "small"
+     "name": "专业版",
+     "price": "¥49",
+     "period": "/月",
+     "features": [
+      "全部功能",
+      "5 人协作",
+      "优先支持"
+     ],
+     "highlight": true
     },
     {
-     "title": "报表",
-     "text": "进度与工时一目了然",
-     "icon": "chart",
-     "size": "small"
+     "name": "团队版",
+     "price": "¥199",
+     "period": "/月",
+     "features": [
+      "不限人数",
+      "专属客户成功",
+      "私有部署"
+     ],
+     "highlight": false
     }
    ]
   },
@@ -159,40 +173,20 @@
    ]
   },
   {
-   "type": "pricing",
-   "title": "定价",
-   "plans": [
+   "type": "faq",
+   "title": "常见问题",
+   "items": [
     {
-     "name": "免费版",
-     "price": "¥0",
-     "period": "/月",
-     "features": [
-      "基础功能",
-      "单人使用"
-     ],
-     "highlight": false
+     "q": "数据安全吗？",
+     "a": "传输与存储全程加密，支持随时导出与删除。"
     },
     {
-     "name": "专业版",
-     "price": "¥49",
-     "period": "/月",
-     "features": [
-      "全部功能",
-      "5 人协作",
-      "优先支持"
-     ],
-     "highlight": true
+     "q": "可以私有部署吗？",
+     "a": "团队版支持私有化部署，两周内完成。"
     },
     {
-     "name": "团队版",
-     "price": "¥199",
-     "period": "/月",
-     "features": [
-      "不限人数",
-      "专属客户成功",
-      "私有部署"
-     ],
-     "highlight": false
+     "q": "不合适能退款吗？",
+     "a": "购买后 14 天内无理由退款。"
     }
    ]
   },
@@ -218,24 +212,6 @@
    ]
   },
   {
-   "type": "faq",
-   "title": "常见问题",
-   "items": [
-    {
-     "q": "数据安全吗？",
-     "a": "传输与存储全程加密，支持随时导出与删除。"
-    },
-    {
-     "q": "可以私有部署吗？",
-     "a": "团队版支持私有化部署，两周内完成。"
-    },
-    {
-     "q": "不合适能退款吗？",
-     "a": "购买后 14 天内无理由退款。"
-    }
-   ]
-  },
-  {
    "type": "cta",
    "title": "现在开始",
    "sub": "免费试用 14 天，不需要信用卡。",
@@ -250,5 +226,6 @@
     "想说的话"
    ]
   }
- ]
+ ],
+ "sectionsCount": 14
 }

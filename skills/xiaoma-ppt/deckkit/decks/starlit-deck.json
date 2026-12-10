@@ -10,18 +10,18 @@
   "date": "2026-10"
  },
  "theme": {
-  "bg": "#e0f2fe",
-  "surface": "#ffffff",
-  "ink": "#0c4a6e",
-  "muted": "#5b6b7a",
-  "accent": "#38bdf8",
-  "accentInk": "#0a0a0a",
-  "accent2": "#facc15",
+  "bg": "#ffffff",
+  "surface": "#f6f6f7",
+  "ink": "#262626",
+  "muted": "#737373",
+  "accent": "#171717",
+  "accentInk": "#ffffff",
+  "accent2": "#0f766e",
   "radius": "16px",
   "font": "sans",
   "fontDisplay": "sans",
   "dark": false,
-  "band": true
+  "band": false
  },
  "slides": [
   {
@@ -148,5 +148,6 @@
     "小马 · 经营"
    ]
   }
- ]
+ ],
+ "referenceSlides": 3
 }

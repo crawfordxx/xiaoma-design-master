@@ -5,17 +5,17 @@
  "en": "Interactive System Map",
  "note": "Build an offline interactive system map from a written description, code evidence, or a typed node-and-edge specification. The result makes architecture, data f",
  "tokens": {
-  "bg": "#ffffff",
-  "surface": "#f6f6f7",
-  "ink": "#111111",
-  "muted": "#5b6b7a",
-  "accent": "#2563eb",
+  "bg": "#07131d",
+  "surface": "#0d202d",
+  "ink": "#e6f5f6",
+  "muted": "#88a7ad",
+  "accent": "#a86808",
   "accentInk": "#ffffff",
-  "accent2": "#0f766e",
+  "accent2": "#f2b84b",
   "radius": "16px",
   "font": "sans",
   "fontDisplay": "sans",
-  "dark": false
+  "dark": true
  },
  "brand": {
   "name": "衔铁",
@@ -184,62 +184,6 @@
    ]
   },
   {
-   "type": "pricing",
-   "title": "定价",
-   "plans": [
-    {
-     "name": "免费版",
-     "price": "¥0",
-     "period": "/月",
-     "features": [
-      "基础功能",
-      "单人使用"
-     ],
-     "highlight": false
-    },
-    {
-     "name": "专业版",
-     "price": "¥49",
-     "period": "/月",
-     "features": [
-      "全部功能",
-      "5 人协作",
-      "优先支持"
-     ],
-     "highlight": true
-    },
-    {
-     "name": "团队版",
-     "price": "¥199",
-     "period": "/月",
-     "features": [
-      "不限人数",
-      "专属客户成功",
-      "私有部署"
-     ],
-     "highlight": false
-    }
-   ]
-  },
-  {
-   "type": "faq",
-   "title": "常见问题",
-   "items": [
-    {
-     "q": "数据安全吗？",
-     "a": "传输与存储全程加密，支持随时导出与删除。"
-    },
-    {
-     "q": "可以私有部署吗？",
-     "a": "团队版支持私有化部署，两周内完成。"
-    },
-    {
-     "q": "不合适能退款吗？",
-     "a": "购买后 14 天内无理由退款。"
-    }
-   ]
-  },
-  {
    "type": "cta",
    "title": "现在开始",
    "sub": "免费试用 14 天，不需要信用卡。",
@@ -254,5 +198,6 @@
     "想说的话"
    ]
   }
- ]
+ ],
+ "sectionsCount": 2
 }

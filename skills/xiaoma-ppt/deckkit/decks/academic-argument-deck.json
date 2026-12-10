@@ -12,14 +12,14 @@
  "theme": {
   "bg": "#ffffff",
   "surface": "#f6f6f7",
-  "ink": "#111111",
-  "muted": "#5b6b7a",
-  "accent": "#2563eb",
+  "ink": "#262626",
+  "muted": "#737373",
+  "accent": "#171717",
   "accentInk": "#ffffff",
   "accent2": "#0f766e",
   "radius": "16px",
-  "font": "serif",
-  "fontDisplay": "serif",
+  "font": "sans",
+  "fontDisplay": "sans",
   "dark": false,
   "band": false
  },
@@ -147,5 +147,6 @@
     "小马 · 研究"
    ]
   }
- ]
+ ],
+ "referenceSlides": 3
 }

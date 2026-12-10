@@ -5,11 +5,11 @@
  "en": "Bento Designer Portfolio",
  "note": "Build a designer portfolio with a pale grey stage, a two-line headline with a faded second line, floating bento cards around a red portrait tile, giant faded le",
  "tokens": {
-  "bg": "#e9e9e7",
-  "surface": "#ffffff",
-  "ink": "#111111",
-  "muted": "#5b6b7a",
-  "accent": "#dc2626",
+  "bg": "#FAFAF8",
+  "surface": "#FFFFFF",
+  "ink": "#161616",
+  "muted": "#62625E",
+  "accent": "#d21f1b",
   "accentInk": "#ffffff",
   "accent2": "#0f766e",
   "radius": "16px",
@@ -40,6 +40,24 @@
    ]
   },
   {
+   "type": "testimonials",
+   "title": "用户怎么说",
+   "items": [
+    {
+     "quote": "用了两周，周会少开了一次。",
+     "by": "林某，某公司运营负责人"
+    },
+    {
+     "quote": "上手比想象中简单，数据一眼看懂。",
+     "by": "周某，某工作室主理人"
+    },
+    {
+     "quote": "客服回复很快，问题当天解决。",
+     "by": "吴某，某品牌市场经理"
+    }
+   ]
+  },
+  {
    "type": "gallery",
    "title": "看看效果",
    "items": [
@@ -61,6 +79,36 @@
     {
      "caption": "地铁"
     }
+   ]
+  },
+  {
+   "type": "blog",
+   "title": "最新文章",
+   "items": [
+    {
+     "title": "我们如何把上手时间压到三分钟",
+     "date": "05-12",
+     "tag": "方法"
+    },
+    {
+     "title": "客户案例：一家工作室的协作改造",
+     "date": "04-28",
+     "tag": "案例"
+    },
+    {
+     "title": "下个版本会做什么",
+     "date": "04-10",
+     "tag": "产品"
+    }
+   ]
+  },
+  {
+   "type": "contact",
+   "title": "联系我们",
+   "fields": [
+    "姓名",
+    "邮箱",
+    "想说的话"
    ]
   },
   {
@@ -108,58 +156,11 @@
    ]
   },
   {
-   "type": "testimonials",
-   "title": "用户怎么说",
-   "items": [
-    {
-     "quote": "用了两周，周会少开了一次。",
-     "by": "林某，某公司运营负责人"
-    },
-    {
-     "quote": "上手比想象中简单，数据一眼看懂。",
-     "by": "周某，某工作室主理人"
-    },
-    {
-     "quote": "客服回复很快，问题当天解决。",
-     "by": "吴某，某品牌市场经理"
-    }
-   ]
-  },
-  {
-   "type": "blog",
-   "title": "最新文章",
-   "items": [
-    {
-     "title": "我们如何把上手时间压到三分钟",
-     "date": "05-12",
-     "tag": "方法"
-    },
-    {
-     "title": "客户案例：一家工作室的协作改造",
-     "date": "04-28",
-     "tag": "案例"
-    },
-    {
-     "title": "下个版本会做什么",
-     "date": "04-10",
-     "tag": "产品"
-    }
-   ]
-  },
-  {
    "type": "cta",
    "title": "现在开始",
    "sub": "免费试用 14 天，不需要信用卡。",
    "button": "免费试用"
-  },
-  {
-   "type": "contact",
-   "title": "联系我们",
-   "fields": [
-    "姓名",
-    "邮箱",
-    "想说的话"
-   ]
   }
- ]
+ ],
+ "sectionsCount": 14
 }

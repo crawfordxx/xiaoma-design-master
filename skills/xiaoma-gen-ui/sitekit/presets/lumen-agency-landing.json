@@ -5,16 +5,16 @@
  "en": "Lumen Agency Landing",
  "note": "A bright, specific agency page that sells a studio's craft through evidence: a quiet centered hero with one teal-to-blue gradient on the words that matter, then",
  "tokens": {
-  "bg": "#fff3f0",
-  "surface": "#ffffff",
-  "ink": "#1c1414",
-  "muted": "#5b6b7a",
-  "accent": "#dc2626",
+  "bg": "#ffffff",
+  "surface": "#1a1e2c",
+  "ink": "#18181b",
+  "muted": "#6b6b74",
+  "accent": "#14b8a6",
   "accentInk": "#ffffff",
-  "accent2": "#0f766e",
+  "accent2": "#d26a8a",
   "radius": "16px",
-  "font": "sans",
-  "fontDisplay": "sans",
+  "font": "serif",
+  "fontDisplay": "serif",
   "dark": false
  },
  "brand": {
@@ -30,13 +30,50 @@
  "sections": [
   {
    "type": "hero",
-   "variant": "gallery",
+   "variant": "split",
    "kicker": "Lumen",
    "title": "走进山野，不走马观花",
    "sub": "12 人小团，本地向导，一路有故事。",
    "cta": [
     "免费试用",
     "看演示"
+   ]
+  },
+  {
+   "type": "logos",
+   "items": [
+    "客户 A",
+    "客户 B",
+    "客户 C",
+    "客户 D",
+    "客户 E",
+    "客户 F"
+   ]
+  },
+  {
+   "type": "features",
+   "title": "它能替你做什么",
+   "items": [
+    {
+     "icon": "zap",
+     "title": "精选路线",
+     "text": "30 条经过实地踩线的路线"
+    },
+    {
+     "icon": "shield",
+     "title": "本地向导",
+     "text": "每一位向导都在当地生活十年以上"
+    },
+    {
+     "icon": "chart",
+     "title": "小团出行",
+     "text": "每团不超过 12 人"
+    },
+    {
+     "icon": "users",
+     "title": "灵活改期",
+     "text": "出发前 7 天免费改期"
+    }
    ]
   },
   {
@@ -64,29 +101,12 @@
    ]
   },
   {
-   "type": "features",
-   "title": "它能替你做什么",
-   "items": [
-    {
-     "icon": "zap",
-     "title": "精选路线",
-     "text": "30 条经过实地踩线的路线"
-    },
-    {
-     "icon": "shield",
-     "title": "本地向导",
-     "text": "每一位向导都在当地生活十年以上"
-    },
-    {
-     "icon": "chart",
-     "title": "小团出行",
-     "text": "每团不超过 12 人"
-    },
-    {
-     "icon": "users",
-     "title": "灵活改期",
-     "text": "出发前 7 天免费改期"
-    }
+   "type": "contact",
+   "title": "联系我们",
+   "fields": [
+    "姓名",
+    "邮箱",
+    "想说的话"
    ]
   },
   {
@@ -151,15 +171,7 @@
    "title": "现在开始",
    "sub": "免费试用 14 天，不需要信用卡。",
    "button": "免费试用"
-  },
-  {
-   "type": "contact",
-   "title": "联系我们",
-   "fields": [
-    "姓名",
-    "邮箱",
-    "想说的话"
-   ]
   }
- ]
+ ],
+ "sectionsCount": 14
 }

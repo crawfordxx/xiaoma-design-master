@@ -10,16 +10,16 @@
   "date": "2026-10"
  },
  "theme": {
-  "bg": "#f7f1e5",
-  "surface": "#fffdf8",
-  "ink": "#1f1a17",
-  "muted": "#5b6b7a",
-  "accent": "#ea580c",
+  "bg": "#ffffff",
+  "surface": "#f6f6f7",
+  "ink": "#262626",
+  "muted": "#737373",
+  "accent": "#171717",
   "accentInk": "#ffffff",
-  "accent2": "#ffffff",
+  "accent2": "#0f766e",
   "radius": "16px",
-  "font": "serif",
-  "fontDisplay": "serif",
+  "font": "sans",
+  "fontDisplay": "sans",
   "dark": false,
   "band": false
  },
@@ -147,5 +147,6 @@
     "小马 · 研究"
    ]
   }
- ]
+ ],
+ "referenceSlides": 3
 }

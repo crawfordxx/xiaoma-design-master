@@ -5,13 +5,13 @@
  "en": "Amber Scrapbook Suite",
  "note": "Build the whole surface of a SaaS product in a warm amber scrapbook style: a marketing home page, pricing with a checkout drawer, sign-in and sign-up, a working",
  "tokens": {
-  "bg": "#fff7e6",
-  "surface": "#fffdf7",
-  "ink": "#2a1c08",
-  "muted": "#5b6b7a",
-  "accent": "#d97706",
+  "bg": "#FFFDF9",
+  "surface": "#FFFFFF",
+  "ink": "#0F1B2D",
+  "muted": "#5B6474",
+  "accent": "#b86100",
   "accentInk": "#ffffff",
-  "accent2": "#b45309",
+  "accent2": "#f0973a",
   "radius": "16px",
   "font": "serif",
   "fontDisplay": "serif",
@@ -30,7 +30,7 @@
  "sections": [
   {
    "type": "hero",
-   "variant": "gallery",
+   "variant": "split",
    "kicker": "Amber",
    "title": "一条内容，多平台分发",
    "sub": "脚本、字幕、封面、发布计划都在一处。",
@@ -40,122 +40,14 @@
    ]
   },
   {
-   "type": "bento",
-   "title": "产品一览",
-   "cells": [
-    {
-     "title": "工作台",
-     "text": "所有任务一处看全",
-     "size": "big",
-     "icon": "layers"
-    },
-    {
-     "title": "自动化",
-     "text": "状态变化自动派发",
-     "icon": "zap",
-     "size": "small"
-    },
-    {
-     "title": "报表",
-     "text": "进度与工时一目了然",
-     "icon": "chart",
-     "size": "small"
-    }
-   ]
-  },
-  {
-   "type": "features",
-   "title": "它能替你做什么",
+   "type": "logos",
    "items": [
-    {
-     "icon": "zap",
-     "title": "脚本工作台",
-     "text": "钩子、逐字稿、分镜同屏"
-    },
-    {
-     "icon": "shield",
-     "title": "自动字幕",
-     "text": "逐字时间戳，可导出 SRT"
-    },
-    {
-     "icon": "chart",
-     "title": "封面生成",
-     "text": "按平台规格一键出图"
-    },
-    {
-     "icon": "users",
-     "title": "发布日历",
-     "text": "按平台排期并提醒"
-    }
-   ]
-  },
-  {
-   "type": "bento",
-   "title": "一屏看懂",
-   "cells": [
-    {
-     "title": "脚本工作台",
-     "text": "钩子、逐字稿、分镜同屏",
-     "size": "big",
-     "icon": "sparkle"
-    },
-    {
-     "title": "自动字幕",
-     "text": "逐字时间戳，可导出 SRT",
-     "icon": "layers",
-     "size": "small"
-    },
-    {
-     "title": "封面生成",
-     "text": "按平台规格一键出图",
-     "icon": "search",
-     "size": "small"
-    },
-    {
-     "title": "发布日历",
-     "text": "按平台排期并提醒",
-     "icon": "clock",
-     "size": "small"
-    }
-   ]
-  },
-  {
-   "type": "stats",
-   "title": "数字说话",
-   "items": [
-    {
-     "value": "12000",
-     "unit": "+",
-     "label": "团队在用"
-    },
-    {
-     "value": "98",
-     "unit": "%",
-     "label": "续费率"
-    },
-    {
-     "value": "3",
-     "unit": "分钟",
-     "label": "平均上手"
-    }
-   ]
-  },
-  {
-   "type": "testimonials",
-   "title": "用户怎么说",
-   "items": [
-    {
-     "quote": "用了两周，周会少开了一次。",
-     "by": "林某，某公司运营负责人"
-    },
-    {
-     "quote": "上手比想象中简单，数据一眼看懂。",
-     "by": "周某，某工作室主理人"
-    },
-    {
-     "quote": "客服回复很快，问题当天解决。",
-     "by": "吴某，某品牌市场经理"
-    }
+    "客户 A",
+    "客户 B",
+    "客户 C",
+    "客户 D",
+    "客户 E",
+    "客户 F"
    ]
   },
   {
@@ -197,27 +89,6 @@
    ]
   },
   {
-   "type": "changelog",
-   "title": "更新日志",
-   "items": [
-    {
-     "time": "2026-05",
-     "title": "新增自动汇总",
-     "text": "按规则自动汇总每周数据"
-    },
-    {
-     "time": "2026-04",
-     "title": "移动端改版",
-     "text": "手机上也能完成全部操作"
-    },
-    {
-     "time": "2026-03",
-     "title": "开放 API",
-     "text": "支持与常见工具打通"
-    }
-   ]
-  },
-  {
    "type": "faq",
    "title": "常见问题",
    "items": [
@@ -236,12 +107,6 @@
    ]
   },
   {
-   "type": "cta",
-   "title": "现在开始",
-   "sub": "免费试用 14 天，不需要信用卡。",
-   "button": "免费试用"
-  },
-  {
    "type": "contact",
    "title": "联系我们",
    "fields": [
@@ -249,6 +114,84 @@
     "邮箱",
     "想说的话"
    ]
+  },
+  {
+   "type": "features",
+   "title": "它能替你做什么",
+   "items": [
+    {
+     "icon": "zap",
+     "title": "脚本工作台",
+     "text": "钩子、逐字稿、分镜同屏"
+    },
+    {
+     "icon": "shield",
+     "title": "自动字幕",
+     "text": "逐字时间戳，可导出 SRT"
+    },
+    {
+     "icon": "chart",
+     "title": "封面生成",
+     "text": "按平台规格一键出图"
+    },
+    {
+     "icon": "users",
+     "title": "发布日历",
+     "text": "按平台排期并提醒"
+    }
+   ]
+  },
+  {
+   "type": "bento",
+   "title": "产品一览",
+   "cells": [
+    {
+     "title": "工作台",
+     "text": "所有任务一处看全",
+     "size": "big",
+     "icon": "layers"
+    },
+    {
+     "title": "自动化",
+     "text": "状态变化自动派发",
+     "icon": "zap",
+     "size": "small"
+    },
+    {
+     "title": "报表",
+     "text": "进度与工时一目了然",
+     "icon": "chart",
+     "size": "small"
+    }
+   ]
+  },
+  {
+   "type": "stats",
+   "title": "数字说话",
+   "items": [
+    {
+     "value": "12000",
+     "unit": "+",
+     "label": "团队在用"
+    },
+    {
+     "value": "98",
+     "unit": "%",
+     "label": "续费率"
+    },
+    {
+     "value": "3",
+     "unit": "分钟",
+     "label": "平均上手"
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "现在开始",
+   "sub": "免费试用 14 天，不需要信用卡。",
+   "button": "免费试用"
   }
- ]
+ ],
+ "sectionsCount": 14
 }

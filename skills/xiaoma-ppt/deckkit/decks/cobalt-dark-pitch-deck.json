@@ -12,11 +12,11 @@
  "theme": {
   "bg": "#ffffff",
   "surface": "#f6f6f7",
-  "ink": "#182e42",
-  "muted": "#5b6b7a",
-  "accent": "#ffffff",
-  "accentInk": "#0a0a0a",
-  "accent2": "#38bdf8",
+  "ink": "#262626",
+  "muted": "#737373",
+  "accent": "#171717",
+  "accentInk": "#ffffff",
+  "accent2": "#0f766e",
   "radius": "16px",
   "font": "sans",
   "fontDisplay": "sans",
@@ -126,5 +126,6 @@
     "小马 · 创意总监"
    ]
   }
- ]
+ ],
+ "referenceSlides": 3
 }

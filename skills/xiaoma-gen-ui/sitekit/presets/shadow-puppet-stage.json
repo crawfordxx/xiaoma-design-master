@@ -5,17 +5,17 @@
  "en": "Nano Banana 3 Chinese Shadow Puppet Workshop",
  "note": "Turn any uploaded photo or character brief into an interactive Chinese shadow puppet theater you can open with a double-click. Uses Nano Banana 3 transparent la",
  "tokens": {
-  "bg": "#ffffff",
-  "surface": "#f6f6f7",
-  "ink": "#111111",
-  "muted": "#5b6b7a",
-  "accent": "#2563eb",
+  "bg": "#0d0a08",
+  "surface": "#15100c",
+  "ink": "#efe4ce",
+  "muted": "#9aa3ad",
+  "accent": "#dc4c38",
   "accentInk": "#ffffff",
-  "accent2": "#0f766e",
+  "accent2": "#dca652",
   "radius": "16px",
   "font": "sans",
   "fontDisplay": "sans",
-  "dark": false
+  "dark": true
  },
  "brand": {
   "name": "衔铁",
@@ -30,7 +30,7 @@
  "sections": [
   {
    "type": "hero",
-   "variant": "gallery",
+   "variant": "split",
    "kicker": "Nano",
    "title": "把重复的工程活交给智能体",
    "sub": "从代码审查到发布，一条流水线跑完。",
@@ -48,30 +48,6 @@
     "客户 D",
     "客户 E",
     "客户 F"
-   ]
-  },
-  {
-   "type": "gallery",
-   "title": "看看效果",
-   "items": [
-    {
-     "caption": "街角"
-    },
-    {
-     "caption": "咖啡馆"
-    },
-    {
-     "caption": "展览"
-    },
-    {
-     "caption": "夜色"
-    },
-    {
-     "caption": "书店"
-    },
-    {
-     "caption": "地铁"
-    }
    ]
   },
   {
@@ -193,6 +169,30 @@
    ]
   },
   {
+   "type": "gallery",
+   "title": "看看效果",
+   "items": [
+    {
+     "caption": "街角"
+    },
+    {
+     "caption": "咖啡馆"
+    },
+    {
+     "caption": "展览"
+    },
+    {
+     "caption": "夜色"
+    },
+    {
+     "caption": "书店"
+    },
+    {
+     "caption": "地铁"
+    }
+   ]
+  },
+  {
    "type": "cta",
    "title": "现在开始",
    "sub": "免费试用 14 天，不需要信用卡。",
@@ -207,5 +207,6 @@
     "想说的话"
    ]
   }
- ]
+ ],
+ "sectionsCount": 7
 }

@@ -8,7 +8,7 @@ node sitekit/build.mjs sitekit/presets/alabaster-lime-fintech-site.json --out si
 node sitekit/build.mjs sitekit/presets/<id>.json --out site/ --shot site/full.jpg       # 顺带 1440 宽全页截图（需 xiaoma-studio/engine 里 npm install）
 ```
 
-预设 = `tokens`（底 / 表面 / 前景 / 强调 / 次强调 / 圆角 / 字体气质）+ `brand` + `sections`（按顺序的区块列表）。改法：复制一份 JSON，改文案、换区块顺序、改 tokens；区块类型见 `build.mjs` 顶部注释（hero 五种变体 / logos / features / bento / steps / stats / testimonials / pricing / faq / compare / gallery / cta / changelog / blog / contact）。
+预设 = `tokens`（底 / 表面 / 前景 / 强调 / 次强调 / 圆角 / 字体气质）+ `brand` + `sections`（按顺序的区块列表）。改法：复制一份 JSON，改文案、换区块顺序、改 tokens；区块类型见 `build.mjs` 顶部注释（hero 六种变体：split / product / cards / gallery / type / search / logos / features / bento / steps / stats / testimonials / pricing / faq / compare / gallery / cta / changelog / blog / contact）。
 
 规矩（和 `../references/quality-checklist.md` 一致）：
 - 预设里的文案全是占位（虚构品牌、示例数据）；交付前逐条换成真实内容，页脚"演示示意"同步去掉

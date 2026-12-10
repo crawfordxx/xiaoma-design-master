@@ -5,14 +5,14 @@
  "en": "Editorial Ink Landing",
  "note": "Build a calm, typography-led launch site for a software product: serif headlines on warm paper, a pale painted sky and a working product window visitors can cli",
  "tokens": {
-  "bg": "#f5ede0",
-  "surface": "#fffdf8",
-  "ink": "#1c1917",
+  "bg": "#F6F4EE",
+  "surface": "#FFFFFF",
+  "ink": "#15171B",
   "muted": "#5b6b7a",
-  "accent": "#0284c7",
+  "accent": "#9a4f28",
   "accentInk": "#ffffff",
-  "accent2": "#facc15",
-  "radius": "28px",
+  "accent2": "#ee9282",
+  "radius": "16px",
   "font": "serif",
   "fontDisplay": "serif",
   "dark": false
@@ -30,58 +30,13 @@
  "sections": [
   {
    "type": "hero",
-   "variant": "gallery",
+   "variant": "type",
    "kicker": "Editorial",
    "title": "把重复的工程活交给智能体",
    "sub": "从代码审查到发布，一条流水线跑完。",
    "cta": [
     "免费试用",
     "看演示"
-   ]
-  },
-  {
-   "type": "gallery",
-   "title": "看看效果",
-   "items": [
-    {
-     "caption": "街角"
-    },
-    {
-     "caption": "咖啡馆"
-    },
-    {
-     "caption": "展览"
-    },
-    {
-     "caption": "夜色"
-    },
-    {
-     "caption": "书店"
-    },
-    {
-     "caption": "地铁"
-    }
-   ]
-  },
-  {
-   "type": "blog",
-   "title": "最新文章",
-   "items": [
-    {
-     "title": "我们如何把上手时间压到三分钟",
-     "date": "05-12",
-     "tag": "方法"
-    },
-    {
-     "title": "客户案例：一家工作室的协作改造",
-     "date": "04-28",
-     "tag": "案例"
-    },
-    {
-     "title": "下个版本会做什么",
-     "date": "04-10",
-     "tag": "产品"
-    }
    ]
   },
   {
@@ -129,10 +84,28 @@
    ]
   },
   {
-   "type": "cta",
-   "title": "现在开始",
-   "sub": "免费试用 14 天，不需要信用卡。",
-   "button": "免费试用"
+   "type": "gallery",
+   "title": "看看效果",
+   "items": [
+    {
+     "caption": "街角"
+    },
+    {
+     "caption": "咖啡馆"
+    },
+    {
+     "caption": "展览"
+    },
+    {
+     "caption": "夜色"
+    },
+    {
+     "caption": "书店"
+    },
+    {
+     "caption": "地铁"
+    }
+   ]
   },
   {
    "type": "contact",
@@ -142,6 +115,34 @@
     "邮箱",
     "想说的话"
    ]
+  },
+  {
+   "type": "blog",
+   "title": "最新文章",
+   "items": [
+    {
+     "title": "我们如何把上手时间压到三分钟",
+     "date": "05-12",
+     "tag": "方法"
+    },
+    {
+     "title": "客户案例：一家工作室的协作改造",
+     "date": "04-28",
+     "tag": "案例"
+    },
+    {
+     "title": "下个版本会做什么",
+     "date": "04-10",
+     "tag": "产品"
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "现在开始",
+   "sub": "免费试用 14 天，不需要信用卡。",
+   "button": "免费试用"
   }
- ]
+ ],
+ "sectionsCount": 14
 }

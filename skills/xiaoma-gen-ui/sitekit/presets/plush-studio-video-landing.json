@@ -5,17 +5,17 @@
  "en": "Plush Studio Creative AI Landing Page",
  "note": "Design a crisp gallery-white creative AI landing page pairing tactile soft-3D character cards, electric neon-green accents, an interactive timeline editor previ",
  "tokens": {
-  "bg": "#1a1b1f",
-  "surface": "#252730",
-  "ink": "#f7f7f5",
-  "muted": "#9aa3ad",
-  "accent": "#0a0a0a",
-  "accentInk": "#ffffff",
-  "accent2": "#bef264",
-  "radius": "28px",
+  "bg": "#FAFAFA",
+  "surface": "#111113",
+  "ink": "#0F0F0F",
+  "muted": "#2B2B30",
+  "accent": "#2bee19",
+  "accentInk": "#0a0a0a",
+  "accent2": "#855a10",
+  "radius": "16px",
   "font": "sans",
   "fontDisplay": "sans",
-  "dark": true
+  "dark": false
  },
  "brand": {
   "name": "墨隙",
@@ -30,13 +30,42 @@
  "sections": [
   {
    "type": "hero",
-   "variant": "gallery",
+   "variant": "split",
    "kicker": "Plush",
    "title": "写完一篇，只要十分钟",
    "sub": "从提纲到成稿，一键完成，风格还是你的。",
    "cta": [
     "免费试用",
     "看演示"
+   ]
+  },
+  {
+   "type": "logos",
+   "items": [
+    "客户 A",
+    "客户 B",
+    "客户 C",
+    "客户 D",
+    "客户 E",
+    "客户 F"
+   ]
+  },
+  {
+   "type": "steps",
+   "title": "三步开始",
+   "items": [
+    {
+     "title": "注册账号",
+     "text": "邮箱或手机号，一分钟"
+    },
+    {
+     "title": "接入数据",
+     "text": "支持 CSV 与常见工具导入"
+    },
+    {
+     "title": "开始使用",
+     "text": "第一天就能看到结果"
+    }
    ]
   },
   {
@@ -86,24 +115,6 @@
      "icon": "users",
      "title": "多端同步",
      "text": "手机、平板、电脑随时接着写"
-    }
-   ]
-  },
-  {
-   "type": "steps",
-   "title": "三步开始",
-   "items": [
-    {
-     "title": "注册账号",
-     "text": "邮箱或手机号，一分钟"
-    },
-    {
-     "title": "接入数据",
-     "text": "支持 CSV 与常见工具导入"
-    },
-    {
-     "title": "开始使用",
-     "text": "第一天就能看到结果"
     }
    ]
   },
@@ -161,5 +172,6 @@
     "想说的话"
    ]
   }
- ]
+ ],
+ "sectionsCount": 14
 }

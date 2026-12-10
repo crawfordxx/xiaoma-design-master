@@ -5,14 +5,14 @@
  "en": "Indigo Ledger Landing",
  "note": "Build a calm, launch-ready product site where one statement does the selling: warm off-white paper, a large headline with a deep-indigo clause, a handwritten lo",
  "tokens": {
-  "bg": "#ffffff",
-  "surface": "#f6f6f7",
-  "ink": "#0a0a0a",
-  "muted": "#5b6b7a",
-  "accent": "#ea580c",
+  "bg": "#FCFCFA",
+  "surface": "#FFFFFF",
+  "ink": "#141615",
+  "muted": "#525A57",
+  "accent": "#8e520c",
   "accentInk": "#ffffff",
-  "accent2": "#dc2626",
-  "radius": "0px",
+  "accent2": "#182b66",
+  "radius": "16px",
   "font": "sans",
   "fontDisplay": "sans",
   "dark": false
@@ -37,112 +37,6 @@
    "cta": [
     "免费试用",
     "看演示"
-   ]
-  },
-  {
-   "type": "logos",
-   "items": [
-    "客户 A",
-    "客户 B",
-    "客户 C",
-    "客户 D",
-    "客户 E",
-    "客户 F"
-   ]
-  },
-  {
-   "type": "features",
-   "title": "它能替你做什么",
-   "items": [
-    {
-     "icon": "zap",
-     "title": "严选上架",
-     "text": "每件商品亲自试用"
-    },
-    {
-     "icon": "shield",
-     "title": "次日达",
-     "text": "主要城市次日送达"
-    },
-    {
-     "icon": "chart",
-     "title": "无理由退换",
-     "text": "30 天无理由退换"
-    },
-    {
-     "icon": "users",
-     "title": "会员价",
-     "text": "会员每月多省 15%"
-    }
-   ]
-  },
-  {
-   "type": "bento",
-   "title": "一屏看懂",
-   "cells": [
-    {
-     "title": "严选上架",
-     "text": "每件商品亲自试用",
-     "size": "big",
-     "icon": "sparkle"
-    },
-    {
-     "title": "次日达",
-     "text": "主要城市次日送达",
-     "icon": "layers",
-     "size": "small"
-    },
-    {
-     "title": "无理由退换",
-     "text": "30 天无理由退换",
-     "icon": "search",
-     "size": "small"
-    },
-    {
-     "title": "会员价",
-     "text": "会员每月多省 15%",
-     "icon": "clock",
-     "size": "small"
-    }
-   ]
-  },
-  {
-   "type": "steps",
-   "title": "三步开始",
-   "items": [
-    {
-     "title": "注册账号",
-     "text": "邮箱或手机号，一分钟"
-    },
-    {
-     "title": "接入数据",
-     "text": "支持 CSV 与常见工具导入"
-    },
-    {
-     "title": "开始使用",
-     "text": "第一天就能看到结果"
-    }
-   ]
-  },
-  {
-   "type": "stats",
-   "title": "数字说话",
-   "items": [
-    {
-     "value": "12000",
-     "unit": "+",
-     "label": "团队在用"
-    },
-    {
-     "value": "98",
-     "unit": "%",
-     "label": "续费率"
-    },
-    {
-     "value": "3",
-     "unit": "分钟",
-     "label": "平均上手"
-    }
    ]
   },
   {
@@ -240,12 +134,6 @@
    ]
   },
   {
-   "type": "cta",
-   "title": "现在开始",
-   "sub": "免费试用 14 天，不需要信用卡。",
-   "button": "免费试用"
-  },
-  {
    "type": "contact",
    "title": "联系我们",
    "fields": [
@@ -253,6 +141,13 @@
     "邮箱",
     "想说的话"
    ]
+  },
+  {
+   "type": "cta",
+   "title": "现在开始",
+   "sub": "免费试用 14 天，不需要信用卡。",
+   "button": "免费试用"
   }
- ]
+ ],
+ "sectionsCount": 14
 }

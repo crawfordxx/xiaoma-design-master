@@ -5,16 +5,16 @@
  "en": "Skyline Developer Journal",
  "note": "Build a calm, content-first personal site for an independent developer: a sticky sidebar, one blue accent, a quiet text-led hero, long-form essays set for readi",
  "tokens": {
-  "bg": "#e0f2fe",
+  "bg": "#fafbfc",
   "surface": "#ffffff",
-  "ink": "#0c4a6e",
-  "muted": "#5b6b7a",
-  "accent": "#0284c7",
+  "ink": "#0f1724",
+  "muted": "#536074",
+  "accent": "#a35c00",
   "accentInk": "#ffffff",
-  "accent2": "#facc15",
+  "accent2": "#f0a44b",
   "radius": "16px",
-  "font": "mono",
-  "fontDisplay": "mono",
+  "font": "sans",
+  "fontDisplay": "serif",
   "dark": false
  },
  "brand": {
@@ -30,7 +30,7 @@
  "sections": [
   {
    "type": "hero",
-   "variant": "product",
+   "variant": "split",
    "kicker": "Skyline",
    "title": "把重复的工程活交给智能体",
    "sub": "从代码审查到发布，一条流水线跑完。",
@@ -136,5 +136,6 @@
     "想说的话"
    ]
   }
- ]
+ ],
+ "sectionsCount": 14
 }

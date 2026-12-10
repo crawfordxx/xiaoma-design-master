@@ -5,17 +5,17 @@
  "en": "Playful UI/UX Portfolio",
  "note": "Build a playful UI/UX portfolio with bouncing black display letters around an illustrated portrait, a lanyard ID badge, a three-column experience and contact bl",
  "tokens": {
-  "bg": "#08090c",
-  "surface": "#12161c",
-  "ink": "#ffffff",
-  "muted": "#9aa3ad",
-  "accent": "#dc2626",
+  "bg": "#ffffff",
+  "surface": "#f6f6f7",
+  "ink": "#151515",
+  "muted": "#69655d",
+  "accent": "#c23a2b",
   "accentInk": "#ffffff",
-  "accent2": "#0f766e",
+  "accent2": "#8292e3",
   "radius": "16px",
   "font": "sans",
   "fontDisplay": "sans",
-  "dark": true
+  "dark": false
  },
  "brand": {
   "name": "小芽创作",
@@ -161,5 +161,6 @@
     "想说的话"
    ]
   }
- ]
+ ],
+ "sectionsCount": 14
 }

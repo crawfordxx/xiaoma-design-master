@@ -5,10 +5,10 @@
  "en": "3D Card Agent Website Template",
  "note": "A website template for AI agent products, opened by a drifting row of 3D cards that visitors can drag, flip and open, one card per agent. Bold collage illustrat",
  "tokens": {
-  "bg": "#ffffff",
-  "surface": "#f6f6f7",
-  "ink": "#111111",
-  "muted": "#5b6b7a",
+  "bg": "#f8fafe",
+  "surface": "#fafafa",
+  "ink": "#0e0b0a",
+  "muted": "#94949a",
   "accent": "#2563eb",
   "accentInk": "#ffffff",
   "accent2": "#0f766e",
@@ -37,6 +37,15 @@
    "cta": [
     "免费试用",
     "看演示"
+   ]
+  },
+  {
+   "type": "contact",
+   "title": "联系我们",
+   "fields": [
+    "姓名",
+    "邮箱",
+    "想说的话"
    ]
   },
   {
@@ -166,93 +175,11 @@
    }
   },
   {
-   "type": "testimonials",
-   "title": "用户怎么说",
-   "items": [
-    {
-     "quote": "用了两周，周会少开了一次。",
-     "by": "林某，某公司运营负责人"
-    },
-    {
-     "quote": "上手比想象中简单，数据一眼看懂。",
-     "by": "周某，某工作室主理人"
-    },
-    {
-     "quote": "客服回复很快，问题当天解决。",
-     "by": "吴某，某品牌市场经理"
-    }
-   ]
-  },
-  {
-   "type": "pricing",
-   "title": "定价",
-   "plans": [
-    {
-     "name": "免费版",
-     "price": "¥0",
-     "period": "/月",
-     "features": [
-      "基础功能",
-      "单人使用"
-     ],
-     "highlight": false
-    },
-    {
-     "name": "专业版",
-     "price": "¥49",
-     "period": "/月",
-     "features": [
-      "全部功能",
-      "5 人协作",
-      "优先支持"
-     ],
-     "highlight": true
-    },
-    {
-     "name": "团队版",
-     "price": "¥199",
-     "period": "/月",
-     "features": [
-      "不限人数",
-      "专属客户成功",
-      "私有部署"
-     ],
-     "highlight": false
-    }
-   ]
-  },
-  {
-   "type": "faq",
-   "title": "常见问题",
-   "items": [
-    {
-     "q": "数据安全吗？",
-     "a": "传输与存储全程加密，支持随时导出与删除。"
-    },
-    {
-     "q": "可以私有部署吗？",
-     "a": "团队版支持私有化部署，两周内完成。"
-    },
-    {
-     "q": "不合适能退款吗？",
-     "a": "购买后 14 天内无理由退款。"
-    }
-   ]
-  },
-  {
    "type": "cta",
    "title": "现在开始",
    "sub": "免费试用 14 天，不需要信用卡。",
    "button": "免费试用"
-  },
-  {
-   "type": "contact",
-   "title": "联系我们",
-   "fields": [
-    "姓名",
-    "邮箱",
-    "想说的话"
-   ]
   }
- ]
+ ],
+ "sectionsCount": 10
 }

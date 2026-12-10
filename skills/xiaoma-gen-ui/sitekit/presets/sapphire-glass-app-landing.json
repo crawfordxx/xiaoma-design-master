@@ -5,17 +5,17 @@
  "en": "Sapphire Glass Mobile App Landing Page",
  "note": "Build a midnight-obsidian mobile app showcase with sapphire optical glows, editorial serif display headlines, interactive phone screen previews, a contact-sheet",
  "tokens": {
-  "bg": "#ffffff",
-  "surface": "#f6f6f7",
-  "ink": "#111111",
-  "muted": "#5b6b7a",
-  "accent": "#2563eb",
+  "bg": "#04070a",
+  "surface": "#1a2029",
+  "ink": "#a3ceff",
+  "muted": "#9aa3ad",
+  "accent": "#52a2ed",
   "accentInk": "#ffffff",
   "accent2": "#0f766e",
-  "radius": "16px",
-  "font": "sans",
-  "fontDisplay": "sans",
-  "dark": false
+  "radius": "28px",
+  "font": "serif",
+  "fontDisplay": "serif",
+  "dark": true
  },
  "brand": {
   "name": "合板",
@@ -37,30 +37,6 @@
    "cta": [
     "免费试用",
     "看演示"
-   ]
-  },
-  {
-   "type": "bento",
-   "title": "产品一览",
-   "cells": [
-    {
-     "title": "工作台",
-     "text": "所有任务一处看全",
-     "size": "big",
-     "icon": "layers"
-    },
-    {
-     "title": "自动化",
-     "text": "状态变化自动派发",
-     "icon": "zap",
-     "size": "small"
-    },
-    {
-     "title": "报表",
-     "text": "进度与工时一目了然",
-     "icon": "chart",
-     "size": "small"
-    }
    ]
   },
   {
@@ -90,31 +66,72 @@
    ]
   },
   {
+   "type": "pricing",
+   "title": "定价",
+   "plans": [
+    {
+     "name": "免费版",
+     "price": "¥0",
+     "period": "/月",
+     "features": [
+      "基础功能",
+      "单人使用"
+     ],
+     "highlight": false
+    },
+    {
+     "name": "专业版",
+     "price": "¥49",
+     "period": "/月",
+     "features": [
+      "全部功能",
+      "5 人协作",
+      "优先支持"
+     ],
+     "highlight": true
+    },
+    {
+     "name": "团队版",
+     "price": "¥199",
+     "period": "/月",
+     "features": [
+      "不限人数",
+      "专属客户成功",
+      "私有部署"
+     ],
+     "highlight": false
+    }
+   ]
+  },
+  {
+   "type": "contact",
+   "title": "联系我们",
+   "fields": [
+    "姓名",
+    "邮箱",
+    "想说的话"
+   ]
+  },
+  {
    "type": "bento",
-   "title": "一屏看懂",
+   "title": "产品一览",
    "cells": [
     {
-     "title": "看板视图",
-     "text": "按人、按项目、按状态切换",
+     "title": "工作台",
+     "text": "所有任务一处看全",
      "size": "big",
-     "icon": "sparkle"
+     "icon": "layers"
     },
     {
-     "title": "文档协作",
-     "text": "多人实时编辑与评论",
-     "icon": "layers",
+     "title": "自动化",
+     "text": "状态变化自动派发",
+     "icon": "zap",
      "size": "small"
     },
     {
-     "title": "自动化规则",
-     "text": "状态变化自动通知与派发",
-     "icon": "search",
-     "size": "small"
-    },
-    {
-     "title": "数据看板",
-     "text": "项目进度与工时统计",
-     "icon": "clock",
+     "title": "报表",
+     "text": "进度与工时一目了然",
+     "icon": "chart",
      "size": "small"
     }
    ]
@@ -159,65 +176,6 @@
    ]
   },
   {
-   "type": "pricing",
-   "title": "定价",
-   "plans": [
-    {
-     "name": "免费版",
-     "price": "¥0",
-     "period": "/月",
-     "features": [
-      "基础功能",
-      "单人使用"
-     ],
-     "highlight": false
-    },
-    {
-     "name": "专业版",
-     "price": "¥49",
-     "period": "/月",
-     "features": [
-      "全部功能",
-      "5 人协作",
-      "优先支持"
-     ],
-     "highlight": true
-    },
-    {
-     "name": "团队版",
-     "price": "¥199",
-     "period": "/月",
-     "features": [
-      "不限人数",
-      "专属客户成功",
-      "私有部署"
-     ],
-     "highlight": false
-    }
-   ]
-  },
-  {
-   "type": "changelog",
-   "title": "更新日志",
-   "items": [
-    {
-     "time": "2026-05",
-     "title": "新增自动汇总",
-     "text": "按规则自动汇总每周数据"
-    },
-    {
-     "time": "2026-04",
-     "title": "移动端改版",
-     "text": "手机上也能完成全部操作"
-    },
-    {
-     "time": "2026-03",
-     "title": "开放 API",
-     "text": "支持与常见工具打通"
-    }
-   ]
-  },
-  {
    "type": "faq",
    "title": "常见问题",
    "items": [
@@ -240,15 +198,7 @@
    "title": "现在开始",
    "sub": "免费试用 14 天，不需要信用卡。",
    "button": "免费试用"
-  },
-  {
-   "type": "contact",
-   "title": "联系我们",
-   "fields": [
-    "姓名",
-    "邮箱",
-    "想说的话"
-   ]
   }
- ]
+ ],
+ "sectionsCount": 11
 }

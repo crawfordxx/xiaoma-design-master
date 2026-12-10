@@ -5,13 +5,13 @@
  "en": "Sage Sneaker Store",
  "note": "Build a premium footwear or apparel store with a campaign feel: a sage hero with oversized white uppercase type, an editorial model photograph and a small white",
  "tokens": {
-  "bg": "#ffffff",
+  "bg": "#F1F3EE",
   "surface": "#f6f6f7",
-  "ink": "#0a0a0a",
-  "muted": "#5b6b7a",
-  "accent": "#0a0a0a",
+  "ink": "#1F2A20",
+  "muted": "#566058",
+  "accent": "#a23b2a",
   "accentInk": "#ffffff",
-  "accent2": "#2563eb",
+  "accent2": "#0f766e",
   "radius": "16px",
   "font": "sans",
   "fontDisplay": "sans",
@@ -30,7 +30,7 @@
  "sections": [
   {
    "type": "hero",
-   "variant": "gallery",
+   "variant": "split",
    "kicker": "Sage",
    "title": "写完一篇，只要十分钟",
    "sub": "从提纲到成稿，一键完成，风格还是你的。",
@@ -48,30 +48,6 @@
     "客户 D",
     "客户 E",
     "客户 F"
-   ]
-  },
-  {
-   "type": "gallery",
-   "title": "看看效果",
-   "items": [
-    {
-     "caption": "街角"
-    },
-    {
-     "caption": "咖啡馆"
-    },
-    {
-     "caption": "展览"
-    },
-    {
-     "caption": "夜色"
-    },
-    {
-     "caption": "书店"
-    },
-    {
-     "caption": "地铁"
-    }
    ]
   },
   {
@@ -193,6 +169,30 @@
    ]
   },
   {
+   "type": "gallery",
+   "title": "看看效果",
+   "items": [
+    {
+     "caption": "街角"
+    },
+    {
+     "caption": "咖啡馆"
+    },
+    {
+     "caption": "展览"
+    },
+    {
+     "caption": "夜色"
+    },
+    {
+     "caption": "书店"
+    },
+    {
+     "caption": "地铁"
+    }
+   ]
+  },
+  {
    "type": "cta",
    "title": "现在开始",
    "sub": "免费试用 14 天，不需要信用卡。",
@@ -207,5 +207,6 @@
     "想说的话"
    ]
   }
- ]
+ ],
+ "sectionsCount": 14
 }

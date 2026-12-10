@@ -5,11 +5,11 @@
  "en": "Porcelain Neumorphic AI Agency Website",
  "note": "Create a monochrome white-porcelain website featuring tactile soft-neumorphic cards, sculpted pill controls, high-contrast obsidian type, an interactive assista",
  "tokens": {
-  "bg": "#ffffff",
-  "surface": "#f6f6f7",
-  "ink": "#0a0a0a",
+  "bg": "#F5F5F5",
+  "surface": "#FAFAFA",
+  "ink": "#09090B",
   "muted": "#5b6b7a",
-  "accent": "#dc2626",
+  "accent": "#2563eb",
   "accentInk": "#ffffff",
   "accent2": "#0f766e",
   "radius": "28px",
@@ -30,7 +30,7 @@
  "sections": [
   {
    "type": "hero",
-   "variant": "gallery",
+   "variant": "split",
    "kicker": "Porcelain",
    "title": "走进山野，不走马观花",
    "sub": "12 人小团，本地向导，一路有故事。",
@@ -40,27 +40,14 @@
    ]
   },
   {
-   "type": "gallery",
-   "title": "看看效果",
+   "type": "logos",
    "items": [
-    {
-     "caption": "街角"
-    },
-    {
-     "caption": "咖啡馆"
-    },
-    {
-     "caption": "展览"
-    },
-    {
-     "caption": "夜色"
-    },
-    {
-     "caption": "书店"
-    },
-    {
-     "caption": "地铁"
-    }
+    "客户 A",
+    "客户 B",
+    "客户 C",
+    "客户 D",
+    "客户 E",
+    "客户 F"
    ]
   },
   {
@@ -104,6 +91,30 @@
     {
      "title": "开始使用",
      "text": "第一天就能看到结果"
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "title": "看看效果",
+   "items": [
+    {
+     "caption": "街角"
+    },
+    {
+     "caption": "咖啡馆"
+    },
+    {
+     "caption": "展览"
+    },
+    {
+     "caption": "夜色"
+    },
+    {
+     "caption": "书店"
+    },
+    {
+     "caption": "地铁"
     }
    ]
   },
@@ -161,5 +172,6 @@
     "想说的话"
    ]
   }
- ]
+ ],
+ "sectionsCount": 14
 }

@@ -5,13 +5,13 @@
  "en": "Scrapbook Resume Site",
  "note": "A multi-page online resume in a scrapbook style: a lanyard ID badge, a taped contact card, a torn notepaper intro, a cobalt marquee ribbon and a clipboard of st",
  "tokens": {
-  "bg": "#f5ede0",
-  "surface": "#fffdf8",
-  "ink": "#1c1917",
-  "muted": "#5b6b7a",
-  "accent": "#093e81",
+  "bg": "#f3eee2",
+  "surface": "#fffdf7",
+  "ink": "#19203d",
+  "muted": "#5b6382",
+  "accent": "#c4571a",
   "accentInk": "#ffffff",
-  "accent2": "#b45309",
+  "accent2": "#2343c4",
   "radius": "16px",
   "font": "serif",
   "fontDisplay": "serif",
@@ -30,13 +30,22 @@
  "sections": [
   {
    "type": "hero",
-   "variant": "gallery",
+   "variant": "split",
    "kicker": "Scrapbook",
    "title": "学会一件事，就练一件事",
    "sub": "每节课都有作业、批改和作品。",
    "cta": [
     "免费试用",
     "看演示"
+   ]
+  },
+  {
+   "type": "contact",
+   "title": "联系我们",
+   "fields": [
+    "姓名",
+    "邮箱",
+    "想说的话"
    ]
   },
   {
@@ -166,93 +175,11 @@
    }
   },
   {
-   "type": "testimonials",
-   "title": "用户怎么说",
-   "items": [
-    {
-     "quote": "用了两周，周会少开了一次。",
-     "by": "林某，某公司运营负责人"
-    },
-    {
-     "quote": "上手比想象中简单，数据一眼看懂。",
-     "by": "周某，某工作室主理人"
-    },
-    {
-     "quote": "客服回复很快，问题当天解决。",
-     "by": "吴某，某品牌市场经理"
-    }
-   ]
-  },
-  {
-   "type": "pricing",
-   "title": "定价",
-   "plans": [
-    {
-     "name": "免费版",
-     "price": "¥0",
-     "period": "/月",
-     "features": [
-      "基础功能",
-      "单人使用"
-     ],
-     "highlight": false
-    },
-    {
-     "name": "专业版",
-     "price": "¥49",
-     "period": "/月",
-     "features": [
-      "全部功能",
-      "5 人协作",
-      "优先支持"
-     ],
-     "highlight": true
-    },
-    {
-     "name": "团队版",
-     "price": "¥199",
-     "period": "/月",
-     "features": [
-      "不限人数",
-      "专属客户成功",
-      "私有部署"
-     ],
-     "highlight": false
-    }
-   ]
-  },
-  {
-   "type": "faq",
-   "title": "常见问题",
-   "items": [
-    {
-     "q": "数据安全吗？",
-     "a": "传输与存储全程加密，支持随时导出与删除。"
-    },
-    {
-     "q": "可以私有部署吗？",
-     "a": "团队版支持私有化部署，两周内完成。"
-    },
-    {
-     "q": "不合适能退款吗？",
-     "a": "购买后 14 天内无理由退款。"
-    }
-   ]
-  },
-  {
    "type": "cta",
    "title": "现在开始",
    "sub": "免费试用 14 天，不需要信用卡。",
    "button": "免费试用"
-  },
-  {
-   "type": "contact",
-   "title": "联系我们",
-   "fields": [
-    "姓名",
-    "邮箱",
-    "想说的话"
-   ]
   }
- ]
+ ],
+ "sectionsCount": 14
 }

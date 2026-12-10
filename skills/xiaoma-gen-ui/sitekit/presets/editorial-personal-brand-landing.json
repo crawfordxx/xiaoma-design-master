@@ -5,16 +5,16 @@
  "en": "Editorial Personal Brand Landing",
  "note": "Build a calm personal-brand website for a consultant, designer or advisor who sells on trust. The hero arranges thin and bold statements around a feathered stud",
  "tokens": {
-  "bg": "#ffffff",
+  "bg": "#F2EFE9",
   "surface": "#f6f6f7",
-  "ink": "#111111",
-  "muted": "#5b6b7a",
-  "accent": "#2563eb",
+  "ink": "#151412",
+  "muted": "#5E5A53",
+  "accent": "#a9472a",
   "accentInk": "#ffffff",
-  "accent2": "#0f766e",
+  "accent2": "#3f6b4c",
   "radius": "16px",
-  "font": "serif",
-  "fontDisplay": "serif",
+  "font": "sans",
+  "fontDisplay": "sans",
   "dark": false
  },
  "brand": {
@@ -30,13 +30,24 @@
  "sections": [
   {
    "type": "hero",
-   "variant": "gallery",
+   "variant": "type",
    "kicker": "Editorial",
    "title": "走进山野，不走马观花",
    "sub": "12 人小团，本地向导，一路有故事。",
    "cta": [
     "免费试用",
     "看演示"
+   ]
+  },
+  {
+   "type": "logos",
+   "items": [
+    "客户 A",
+    "客户 B",
+    "客户 C",
+    "客户 D",
+    "客户 E",
+    "客户 F"
    ]
   },
   {
@@ -161,5 +172,6 @@
     "想说的话"
    ]
   }
- ]
+ ],
+ "sectionsCount": 14
 }

@@ -5,15 +5,15 @@
  "en": "Editorial Dev Portfolio",
  "note": "An editorial personal site for an independent software designer, developer or educator: a narrow white column on a pale ground, a small round portrait, a quiet ",
  "tokens": {
-  "bg": "#ffffff",
-  "surface": "#f6f6f7",
-  "ink": "#0a0a0a",
-  "muted": "#5b6b7a",
-  "accent": "#0a0a0a",
+  "bg": "#fef3f2",
+  "surface": "#f5f6f8",
+  "ink": "#0f172a",
+  "muted": "#586274",
+  "accent": "#a15c07",
   "accentInk": "#ffffff",
-  "accent2": "#2563eb",
-  "radius": "28px",
-  "font": "serif",
+  "accent2": "#4ade80",
+  "radius": "16px",
+  "font": "sans",
   "fontDisplay": "serif",
   "dark": false
  },
@@ -40,6 +40,17 @@
    ]
   },
   {
+   "type": "logos",
+   "items": [
+    "客户 A",
+    "客户 B",
+    "客户 C",
+    "客户 D",
+    "客户 E",
+    "客户 F"
+   ]
+  },
+  {
    "type": "gallery",
    "title": "看看效果",
    "items": [
@@ -61,6 +72,36 @@
     {
      "caption": "地铁"
     }
+   ]
+  },
+  {
+   "type": "blog",
+   "title": "最新文章",
+   "items": [
+    {
+     "title": "我们如何把上手时间压到三分钟",
+     "date": "05-12",
+     "tag": "方法"
+    },
+    {
+     "title": "客户案例：一家工作室的协作改造",
+     "date": "04-28",
+     "tag": "案例"
+    },
+    {
+     "title": "下个版本会做什么",
+     "date": "04-10",
+     "tag": "产品"
+    }
+   ]
+  },
+  {
+   "type": "contact",
+   "title": "联系我们",
+   "fields": [
+    "姓名",
+    "邮箱",
+    "想说的话"
    ]
   },
   {
@@ -126,40 +167,11 @@
    ]
   },
   {
-   "type": "blog",
-   "title": "最新文章",
-   "items": [
-    {
-     "title": "我们如何把上手时间压到三分钟",
-     "date": "05-12",
-     "tag": "方法"
-    },
-    {
-     "title": "客户案例：一家工作室的协作改造",
-     "date": "04-28",
-     "tag": "案例"
-    },
-    {
-     "title": "下个版本会做什么",
-     "date": "04-10",
-     "tag": "产品"
-    }
-   ]
-  },
-  {
    "type": "cta",
    "title": "现在开始",
    "sub": "免费试用 14 天，不需要信用卡。",
    "button": "免费试用"
-  },
-  {
-   "type": "contact",
-   "title": "联系我们",
-   "fields": [
-    "姓名",
-    "邮箱",
-    "想说的话"
-   ]
   }
- ]
+ ],
+ "sectionsCount": 14
 }

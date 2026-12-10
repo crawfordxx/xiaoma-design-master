@@ -5,14 +5,14 @@
  "en": "Event Bar Chart",
  "note": "Event Bar Chart is a ready-to-paste data visualization, delivered as editable source with its usage example. It ships with charts drawn through one charting lay",
  "tokens": {
-  "bg": "#fff3f0",
-  "surface": "#ffffff",
-  "ink": "#1c1414",
+  "bg": "#ffffff",
+  "surface": "#f6f6f7",
+  "ink": "#111111",
   "muted": "#5b6b7a",
-  "accent": "#dc2626",
+  "accent": "#2563eb",
   "accentInk": "#ffffff",
   "accent2": "#0f766e",
-  "radius": "16px",
+  "radius": "0px",
   "font": "sans",
   "fontDisplay": "sans",
   "dark": false
@@ -30,34 +30,13 @@
  "sections": [
   {
    "type": "hero",
-   "variant": "type",
+   "variant": "split",
    "kicker": "Event",
    "title": "让协作像拼图一样简单",
    "sub": "任务、文档、讨论，一块板上看全。",
    "cta": [
     "免费试用",
     "看演示"
-   ]
-  },
-  {
-   "type": "stats",
-   "title": "数字说话",
-   "items": [
-    {
-     "value": "12000",
-     "unit": "+",
-     "label": "团队在用"
-    },
-    {
-     "value": "98",
-     "unit": "%",
-     "label": "续费率"
-    },
-    {
-     "value": "3",
-     "unit": "分钟",
-     "label": "平均上手"
-    }
    ]
   },
   {
@@ -79,26 +58,23 @@
    ]
   },
   {
-   "type": "gallery",
-   "title": "看看效果",
+   "type": "stats",
+   "title": "数字说话",
    "items": [
     {
-     "caption": "街角"
+     "value": "12000",
+     "unit": "+",
+     "label": "团队在用"
     },
     {
-     "caption": "咖啡馆"
+     "value": "98",
+     "unit": "%",
+     "label": "续费率"
     },
     {
-     "caption": "展览"
-    },
-    {
-     "caption": "夜色"
-    },
-    {
-     "caption": "书店"
-    },
-    {
-     "caption": "地铁"
+     "value": "3",
+     "unit": "分钟",
+     "label": "平均上手"
     }
    ]
   },
@@ -177,6 +153,30 @@
    ]
   },
   {
+   "type": "gallery",
+   "title": "看看效果",
+   "items": [
+    {
+     "caption": "街角"
+    },
+    {
+     "caption": "咖啡馆"
+    },
+    {
+     "caption": "展览"
+    },
+    {
+     "caption": "夜色"
+    },
+    {
+     "caption": "书店"
+    },
+    {
+     "caption": "地铁"
+    }
+   ]
+  },
+  {
    "type": "cta",
    "title": "现在开始",
    "sub": "免费试用 14 天，不需要信用卡。",
@@ -191,5 +191,6 @@
     "想说的话"
    ]
   }
- ]
+ ],
+ "sectionsCount": 0
 }
