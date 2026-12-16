@@ -49,6 +49,8 @@ requires: gen
 
 用户要"一个能直接打开 / 部署的落地页或官网"、不要求框架、或要离线单文件时，不必走完整 Pipeline：`node sitekit/build.mjs --list` 按 type 选一套预设（116 套：SaaS / 工具 / 作品集 / 工作室 / 电商 / 内容站 / 活动页 / 文档站 / 产品套件），复制 JSON 改 tokens、文案和区块顺序，`--out` 生成自包含 `index.html`，`--shot` 出全页截图后按 Step 10 自检。预设、区块类型与规矩见 [`sitekit/README.md`](sitekit/README.md)。
 
+- **现成组件库**：AI 产品界面（agent 树、trace、审批、聊天、SaaS 数据页）先查 `references/affectui/SKILL.md`，只装 Free 条目并跑它的 `checklist.md`；要模型流式生成界面用 OpenUI。动画库除 Motion 外的备选（Anime / Konva / two.js / Lottie 等）与 OpenUI 的接入见仓库根目录 `shared/motion-stack/README.md`。
+
 ## Pipeline
 
 `S=<本技能目录>`；图片/视频用 `$S/toolkit/gen`。

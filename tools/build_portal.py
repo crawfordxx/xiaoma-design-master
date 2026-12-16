@@ -137,6 +137,8 @@ GROUPS = [
         ("v-style", "表现层:风格词典", DESIGNER / "style-dictionary.md", False),
         ("v-stylelib", "表现层:现代视觉风格库(24 式)", DESIGNER / "style-library.md", False),
         ("v-rubric", "设计评审:三层评分", DESIGNER / "review-rubric.md", False),
+        ("v-stack", "动效栈:15 个开源库选型与接入", SHARED / "motion-stack" / "README.md", False),
+        ("v-stack-lic", "动效栈许可证清单", SHARED / "motion-stack" / "LICENSES.md", False),
         ("v-ui", "UI 设计参考", SHARED / "ui-design.md", False),
         ("v-3d-camera", "3D 镜头语法", OPUS3D / "camera-grammar.md", False),
         ("v-3d-pitfalls", "3D 场景踩坑记录", OPUS3D / "pitfalls.md", False),

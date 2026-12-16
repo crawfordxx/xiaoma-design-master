@@ -1,0 +1,21 @@
+{
+  "checked_on": "2026-12-16",
+  "notes": "vendor 文件是 npm 浏览器构建原样拷贝；license 以 vendor/<id>/LICENSE* 为准。commercial=true 表示许可证允许商用，不代表没有署名义务。",
+  "projects": [
+    {"id": "affectui", "repo": "https://github.com/flohoeller/affectui", "version": "b6dd82b", "license": "MIT", "commercial": true, "vendored": "skills/xiaoma-gen-ui/references/affectui", "runtime": "npx shadcn@latest add https://www.affectui.com/r/<slug>.json", "used_by": ["xiaoma-gen-ui"], "caveat": "仅 Free 条目为 MIT；Pro 条目（237 个）付费，源码不在上游仓库"},
+    {"id": "motion", "repo": "https://github.com/motiondivision/motion", "npm": "motion", "version": "15.0.3", "license": "MIT", "commercial": true, "vendored": "shared/motion-stack/vendor/motion/motion.js", "global": "Motion", "used_by": ["xiaoma-gen-ui", "xiaoma-studio/web"]},
+    {"id": "anime", "repo": "https://github.com/juliangarnier/anime", "npm": "animejs", "version": "5.0.1", "license": "MIT", "commercial": true, "vendored": "shared/motion-stack/vendor/anime/anime.umd.min.js", "global": "anime", "used_by": ["xiaoma-gen-ui", "xiaoma-studio"]},
+    {"id": "remotion-skills", "repo": "https://github.com/remotion-dev/skills", "version": "4.0.550", "license": null, "commercial": false, "vendored": null, "runtime": "npx remotion skills add", "used_by": [], "caveat": "仓库无 LICENSE 文件；Remotion 运行时自定义许可，个人/≤3人公司/非营利免费商用，其余需 Company License"},
+    {"id": "lottie-web", "repo": "https://github.com/airbnb/lottie-web", "npm": "lottie-web", "version": "5.13.0", "license": "MIT", "commercial": true, "vendored": ["shared/motion-stack/vendor/lottie/lottie.min.js", "shared/motion-stack/vendor/lottie/lottie_light.min.js"], "global": "lottie", "used_by": ["xiaoma-studio"]},
+    {"id": "manim", "repo": "https://github.com/ManimCommunity/manim", "pypi": "manim", "version": "0.22.1", "license": "MIT", "commercial": true, "vendored": null, "runtime": "pip install manim", "used_by": ["xiaoma-studio"], "caveat": "Python >= 3.11，需 FFmpeg"},
+    {"id": "motion-canvas", "repo": "https://github.com/motion-canvas/motion-canvas", "npm": "@motion-canvas/core", "version": "3.17.2", "license": "MIT", "commercial": true, "vendored": null, "runtime": "npm i @motion-canvas/core @motion-canvas/2d", "used_by": ["xiaoma-studio"]},
+    {"id": "konva", "repo": "https://github.com/konvajs/konva", "npm": "konva", "version": "10.14.0", "license": "MIT", "commercial": true, "vendored": "shared/motion-stack/vendor/konva/konva.min.js", "global": "Konva", "used_by": ["xiaoma-studio", "xiaoma-gen-ui"]},
+    {"id": "two", "repo": "https://github.com/jonobr1/two.js", "npm": "two.js", "version": "0.8.26", "license": "MIT", "commercial": true, "vendored": "shared/motion-stack/vendor/two/two.min.js", "global": "Two", "used_by": ["xiaoma-studio"]},
+    {"id": "gifenc", "repo": "https://github.com/mattdesl/gifenc", "npm": "gifenc", "version": "1.0.3", "license": "MIT", "commercial": true, "vendored": "shared/motion-stack/vendor/gifenc/gifenc.esm.js", "module": true, "used_by": ["xiaoma-studio"]},
+    {"id": "shifty", "repo": "https://github.com/jeremyckahn/shifty", "npm": "shifty", "version": "3.0.9", "license": "MIT", "commercial": true, "vendored": "shared/motion-stack/vendor/shifty/shifty.js", "global": "shifty", "used_by": ["xiaoma-studio"]},
+    {"id": "lume", "repo": "https://github.com/lume/lume", "npm": "lume", "version": "0.3.0-alpha.46", "license": "MIT", "commercial": true, "vendored": null, "cdn": "https://cdn.lume.io/lume.min.js", "used_by": ["xiaoma-opus3d"], "caveat": "alpha，API 会变"},
+    {"id": "tweenjs", "repo": "https://github.com/CreateJS/TweenJS", "npm": "@tweenjs/tween.js", "version": "25.0.0", "license": "MIT", "commercial": true, "vendored": "shared/motion-stack/vendor/tween/tween.umd.js", "global": "TWEEN", "used_by": ["xiaoma-studio"]},
+    {"id": "ola", "repo": "https://github.com/franciscop/ola", "npm": "ola", "version": "1.2.2", "license": "MIT", "commercial": true, "vendored": "shared/motion-stack/vendor/ola/ola.min.js", "global": "Ola", "used_by": ["xiaoma-gen-ui"]},
+    {"id": "openui", "repo": "https://github.com/thesysdev/openui", "npm": "@openuidev/cli", "version": "1.3.0", "license": "MIT", "commercial": true, "vendored": null, "runtime": "npx @openuidev/cli@latest create --name genui-chat-app", "used_by": ["xiaoma-gen-ui"]}
+  ]
+}

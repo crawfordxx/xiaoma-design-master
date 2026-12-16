@@ -125,6 +125,7 @@ node <skill>/broll/scripts/create.mjs --shot <镜头id> --out <项目>/01 --data
 | 用 GPT Image 2 / 2.5、Seedance 生成素材后合成 | `references/ai-assets.md` |
 | 要什么样的配图、人物、视频素材、3D，怎么写 prompt，放进页面怎么处理 | `references/art-direction.md` |
 | 官网、落地页、展厅大屏：结构、主题、动效分层、演示台、品牌规矩、反馈过的坑、验收 | `references/web.md` |
+| 要接第三方动效库（Anime / Motion / Lottie / Konva / two.js / gifenc / shifty / TweenJS / ola / Manim / Motion Canvas / Lume）：选型、许可证、在 `seek(t)` 里怎么用 | 仓库根目录 `shared/motion-stack/README.md` |
 | HTML 幻灯片 | `references/slides.md` |
 | 口播 B-roll：工作流、句型 → 镜头、时长对齐、交付清单 | `references/broll.md` |
 | 安全区、字号、时长、成片层、品牌色覆盖、写新镜头模板的合约与组件速查 | `references/broll-rules.md` |

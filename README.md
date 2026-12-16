@@ -292,6 +292,16 @@ node <skill>/broll/scripts/create.mjs --shot kpi-quad-strip --out 01 --data 01.j
 
 ---
 
+## 🧩 内置动效栈（15 个开源项目，可商用）
+
+[`shared/motion-stack/`](shared/motion-stack/README.md) 收进了 Motion、Anime.js、lottie-web、Konva、two.js、gifenc、shifty、TweenJS、ola 的浏览器构建（原样拷贝、随附 LICENSE），以及 Manim、Motion Canvas、Lume、affectUI、OpenUI 的接入方式；选型表、在 `seek(t)` 渲染器里的用法、GIF 导出都在里面。许可证逐个核对过：[LICENSES.md](shared/motion-stack/LICENSES.md)——13 个 MIT 可商用；affectUI 只收 Free 组件，Remotion 因公司许可不收录。
+
+```html
+<script src="shared/motion-stack/vendor/anime/anime.umd.min.js"></script>
+```
+
+---
+
 ## 🤝 贡献
 
 欢迎提交新技能和改进！每个技能是一个独立目录（`SKILL.md` + 参考资料），本仓库提供结构自检工具。详见 [CONTRIBUTING.md](CONTRIBUTING.md)。
